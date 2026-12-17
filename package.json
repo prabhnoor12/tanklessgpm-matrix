@@ -1,0 +1,19 @@
+{
+  "name": "tanklessgpm-matrix",
+  "version": "1.0.0",
+  "description": "TanklessGPMMatrix — 241-Page Simultaneous Fixture GPM, Winter Groundwater ΔT Derating, Gas BTU Pipe Sizing & Electric Tankless NEC Panel Matrix",
+  "scripts": {
+    "generate": "node src/generate-data.js",
+    "build": "node src/generate-data.js && node src/build.js"
+  },
+  "keywords": [
+    "tankless-water-heater-sizing",
+    "tankless-gpm-calculator",
+    "groundwater-temperature-rise",
+    "electric-tankless-breaker-size",
+    "gas-tankless-btu-pipe-sizing",
+    "hybrid-heat-pump-water-heater"
+  ],
+  "author": "TanklessGPMMatrix Engineering",
+  "license": "MIT"
+}

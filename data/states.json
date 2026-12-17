@@ -1,0 +1,2002 @@
+[
+  {
+    "slug": "alabama-tankless-water-heater-sizing",
+    "name": "Alabama",
+    "abbr": "AL",
+    "winterF": 62,
+    "summerF": 74,
+    "deltaT": 58,
+    "climateBand": "Moderate-Warm",
+    "freezeNotes": "Outdoor install permitted in southern counties with ceramic freeze kit; indoor attic/garage preferred in northern AL (Huntsville/Birmingham).",
+    "gas199CondGpm": 6.59,
+    "gas199NonCondGpm": 5.63,
+    "gas160CondGpm": 5.3,
+    "elec36Gpm": 4.24,
+    "elec27Gpm": 3.18,
+    "elec18Gpm": 2.12,
+    "gasShowers": 3.3,
+    "elec27Showers": 1.6,
+    "elec36Showers": 2.1,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Alabama (AL) — 62°F Winter Water (ΔT 58°F)",
+    "title": "Alabama Tankless Water Heater Sizing — 62°F Winter Groundwater & GPM Derating",
+    "h1": "Alabama (AL) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Alabama winter groundwater averages 62°F (ΔT 58°F to 120°F). Compare real winter GPM of 199k BTU gas (6.59 GPM) vs 27kW (3.18 GPM) & 36kW (4.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Alabama?",
+    "snippetAnswer": "Alabama winter groundwater drops to 62°F, requiring a 58°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.59 GPM (3.3 showers), while a 27kW electric drops to 3.18 GPM and a 36kW electric delivers 4.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Alabama?",
+        "a": "Utility and USGS municipal ground-temperature data places Alabama winter incoming cold water around 62°F (rising to ~74°F in late summer). Always size a tankless heater for the 62°F winter worst case (ΔT 58°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Alabama during winter?",
+        "a": "At 62°F inlet water (ΔT 58°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.59 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Alabama?",
+        "a": "Verdict for Alabama: Viable on 200A Panel (27kW–36kW). At 62°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.18 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "alaska-tankless-water-heater-sizing",
+    "name": "Alaska",
+    "abbr": "AK",
+    "winterF": 37,
+    "summerF": 46,
+    "deltaT": 83,
+    "climateBand": "Arctic Extreme",
+    "freezeNotes": "Strict indoor heated mechanical room required. Direct-vent sealed combustion with concentric intake prevents freeze-back through heat exchanger.",
+    "gas199CondGpm": 4.6,
+    "gas199NonCondGpm": 3.93,
+    "gas160CondGpm": 3.7,
+    "elec36Gpm": 2.96,
+    "elec27Gpm": 2.22,
+    "elec18Gpm": 1.48,
+    "gasShowers": 2.3,
+    "elec27Showers": 1.1,
+    "elec36Showers": 1.5,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Alaska (AK) — 37°F Winter Water (ΔT 83°F)",
+    "title": "Alaska Tankless Water Heater Sizing — 37°F Winter Groundwater & GPM Derating",
+    "h1": "Alaska (AK) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Alaska winter groundwater averages 37°F (ΔT 83°F to 120°F). Compare real winter GPM of 199k BTU gas (4.6 GPM) vs 27kW (2.22 GPM) & 36kW (2.96 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Alaska?",
+    "snippetAnswer": "Alaska winter groundwater drops to 37°F, requiring a 83°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.6 GPM (2.3 showers), while a 27kW electric drops to 2.22 GPM and a 36kW electric delivers 2.96 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Alaska?",
+        "a": "Utility and USGS municipal ground-temperature data places Alaska winter incoming cold water around 37°F (rising to ~46°F in late summer). Always size a tankless heater for the 37°F winter worst case (ΔT 83°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Alaska during winter?",
+        "a": "At 37°F inlet water (ΔT 83°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.6 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Alaska?",
+        "a": "Verdict for Alaska: Not Recommended (Severe Winter GPM Collapse). At 37°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.22 GPM and a 36kW unit (4× 40A = 160A breakers) produces 2.96 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "arizona-tankless-water-heater-sizing",
+    "name": "Arizona",
+    "abbr": "AZ",
+    "winterF": 65,
+    "summerF": 79,
+    "deltaT": 55,
+    "climateBand": "Warm Desert",
+    "freezeNotes": "High desert (Flagstaff) drops to 42°F winter water; Phoenix/Tucson stays 65°F+. Scale-heavy hard water (>15 GPG) mandates annual vinegar descaling.",
+    "gas199CondGpm": 6.95,
+    "gas199NonCondGpm": 5.93,
+    "gas160CondGpm": 5.59,
+    "elec36Gpm": 4.47,
+    "elec27Gpm": 3.35,
+    "elec18Gpm": 2.24,
+    "gasShowers": 3.5,
+    "elec27Showers": 1.7,
+    "elec36Showers": 2.2,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Arizona (AZ) — 65°F Winter Water (ΔT 55°F)",
+    "title": "Arizona Tankless Water Heater Sizing — 65°F Winter Groundwater & GPM Derating",
+    "h1": "Arizona (AZ) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Arizona winter groundwater averages 65°F (ΔT 55°F to 120°F). Compare real winter GPM of 199k BTU gas (6.95 GPM) vs 27kW (3.35 GPM) & 36kW (4.47 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Arizona?",
+    "snippetAnswer": "Arizona winter groundwater drops to 65°F, requiring a 55°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.95 GPM (3.5 showers), while a 27kW electric drops to 3.35 GPM and a 36kW electric delivers 4.47 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Arizona?",
+        "a": "Utility and USGS municipal ground-temperature data places Arizona winter incoming cold water around 65°F (rising to ~79°F in late summer). Always size a tankless heater for the 65°F winter worst case (ΔT 55°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Arizona during winter?",
+        "a": "At 65°F inlet water (ΔT 55°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.95 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Arizona?",
+        "a": "Verdict for Arizona: Viable on 200A Panel (27kW–36kW). At 65°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.35 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.47 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "arkansas-tankless-water-heater-sizing",
+    "name": "Arkansas",
+    "abbr": "AR",
+    "winterF": 58,
+    "summerF": 70,
+    "deltaT": 62,
+    "climateBand": "Moderate",
+    "freezeNotes": "Indoor garage or utility closet preferred. Winter cold snaps below 15°F require insulated outdoor lines and check valve protection.",
+    "gas199CondGpm": 6.16,
+    "gas199NonCondGpm": 5.26,
+    "gas160CondGpm": 4.95,
+    "elec36Gpm": 3.97,
+    "elec27Gpm": 2.97,
+    "elec18Gpm": 1.98,
+    "gasShowers": 3.1,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Arkansas (AR) — 58°F Winter Water (ΔT 62°F)",
+    "title": "Arkansas Tankless Water Heater Sizing — 58°F Winter Groundwater & GPM Derating",
+    "h1": "Arkansas (AR) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Arkansas winter groundwater averages 58°F (ΔT 62°F to 120°F). Compare real winter GPM of 199k BTU gas (6.16 GPM) vs 27kW (2.97 GPM) & 36kW (3.97 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Arkansas?",
+    "snippetAnswer": "Arkansas winter groundwater drops to 58°F, requiring a 62°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.16 GPM (3.1 showers), while a 27kW electric drops to 2.97 GPM and a 36kW electric delivers 3.97 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Arkansas?",
+        "a": "Utility and USGS municipal ground-temperature data places Arkansas winter incoming cold water around 58°F (rising to ~70°F in late summer). Always size a tankless heater for the 58°F winter worst case (ΔT 62°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Arkansas during winter?",
+        "a": "At 58°F inlet water (ΔT 62°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.16 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Arkansas?",
+        "a": "Verdict for Arkansas: Viable on 200A Panel (27kW–36kW). At 58°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.97 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.97 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "california-tankless-water-heater-sizing",
+    "name": "California",
+    "abbr": "CA",
+    "winterF": 58,
+    "summerF": 69,
+    "deltaT": 62,
+    "climateBand": "Mild-Moderate",
+    "freezeNotes": "Coastal & SoCal (60–64°F) favor outdoor tankless; Sierra Nevada requires 42°F sizing. Low-NOx SCAQMD Rule 1146.2 certified gas units required.",
+    "gas199CondGpm": 6.16,
+    "gas199NonCondGpm": 5.26,
+    "gas160CondGpm": 4.95,
+    "elec36Gpm": 3.97,
+    "elec27Gpm": 2.97,
+    "elec18Gpm": 1.98,
+    "gasShowers": 3.1,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "California (CA) — 58°F Winter Water (ΔT 62°F)",
+    "title": "California Tankless Water Heater Sizing — 58°F Winter Groundwater & GPM Derating",
+    "h1": "California (CA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "California winter groundwater averages 58°F (ΔT 62°F to 120°F). Compare real winter GPM of 199k BTU gas (6.16 GPM) vs 27kW (2.97 GPM) & 36kW (3.97 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in California?",
+    "snippetAnswer": "California winter groundwater drops to 58°F, requiring a 62°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.16 GPM (3.1 showers), while a 27kW electric drops to 2.97 GPM and a 36kW electric delivers 3.97 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in California?",
+        "a": "Utility and USGS municipal ground-temperature data places California winter incoming cold water around 58°F (rising to ~69°F in late summer). Always size a tankless heater for the 58°F winter worst case (ΔT 62°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in California during winter?",
+        "a": "At 58°F inlet water (ΔT 62°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.16 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in California?",
+        "a": "Verdict for California: Viable on 200A Panel (27kW–36kW). At 58°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.97 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.97 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "colorado-tankless-water-heater-sizing",
+    "name": "Colorado",
+    "abbr": "CO",
+    "winterF": 43,
+    "summerF": 55,
+    "deltaT": 77,
+    "climateBand": "Cold High-Altitude",
+    "freezeNotes": "High-altitude derating (~2–4% BTU loss per 1,000 ft above 2,000 ft). Condensing PVC units with automatic altitude dip-switches strongly preferred.",
+    "gas199CondGpm": 4.96,
+    "gas199NonCondGpm": 4.24,
+    "gas160CondGpm": 3.99,
+    "elec36Gpm": 3.19,
+    "elec27Gpm": 2.39,
+    "elec18Gpm": 1.6,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Colorado (CO) — 43°F Winter Water (ΔT 77°F)",
+    "title": "Colorado Tankless Water Heater Sizing — 43°F Winter Groundwater & GPM Derating",
+    "h1": "Colorado (CO) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Colorado winter groundwater averages 43°F (ΔT 77°F to 120°F). Compare real winter GPM of 199k BTU gas (4.96 GPM) vs 27kW (2.39 GPM) & 36kW (3.19 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Colorado?",
+    "snippetAnswer": "Colorado winter groundwater drops to 43°F, requiring a 77°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.96 GPM (2.5 showers), while a 27kW electric drops to 2.39 GPM and a 36kW electric delivers 3.19 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Colorado?",
+        "a": "Utility and USGS municipal ground-temperature data places Colorado winter incoming cold water around 43°F (rising to ~55°F in late summer). Always size a tankless heater for the 43°F winter worst case (ΔT 77°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Colorado during winter?",
+        "a": "At 43°F inlet water (ΔT 77°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.96 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Colorado?",
+        "a": "Verdict for Colorado: Not Recommended (Severe Winter GPM Collapse). At 43°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.39 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.19 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "connecticut-tankless-water-heater-sizing",
+    "name": "Connecticut",
+    "abbr": "CT",
+    "winterF": 45,
+    "summerF": 58,
+    "deltaT": 75,
+    "climateBand": "Cold Northeast",
+    "freezeNotes": "Indoor basement installation mandatory. Route condensate drain strictly indoors through a limestone neutralizer to avoid ice-plug shutoffs.",
+    "gas199CondGpm": 5.09,
+    "gas199NonCondGpm": 4.35,
+    "gas160CondGpm": 4.1,
+    "elec36Gpm": 3.28,
+    "elec27Gpm": 2.46,
+    "elec18Gpm": 1.64,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Connecticut (CT) — 45°F Winter Water (ΔT 75°F)",
+    "title": "Connecticut Tankless Water Heater Sizing — 45°F Winter Groundwater & GPM Derating",
+    "h1": "Connecticut (CT) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Connecticut winter groundwater averages 45°F (ΔT 75°F to 120°F). Compare real winter GPM of 199k BTU gas (5.09 GPM) vs 27kW (2.46 GPM) & 36kW (3.28 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Connecticut?",
+    "snippetAnswer": "Connecticut winter groundwater drops to 45°F, requiring a 75°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.09 GPM (2.5 showers), while a 27kW electric drops to 2.46 GPM and a 36kW electric delivers 3.28 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Connecticut?",
+        "a": "Utility and USGS municipal ground-temperature data places Connecticut winter incoming cold water around 45°F (rising to ~58°F in late summer). Always size a tankless heater for the 45°F winter worst case (ΔT 75°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Connecticut during winter?",
+        "a": "At 45°F inlet water (ΔT 75°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.09 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Connecticut?",
+        "a": "Verdict for Connecticut: Not Recommended (Severe Winter GPM Collapse). At 45°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.46 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.28 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "delaware-tankless-water-heater-sizing",
+    "name": "Delaware",
+    "abbr": "DE",
+    "winterF": 52,
+    "summerF": 64,
+    "deltaT": 68,
+    "climateBand": "Moderate Mid-Atlantic",
+    "freezeNotes": "Indoor utility room or conditioned crawlspace. 199k BTU condensing gas easily handles 2–3 simultaneous winter showers.",
+    "gas199CondGpm": 5.62,
+    "gas199NonCondGpm": 4.8,
+    "gas160CondGpm": 4.52,
+    "elec36Gpm": 3.62,
+    "elec27Gpm": 2.71,
+    "elec18Gpm": 1.81,
+    "gasShowers": 2.8,
+    "elec27Showers": 1.4,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Delaware (DE) — 52°F Winter Water (ΔT 68°F)",
+    "title": "Delaware Tankless Water Heater Sizing — 52°F Winter Groundwater & GPM Derating",
+    "h1": "Delaware (DE) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Delaware winter groundwater averages 52°F (ΔT 68°F to 120°F). Compare real winter GPM of 199k BTU gas (5.62 GPM) vs 27kW (2.71 GPM) & 36kW (3.62 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Delaware?",
+    "snippetAnswer": "Delaware winter groundwater drops to 52°F, requiring a 68°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.62 GPM (2.8 showers), while a 27kW electric drops to 2.71 GPM and a 36kW electric delivers 3.62 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Delaware?",
+        "a": "Utility and USGS municipal ground-temperature data places Delaware winter incoming cold water around 52°F (rising to ~64°F in late summer). Always size a tankless heater for the 52°F winter worst case (ΔT 68°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Delaware during winter?",
+        "a": "At 52°F inlet water (ΔT 68°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.62 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Delaware?",
+        "a": "Verdict for Delaware: Marginal (1–2 Showers Max on 36kW). At 52°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.71 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.62 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "florida-tankless-water-heater-sizing",
+    "name": "Florida",
+    "abbr": "FL",
+    "winterF": 72,
+    "summerF": 80,
+    "deltaT": 48,
+    "climateBand": "Tropical Warm",
+    "freezeNotes": "Best US state for electric tankless: 72°F winter water means only ΔT 48°F, letting a 27kW unit deliver 3.84 GPM—still requires 200A service panel.",
+    "gas199CondGpm": 7.96,
+    "gas199NonCondGpm": 6.8,
+    "gas160CondGpm": 6.4,
+    "elec36Gpm": 5.12,
+    "elec27Gpm": 3.84,
+    "elec18Gpm": 2.56,
+    "gasShowers": 4,
+    "elec27Showers": 1.9,
+    "elec36Showers": 2.6,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Florida (FL) — 72°F Winter Water (ΔT 48°F)",
+    "title": "Florida Tankless Water Heater Sizing — 72°F Winter Groundwater & GPM Derating",
+    "h1": "Florida (FL) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Florida winter groundwater averages 72°F (ΔT 48°F to 120°F). Compare real winter GPM of 199k BTU gas (7.96 GPM) vs 27kW (3.84 GPM) & 36kW (5.12 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Florida?",
+    "snippetAnswer": "Florida winter groundwater drops to 72°F, requiring a 48°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 7.96 GPM (4 showers), while a 27kW electric drops to 3.84 GPM and a 36kW electric delivers 5.12 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Florida?",
+        "a": "Utility and USGS municipal ground-temperature data places Florida winter incoming cold water around 72°F (rising to ~80°F in late summer). Always size a tankless heater for the 72°F winter worst case (ΔT 48°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Florida during winter?",
+        "a": "At 72°F inlet water (ΔT 48°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 7.96 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 5 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Florida?",
+        "a": "Verdict for Florida: Viable on 200A Panel (27kW–36kW). At 72°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.84 GPM and a 36kW unit (4× 40A = 160A breakers) produces 5.12 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "georgia-tankless-water-heater-sizing",
+    "name": "Georgia",
+    "abbr": "GA",
+    "winterF": 60,
+    "summerF": 72,
+    "deltaT": 60,
+    "climateBand": "Warm Southeast",
+    "freezeNotes": "Atlanta metro sees 57–60°F winter inlet water; South GA reaches 66°F. Outdoor units need heat-traced isolation valves for brief sub-20°F nights.",
+    "gas199CondGpm": 6.37,
+    "gas199NonCondGpm": 5.44,
+    "gas160CondGpm": 5.12,
+    "elec36Gpm": 4.1,
+    "elec27Gpm": 3.07,
+    "elec18Gpm": 2.05,
+    "gasShowers": 3.2,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2.1,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Georgia (GA) — 60°F Winter Water (ΔT 60°F)",
+    "title": "Georgia Tankless Water Heater Sizing — 60°F Winter Groundwater & GPM Derating",
+    "h1": "Georgia (GA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Georgia winter groundwater averages 60°F (ΔT 60°F to 120°F). Compare real winter GPM of 199k BTU gas (6.37 GPM) vs 27kW (3.07 GPM) & 36kW (4.1 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Georgia?",
+    "snippetAnswer": "Georgia winter groundwater drops to 60°F, requiring a 60°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.37 GPM (3.2 showers), while a 27kW electric drops to 3.07 GPM and a 36kW electric delivers 4.1 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Georgia?",
+        "a": "Utility and USGS municipal ground-temperature data places Georgia winter incoming cold water around 60°F (rising to ~72°F in late summer). Always size a tankless heater for the 60°F winter worst case (ΔT 60°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Georgia during winter?",
+        "a": "At 60°F inlet water (ΔT 60°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.37 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Georgia?",
+        "a": "Verdict for Georgia: Viable on 200A Panel (27kW–36kW). At 60°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.07 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.1 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "hawaii-tankless-water-heater-sizing",
+    "name": "Hawaii",
+    "abbr": "HI",
+    "winterF": 74,
+    "summerF": 78,
+    "deltaT": 46,
+    "climateBand": "Tropical Island",
+    "freezeNotes": "Warmest groundwater in the US (ΔT 46°F). Solar thermal + 18kW–24kW electric tankless or hybrid heat pump dominates due to high electricity rates.",
+    "gas199CondGpm": 8.31,
+    "gas199NonCondGpm": 7.09,
+    "gas160CondGpm": 6.68,
+    "elec36Gpm": 5.35,
+    "elec27Gpm": 4.01,
+    "elec18Gpm": 2.67,
+    "gasShowers": 4.2,
+    "elec27Showers": 2,
+    "elec36Showers": 2.7,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Hawaii (HI) — 74°F Winter Water (ΔT 46°F)",
+    "title": "Hawaii Tankless Water Heater Sizing — 74°F Winter Groundwater & GPM Derating",
+    "h1": "Hawaii (HI) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Hawaii winter groundwater averages 74°F (ΔT 46°F to 120°F). Compare real winter GPM of 199k BTU gas (8.31 GPM) vs 27kW (4.01 GPM) & 36kW (5.35 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Hawaii?",
+    "snippetAnswer": "Hawaii winter groundwater drops to 74°F, requiring a 46°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 8.31 GPM (4.2 showers), while a 27kW electric drops to 4.01 GPM and a 36kW electric delivers 5.35 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Hawaii?",
+        "a": "Utility and USGS municipal ground-temperature data places Hawaii winter incoming cold water around 74°F (rising to ~78°F in late summer). Always size a tankless heater for the 74°F winter worst case (ΔT 46°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Hawaii during winter?",
+        "a": "At 74°F inlet water (ΔT 46°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 8.31 GPM—enough for 4 full 2.0 GPM showers simultaneously (or 5 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Hawaii?",
+        "a": "Verdict for Hawaii: Viable on 200A Panel (27kW–36kW). At 74°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 4.01 GPM and a 36kW unit (4× 40A = 160A breakers) produces 5.35 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "idaho-tankless-water-heater-sizing",
+    "name": "Idaho",
+    "abbr": "ID",
+    "winterF": 44,
+    "summerF": 56,
+    "deltaT": 76,
+    "climateBand": "Cold Mountain",
+    "freezeNotes": "Indoor installation only. Boise & Northern ID winter groundwater drops to 42–44°F; verify altitude combustion calibration above 2,500 ft.",
+    "gas199CondGpm": 5.03,
+    "gas199NonCondGpm": 4.29,
+    "gas160CondGpm": 4.04,
+    "elec36Gpm": 3.24,
+    "elec27Gpm": 2.43,
+    "elec18Gpm": 1.62,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Idaho (ID) — 44°F Winter Water (ΔT 76°F)",
+    "title": "Idaho Tankless Water Heater Sizing — 44°F Winter Groundwater & GPM Derating",
+    "h1": "Idaho (ID) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Idaho winter groundwater averages 44°F (ΔT 76°F to 120°F). Compare real winter GPM of 199k BTU gas (5.03 GPM) vs 27kW (2.43 GPM) & 36kW (3.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Idaho?",
+    "snippetAnswer": "Idaho winter groundwater drops to 44°F, requiring a 76°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.03 GPM (2.5 showers), while a 27kW electric drops to 2.43 GPM and a 36kW electric delivers 3.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Idaho?",
+        "a": "Utility and USGS municipal ground-temperature data places Idaho winter incoming cold water around 44°F (rising to ~56°F in late summer). Always size a tankless heater for the 44°F winter worst case (ΔT 76°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Idaho during winter?",
+        "a": "At 44°F inlet water (ΔT 76°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.03 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Idaho?",
+        "a": "Verdict for Idaho: Not Recommended (Severe Winter GPM Collapse). At 44°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.43 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "illinois-tankless-water-heater-sizing",
+    "name": "Illinois",
+    "abbr": "IL",
+    "winterF": 44,
+    "summerF": 59,
+    "deltaT": 76,
+    "climateBand": "Cold Midwest",
+    "freezeNotes": "Lake Michigan winter water plunges to 39–44°F. Avoid electric tankless for whole-house multi-shower homes; specify 199k BTU condensing gas.",
+    "gas199CondGpm": 5.03,
+    "gas199NonCondGpm": 4.29,
+    "gas160CondGpm": 4.04,
+    "elec36Gpm": 3.24,
+    "elec27Gpm": 2.43,
+    "elec18Gpm": 1.62,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Illinois (IL) — 44°F Winter Water (ΔT 76°F)",
+    "title": "Illinois Tankless Water Heater Sizing — 44°F Winter Groundwater & GPM Derating",
+    "h1": "Illinois (IL) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Illinois winter groundwater averages 44°F (ΔT 76°F to 120°F). Compare real winter GPM of 199k BTU gas (5.03 GPM) vs 27kW (2.43 GPM) & 36kW (3.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Illinois?",
+    "snippetAnswer": "Illinois winter groundwater drops to 44°F, requiring a 76°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.03 GPM (2.5 showers), while a 27kW electric drops to 2.43 GPM and a 36kW electric delivers 3.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Illinois?",
+        "a": "Utility and USGS municipal ground-temperature data places Illinois winter incoming cold water around 44°F (rising to ~59°F in late summer). Always size a tankless heater for the 44°F winter worst case (ΔT 76°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Illinois during winter?",
+        "a": "At 44°F inlet water (ΔT 76°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.03 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Illinois?",
+        "a": "Verdict for Illinois: Not Recommended (Severe Winter GPM Collapse). At 44°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.43 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "indiana-tankless-water-heater-sizing",
+    "name": "Indiana",
+    "abbr": "IN",
+    "winterF": 47,
+    "summerF": 60,
+    "deltaT": 73,
+    "climateBand": "Cold Midwest",
+    "freezeNotes": "Indoor basement or heated garage install. Hard limestone well/city water (15–22 GPG) requires a water softener or scale-inhibitor cartridge.",
+    "gas199CondGpm": 5.23,
+    "gas199NonCondGpm": 4.47,
+    "gas160CondGpm": 4.21,
+    "elec36Gpm": 3.37,
+    "elec27Gpm": 2.53,
+    "elec18Gpm": 1.68,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Indiana (IN) — 47°F Winter Water (ΔT 73°F)",
+    "title": "Indiana Tankless Water Heater Sizing — 47°F Winter Groundwater & GPM Derating",
+    "h1": "Indiana (IN) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Indiana winter groundwater averages 47°F (ΔT 73°F to 120°F). Compare real winter GPM of 199k BTU gas (5.23 GPM) vs 27kW (2.53 GPM) & 36kW (3.37 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Indiana?",
+    "snippetAnswer": "Indiana winter groundwater drops to 47°F, requiring a 73°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.23 GPM (2.6 showers), while a 27kW electric drops to 2.53 GPM and a 36kW electric delivers 3.37 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Indiana?",
+        "a": "Utility and USGS municipal ground-temperature data places Indiana winter incoming cold water around 47°F (rising to ~60°F in late summer). Always size a tankless heater for the 47°F winter worst case (ΔT 73°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Indiana during winter?",
+        "a": "At 47°F inlet water (ΔT 73°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.23 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Indiana?",
+        "a": "Verdict for Indiana: Not Recommended (Severe Winter GPM Collapse). At 47°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.53 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.37 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "iowa-tankless-water-heater-sizing",
+    "name": "Iowa",
+    "abbr": "IA",
+    "winterF": 43,
+    "summerF": 56,
+    "deltaT": 77,
+    "climateBand": "Cold Upper Midwest",
+    "freezeNotes": "Deep-freeze winter inlet water (42–44°F) cuts tankless nameplate GPM by nearly 40%. Install internal check valve to prevent wind-driven coil freeze.",
+    "gas199CondGpm": 4.96,
+    "gas199NonCondGpm": 4.24,
+    "gas160CondGpm": 3.99,
+    "elec36Gpm": 3.19,
+    "elec27Gpm": 2.39,
+    "elec18Gpm": 1.6,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Iowa (IA) — 43°F Winter Water (ΔT 77°F)",
+    "title": "Iowa Tankless Water Heater Sizing — 43°F Winter Groundwater & GPM Derating",
+    "h1": "Iowa (IA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Iowa winter groundwater averages 43°F (ΔT 77°F to 120°F). Compare real winter GPM of 199k BTU gas (4.96 GPM) vs 27kW (2.39 GPM) & 36kW (3.19 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Iowa?",
+    "snippetAnswer": "Iowa winter groundwater drops to 43°F, requiring a 77°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.96 GPM (2.5 showers), while a 27kW electric drops to 2.39 GPM and a 36kW electric delivers 3.19 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Iowa?",
+        "a": "Utility and USGS municipal ground-temperature data places Iowa winter incoming cold water around 43°F (rising to ~56°F in late summer). Always size a tankless heater for the 43°F winter worst case (ΔT 77°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Iowa during winter?",
+        "a": "At 43°F inlet water (ΔT 77°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.96 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Iowa?",
+        "a": "Verdict for Iowa: Not Recommended (Severe Winter GPM Collapse). At 43°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.39 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.19 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "kansas-tankless-water-heater-sizing",
+    "name": "Kansas",
+    "abbr": "KS",
+    "winterF": 50,
+    "summerF": 63,
+    "deltaT": 70,
+    "climateBand": "Continental Plains",
+    "freezeNotes": "Indoor mechanical room required. Wide seasonal swing (48–52°F winter to 65°F summer) makes modulating 10:1 turndown condensing gas ideal.",
+    "gas199CondGpm": 5.46,
+    "gas199NonCondGpm": 4.66,
+    "gas160CondGpm": 4.39,
+    "elec36Gpm": 3.51,
+    "elec27Gpm": 2.63,
+    "elec18Gpm": 1.76,
+    "gasShowers": 2.7,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Kansas (KS) — 50°F Winter Water (ΔT 70°F)",
+    "title": "Kansas Tankless Water Heater Sizing — 50°F Winter Groundwater & GPM Derating",
+    "h1": "Kansas (KS) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Kansas winter groundwater averages 50°F (ΔT 70°F to 120°F). Compare real winter GPM of 199k BTU gas (5.46 GPM) vs 27kW (2.63 GPM) & 36kW (3.51 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Kansas?",
+    "snippetAnswer": "Kansas winter groundwater drops to 50°F, requiring a 70°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.46 GPM (2.7 showers), while a 27kW electric drops to 2.63 GPM and a 36kW electric delivers 3.51 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Kansas?",
+        "a": "Utility and USGS municipal ground-temperature data places Kansas winter incoming cold water around 50°F (rising to ~63°F in late summer). Always size a tankless heater for the 50°F winter worst case (ΔT 70°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Kansas during winter?",
+        "a": "At 50°F inlet water (ΔT 70°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.46 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Kansas?",
+        "a": "Verdict for Kansas: Marginal (1–2 Showers Max on 36kW). At 50°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.63 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.51 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "kentucky-tankless-water-heater-sizing",
+    "name": "Kentucky",
+    "abbr": "KY",
+    "winterF": 53,
+    "summerF": 66,
+    "deltaT": 67,
+    "climateBand": "Moderate Valley",
+    "freezeNotes": "Indoor basement or conditioned closet. Moderate ΔT 67°F lets 180k–199k BTU gas units comfortably run 2 showers plus dishwasher in January.",
+    "gas199CondGpm": 5.7,
+    "gas199NonCondGpm": 4.87,
+    "gas160CondGpm": 4.59,
+    "elec36Gpm": 3.67,
+    "elec27Gpm": 2.75,
+    "elec18Gpm": 1.83,
+    "gasShowers": 2.9,
+    "elec27Showers": 1.4,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Kentucky (KY) — 53°F Winter Water (ΔT 67°F)",
+    "title": "Kentucky Tankless Water Heater Sizing — 53°F Winter Groundwater & GPM Derating",
+    "h1": "Kentucky (KY) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Kentucky winter groundwater averages 53°F (ΔT 67°F to 120°F). Compare real winter GPM of 199k BTU gas (5.7 GPM) vs 27kW (2.75 GPM) & 36kW (3.67 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Kentucky?",
+    "snippetAnswer": "Kentucky winter groundwater drops to 53°F, requiring a 67°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.7 GPM (2.9 showers), while a 27kW electric drops to 2.75 GPM and a 36kW electric delivers 3.67 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Kentucky?",
+        "a": "Utility and USGS municipal ground-temperature data places Kentucky winter incoming cold water around 53°F (rising to ~66°F in late summer). Always size a tankless heater for the 53°F winter worst case (ΔT 67°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Kentucky during winter?",
+        "a": "At 53°F inlet water (ΔT 67°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.7 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Kentucky?",
+        "a": "Verdict for Kentucky: Marginal (1–2 Showers Max on 36kW). At 53°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.75 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.67 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "louisiana-tankless-water-heater-sizing",
+    "name": "Louisiana",
+    "abbr": "LA",
+    "winterF": 66,
+    "summerF": 78,
+    "deltaT": 54,
+    "climateBand": "Warm Gulf",
+    "freezeNotes": "Warm 66°F winter water allows outdoor installation with freeze-protection valves; 27kW–36kW electric works well if 200A service has spare capacity.",
+    "gas199CondGpm": 7.08,
+    "gas199NonCondGpm": 6.04,
+    "gas160CondGpm": 5.69,
+    "elec36Gpm": 4.55,
+    "elec27Gpm": 3.42,
+    "elec18Gpm": 2.28,
+    "gasShowers": 3.5,
+    "elec27Showers": 1.7,
+    "elec36Showers": 2.3,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Louisiana (LA) — 66°F Winter Water (ΔT 54°F)",
+    "title": "Louisiana Tankless Water Heater Sizing — 66°F Winter Groundwater & GPM Derating",
+    "h1": "Louisiana (LA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Louisiana winter groundwater averages 66°F (ΔT 54°F to 120°F). Compare real winter GPM of 199k BTU gas (7.08 GPM) vs 27kW (3.42 GPM) & 36kW (4.55 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Louisiana?",
+    "snippetAnswer": "Louisiana winter groundwater drops to 66°F, requiring a 54°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 7.08 GPM (3.5 showers), while a 27kW electric drops to 3.42 GPM and a 36kW electric delivers 4.55 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Louisiana?",
+        "a": "Utility and USGS municipal ground-temperature data places Louisiana winter incoming cold water around 66°F (rising to ~78°F in late summer). Always size a tankless heater for the 66°F winter worst case (ΔT 54°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Louisiana during winter?",
+        "a": "At 66°F inlet water (ΔT 54°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 7.08 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Louisiana?",
+        "a": "Verdict for Louisiana: Viable on 200A Panel (27kW–36kW). At 66°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.42 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.55 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "maine-tankless-water-heater-sizing",
+    "name": "Maine",
+    "abbr": "ME",
+    "winterF": 41,
+    "summerF": 53,
+    "deltaT": 79,
+    "climateBand": "Sub-Arctic Northeast",
+    "freezeNotes": "41°F winter water yields ΔT 79°F. Even 36kW electric drops to 3.11 GPM (barely 1.5 showers); 199k BTU LP/NG condensing gas is the gold standard.",
+    "gas199CondGpm": 4.84,
+    "gas199NonCondGpm": 4.13,
+    "gas160CondGpm": 3.89,
+    "elec36Gpm": 3.11,
+    "elec27Gpm": 2.33,
+    "elec18Gpm": 1.56,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Maine (ME) — 41°F Winter Water (ΔT 79°F)",
+    "title": "Maine Tankless Water Heater Sizing — 41°F Winter Groundwater & GPM Derating",
+    "h1": "Maine (ME) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Maine winter groundwater averages 41°F (ΔT 79°F to 120°F). Compare real winter GPM of 199k BTU gas (4.84 GPM) vs 27kW (2.33 GPM) & 36kW (3.11 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Maine?",
+    "snippetAnswer": "Maine winter groundwater drops to 41°F, requiring a 79°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.84 GPM (2.4 showers), while a 27kW electric drops to 2.33 GPM and a 36kW electric delivers 3.11 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Maine?",
+        "a": "Utility and USGS municipal ground-temperature data places Maine winter incoming cold water around 41°F (rising to ~53°F in late summer). Always size a tankless heater for the 41°F winter worst case (ΔT 79°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Maine during winter?",
+        "a": "At 41°F inlet water (ΔT 79°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.84 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Maine?",
+        "a": "Verdict for Maine: Not Recommended (Severe Winter GPM Collapse). At 41°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.33 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.11 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "maryland-tankless-water-heater-sizing",
+    "name": "Maryland",
+    "abbr": "MD",
+    "winterF": 51,
+    "summerF": 64,
+    "deltaT": 69,
+    "climateBand": "Moderate Mid-Atlantic",
+    "freezeNotes": "Indoor utility room or basement. Condensing 2\" PVC venting simplifies retrofits in rowhomes and suburban townhouses.",
+    "gas199CondGpm": 5.54,
+    "gas199NonCondGpm": 4.73,
+    "gas160CondGpm": 4.45,
+    "elec36Gpm": 3.56,
+    "elec27Gpm": 2.67,
+    "elec18Gpm": 1.78,
+    "gasShowers": 2.8,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Maryland (MD) — 51°F Winter Water (ΔT 69°F)",
+    "title": "Maryland Tankless Water Heater Sizing — 51°F Winter Groundwater & GPM Derating",
+    "h1": "Maryland (MD) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Maryland winter groundwater averages 51°F (ΔT 69°F to 120°F). Compare real winter GPM of 199k BTU gas (5.54 GPM) vs 27kW (2.67 GPM) & 36kW (3.56 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Maryland?",
+    "snippetAnswer": "Maryland winter groundwater drops to 51°F, requiring a 69°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.54 GPM (2.8 showers), while a 27kW electric drops to 2.67 GPM and a 36kW electric delivers 3.56 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Maryland?",
+        "a": "Utility and USGS municipal ground-temperature data places Maryland winter incoming cold water around 51°F (rising to ~64°F in late summer). Always size a tankless heater for the 51°F winter worst case (ΔT 69°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Maryland during winter?",
+        "a": "At 51°F inlet water (ΔT 69°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.54 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Maryland?",
+        "a": "Verdict for Maryland: Marginal (1–2 Showers Max on 36kW). At 51°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.67 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.56 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "massachusetts-tankless-water-heater-sizing",
+    "name": "Massachusetts",
+    "abbr": "MA",
+    "winterF": 44,
+    "summerF": 57,
+    "deltaT": 76,
+    "climateBand": "Cold Northeast",
+    "freezeNotes": "Indoor basement install required. Mass Save rebates strongly incentivize 0.96 UEF condensing gas or 240V hybrid heat-pump water heaters.",
+    "gas199CondGpm": 5.03,
+    "gas199NonCondGpm": 4.29,
+    "gas160CondGpm": 4.04,
+    "elec36Gpm": 3.24,
+    "elec27Gpm": 2.43,
+    "elec18Gpm": 1.62,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Massachusetts (MA) — 44°F Winter Water (ΔT 76°F)",
+    "title": "Massachusetts Tankless Water Heater Sizing — 44°F Winter Groundwater & GPM Derating",
+    "h1": "Massachusetts (MA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Massachusetts winter groundwater averages 44°F (ΔT 76°F to 120°F). Compare real winter GPM of 199k BTU gas (5.03 GPM) vs 27kW (2.43 GPM) & 36kW (3.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Massachusetts?",
+    "snippetAnswer": "Massachusetts winter groundwater drops to 44°F, requiring a 76°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.03 GPM (2.5 showers), while a 27kW electric drops to 2.43 GPM and a 36kW electric delivers 3.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Massachusetts?",
+        "a": "Utility and USGS municipal ground-temperature data places Massachusetts winter incoming cold water around 44°F (rising to ~57°F in late summer). Always size a tankless heater for the 44°F winter worst case (ΔT 76°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Massachusetts during winter?",
+        "a": "At 44°F inlet water (ΔT 76°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.03 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Massachusetts?",
+        "a": "Verdict for Massachusetts: Not Recommended (Severe Winter GPM Collapse). At 44°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.43 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "michigan-tankless-water-heater-sizing",
+    "name": "Michigan",
+    "abbr": "MI",
+    "winterF": 42,
+    "summerF": 56,
+    "deltaT": 78,
+    "climateBand": "Cold Great Lakes",
+    "freezeNotes": "42°F Great Lakes winter inlet water causes severe electric GPM collapse (27kW yields only 2.36 GPM). Specify 199k BTU condensing gas indoors.",
+    "gas199CondGpm": 4.9,
+    "gas199NonCondGpm": 4.18,
+    "gas160CondGpm": 3.94,
+    "elec36Gpm": 3.15,
+    "elec27Gpm": 2.36,
+    "elec18Gpm": 1.58,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Michigan (MI) — 42°F Winter Water (ΔT 78°F)",
+    "title": "Michigan Tankless Water Heater Sizing — 42°F Winter Groundwater & GPM Derating",
+    "h1": "Michigan (MI) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Michigan winter groundwater averages 42°F (ΔT 78°F to 120°F). Compare real winter GPM of 199k BTU gas (4.9 GPM) vs 27kW (2.36 GPM) & 36kW (3.15 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Michigan?",
+    "snippetAnswer": "Michigan winter groundwater drops to 42°F, requiring a 78°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.9 GPM (2.5 showers), while a 27kW electric drops to 2.36 GPM and a 36kW electric delivers 3.15 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Michigan?",
+        "a": "Utility and USGS municipal ground-temperature data places Michigan winter incoming cold water around 42°F (rising to ~56°F in late summer). Always size a tankless heater for the 42°F winter worst case (ΔT 78°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Michigan during winter?",
+        "a": "At 42°F inlet water (ΔT 78°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.9 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Michigan?",
+        "a": "Verdict for Michigan: Not Recommended (Severe Winter GPM Collapse). At 42°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.36 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.15 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "minnesota-tankless-water-heater-sizing",
+    "name": "Minnesota",
+    "abbr": "MN",
+    "winterF": 40,
+    "summerF": 54,
+    "deltaT": 80,
+    "climateBand": "Arctic Upper Midwest",
+    "freezeNotes": "40°F winter water (ΔT 80°F) demands maximum thermal horsepower. Never mount outdoors; keep combustion intake & condensate line inside heated envelope.",
+    "gas199CondGpm": 4.78,
+    "gas199NonCondGpm": 4.08,
+    "gas160CondGpm": 3.84,
+    "elec36Gpm": 3.07,
+    "elec27Gpm": 2.31,
+    "elec18Gpm": 1.54,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.5,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Minnesota (MN) — 40°F Winter Water (ΔT 80°F)",
+    "title": "Minnesota Tankless Water Heater Sizing — 40°F Winter Groundwater & GPM Derating",
+    "h1": "Minnesota (MN) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Minnesota winter groundwater averages 40°F (ΔT 80°F to 120°F). Compare real winter GPM of 199k BTU gas (4.78 GPM) vs 27kW (2.31 GPM) & 36kW (3.07 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Minnesota?",
+    "snippetAnswer": "Minnesota winter groundwater drops to 40°F, requiring a 80°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.78 GPM (2.4 showers), while a 27kW electric drops to 2.31 GPM and a 36kW electric delivers 3.07 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Minnesota?",
+        "a": "Utility and USGS municipal ground-temperature data places Minnesota winter incoming cold water around 40°F (rising to ~54°F in late summer). Always size a tankless heater for the 40°F winter worst case (ΔT 80°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Minnesota during winter?",
+        "a": "At 40°F inlet water (ΔT 80°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.78 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Minnesota?",
+        "a": "Verdict for Minnesota: Not Recommended (Severe Winter GPM Collapse). At 40°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.31 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.07 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "mississippi-tankless-water-heater-sizing",
+    "name": "Mississippi",
+    "abbr": "MS",
+    "winterF": 63,
+    "summerF": 75,
+    "deltaT": 57,
+    "climateBand": "Warm South",
+    "freezeNotes": "63°F winter water (ΔT 57°F) allows 160k–199k BTU gas or 27kW electric on 200A panels. Insulate exterior copper/PEX stubs for occasional Gulf freezes.",
+    "gas199CondGpm": 6.7,
+    "gas199NonCondGpm": 5.73,
+    "gas160CondGpm": 5.39,
+    "elec36Gpm": 4.31,
+    "elec27Gpm": 3.24,
+    "elec18Gpm": 2.16,
+    "gasShowers": 3.4,
+    "elec27Showers": 1.6,
+    "elec36Showers": 2.2,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Mississippi (MS) — 63°F Winter Water (ΔT 57°F)",
+    "title": "Mississippi Tankless Water Heater Sizing — 63°F Winter Groundwater & GPM Derating",
+    "h1": "Mississippi (MS) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Mississippi winter groundwater averages 63°F (ΔT 57°F to 120°F). Compare real winter GPM of 199k BTU gas (6.7 GPM) vs 27kW (3.24 GPM) & 36kW (4.31 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Mississippi?",
+    "snippetAnswer": "Mississippi winter groundwater drops to 63°F, requiring a 57°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.7 GPM (3.4 showers), while a 27kW electric drops to 3.24 GPM and a 36kW electric delivers 4.31 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Mississippi?",
+        "a": "Utility and USGS municipal ground-temperature data places Mississippi winter incoming cold water around 63°F (rising to ~75°F in late summer). Always size a tankless heater for the 63°F winter worst case (ΔT 57°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Mississippi during winter?",
+        "a": "At 63°F inlet water (ΔT 57°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.7 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Mississippi?",
+        "a": "Verdict for Mississippi: Viable on 200A Panel (27kW–36kW). At 63°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.24 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.31 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "missouri-tankless-water-heater-sizing",
+    "name": "Missouri",
+    "abbr": "MO",
+    "winterF": 51,
+    "summerF": 64,
+    "deltaT": 69,
+    "climateBand": "Moderate-Cold",
+    "freezeNotes": "Indoor basement install preferred across KC and St. Louis. Add condensate neutralizer and isolation flush kit for karst-region hard water.",
+    "gas199CondGpm": 5.54,
+    "gas199NonCondGpm": 4.73,
+    "gas160CondGpm": 4.45,
+    "elec36Gpm": 3.56,
+    "elec27Gpm": 2.67,
+    "elec18Gpm": 1.78,
+    "gasShowers": 2.8,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Missouri (MO) — 51°F Winter Water (ΔT 69°F)",
+    "title": "Missouri Tankless Water Heater Sizing — 51°F Winter Groundwater & GPM Derating",
+    "h1": "Missouri (MO) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Missouri winter groundwater averages 51°F (ΔT 69°F to 120°F). Compare real winter GPM of 199k BTU gas (5.54 GPM) vs 27kW (2.67 GPM) & 36kW (3.56 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Missouri?",
+    "snippetAnswer": "Missouri winter groundwater drops to 51°F, requiring a 69°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.54 GPM (2.8 showers), while a 27kW electric drops to 2.67 GPM and a 36kW electric delivers 3.56 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Missouri?",
+        "a": "Utility and USGS municipal ground-temperature data places Missouri winter incoming cold water around 51°F (rising to ~64°F in late summer). Always size a tankless heater for the 51°F winter worst case (ΔT 69°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Missouri during winter?",
+        "a": "At 51°F inlet water (ΔT 69°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.54 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Missouri?",
+        "a": "Verdict for Missouri: Marginal (1–2 Showers Max on 36kW). At 51°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.67 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.56 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "montana-tankless-water-heater-sizing",
+    "name": "Montana",
+    "abbr": "MT",
+    "winterF": 41,
+    "summerF": 52,
+    "deltaT": 79,
+    "climateBand": "Cold Mountain",
+    "freezeNotes": "41°F winter water plus 3,000–5,500 ft altitude derating. Size gas units with a 15% altitude buffer and install strictly indoors with sealed direct-vent.",
+    "gas199CondGpm": 4.84,
+    "gas199NonCondGpm": 4.13,
+    "gas160CondGpm": 3.89,
+    "elec36Gpm": 3.11,
+    "elec27Gpm": 2.33,
+    "elec18Gpm": 1.56,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Montana (MT) — 41°F Winter Water (ΔT 79°F)",
+    "title": "Montana Tankless Water Heater Sizing — 41°F Winter Groundwater & GPM Derating",
+    "h1": "Montana (MT) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Montana winter groundwater averages 41°F (ΔT 79°F to 120°F). Compare real winter GPM of 199k BTU gas (4.84 GPM) vs 27kW (2.33 GPM) & 36kW (3.11 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Montana?",
+    "snippetAnswer": "Montana winter groundwater drops to 41°F, requiring a 79°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.84 GPM (2.4 showers), while a 27kW electric drops to 2.33 GPM and a 36kW electric delivers 3.11 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Montana?",
+        "a": "Utility and USGS municipal ground-temperature data places Montana winter incoming cold water around 41°F (rising to ~52°F in late summer). Always size a tankless heater for the 41°F winter worst case (ΔT 79°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Montana during winter?",
+        "a": "At 41°F inlet water (ΔT 79°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.84 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Montana?",
+        "a": "Verdict for Montana: Not Recommended (Severe Winter GPM Collapse). At 41°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.33 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.11 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "nebraska-tankless-water-heater-sizing",
+    "name": "Nebraska",
+    "abbr": "NE",
+    "winterF": 46,
+    "summerF": 59,
+    "deltaT": 74,
+    "climateBand": "Cold Plains",
+    "freezeNotes": "Indoor mechanical room mandatory. Sub-zero plains wind can freeze heat exchangers through exhaust vents if a backflow damper is omitted.",
+    "gas199CondGpm": 5.16,
+    "gas199NonCondGpm": 4.41,
+    "gas160CondGpm": 4.15,
+    "elec36Gpm": 3.32,
+    "elec27Gpm": 2.49,
+    "elec18Gpm": 1.66,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Nebraska (NE) — 46°F Winter Water (ΔT 74°F)",
+    "title": "Nebraska Tankless Water Heater Sizing — 46°F Winter Groundwater & GPM Derating",
+    "h1": "Nebraska (NE) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Nebraska winter groundwater averages 46°F (ΔT 74°F to 120°F). Compare real winter GPM of 199k BTU gas (5.16 GPM) vs 27kW (2.49 GPM) & 36kW (3.32 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Nebraska?",
+    "snippetAnswer": "Nebraska winter groundwater drops to 46°F, requiring a 74°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.16 GPM (2.6 showers), while a 27kW electric drops to 2.49 GPM and a 36kW electric delivers 3.32 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Nebraska?",
+        "a": "Utility and USGS municipal ground-temperature data places Nebraska winter incoming cold water around 46°F (rising to ~59°F in late summer). Always size a tankless heater for the 46°F winter worst case (ΔT 74°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Nebraska during winter?",
+        "a": "At 46°F inlet water (ΔT 74°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.16 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Nebraska?",
+        "a": "Verdict for Nebraska: Not Recommended (Severe Winter GPM Collapse). At 46°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.49 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.32 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "nevada-tankless-water-heater-sizing",
+    "name": "Nevada",
+    "abbr": "NV",
+    "winterF": 57,
+    "summerF": 70,
+    "deltaT": 63,
+    "climateBand": "Arid Mixed",
+    "freezeNotes": "Las Vegas (60°F) vs Reno/Tahoe (44°F). Extreme water hardness in Southern NV (16–20 GPG) requires a scale filter and yearly descaling flush.",
+    "gas199CondGpm": 6.06,
+    "gas199NonCondGpm": 5.18,
+    "gas160CondGpm": 4.88,
+    "elec36Gpm": 3.9,
+    "elec27Gpm": 2.93,
+    "elec18Gpm": 1.95,
+    "gasShowers": 3,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Nevada (NV) — 57°F Winter Water (ΔT 63°F)",
+    "title": "Nevada Tankless Water Heater Sizing — 57°F Winter Groundwater & GPM Derating",
+    "h1": "Nevada (NV) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Nevada winter groundwater averages 57°F (ΔT 63°F to 120°F). Compare real winter GPM of 199k BTU gas (6.06 GPM) vs 27kW (2.93 GPM) & 36kW (3.9 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Nevada?",
+    "snippetAnswer": "Nevada winter groundwater drops to 57°F, requiring a 63°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.06 GPM (3 showers), while a 27kW electric drops to 2.93 GPM and a 36kW electric delivers 3.9 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Nevada?",
+        "a": "Utility and USGS municipal ground-temperature data places Nevada winter incoming cold water around 57°F (rising to ~70°F in late summer). Always size a tankless heater for the 57°F winter worst case (ΔT 63°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Nevada during winter?",
+        "a": "At 57°F inlet water (ΔT 63°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.06 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Nevada?",
+        "a": "Verdict for Nevada: Marginal (1–2 Showers Max on 36kW). At 57°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.93 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.9 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "new-hampshire-tankless-water-heater-sizing",
+    "name": "New Hampshire",
+    "abbr": "NH",
+    "winterF": 42,
+    "summerF": 55,
+    "deltaT": 78,
+    "climateBand": "Cold Northeast",
+    "freezeNotes": "42°F winter well water + heavy propane usage. Verify 500-gallon LP tank vaporization rate in sub-zero weather for 199k BTU units.",
+    "gas199CondGpm": 4.9,
+    "gas199NonCondGpm": 4.18,
+    "gas160CondGpm": 3.94,
+    "elec36Gpm": 3.15,
+    "elec27Gpm": 2.36,
+    "elec18Gpm": 1.58,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "New Hampshire (NH) — 42°F Winter Water (ΔT 78°F)",
+    "title": "New Hampshire Tankless Water Heater Sizing — 42°F Winter Groundwater & GPM Derating",
+    "h1": "New Hampshire (NH) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "New Hampshire winter groundwater averages 42°F (ΔT 78°F to 120°F). Compare real winter GPM of 199k BTU gas (4.9 GPM) vs 27kW (2.36 GPM) & 36kW (3.15 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in New Hampshire?",
+    "snippetAnswer": "New Hampshire winter groundwater drops to 42°F, requiring a 78°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.9 GPM (2.5 showers), while a 27kW electric drops to 2.36 GPM and a 36kW electric delivers 3.15 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in New Hampshire?",
+        "a": "Utility and USGS municipal ground-temperature data places New Hampshire winter incoming cold water around 42°F (rising to ~55°F in late summer). Always size a tankless heater for the 42°F winter worst case (ΔT 78°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in New Hampshire during winter?",
+        "a": "At 42°F inlet water (ΔT 78°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.9 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in New Hampshire?",
+        "a": "Verdict for New Hampshire: Not Recommended (Severe Winter GPM Collapse). At 42°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.36 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.15 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "new-jersey-tankless-water-heater-sizing",
+    "name": "New Jersey",
+    "abbr": "NJ",
+    "winterF": 49,
+    "summerF": 62,
+    "deltaT": 71,
+    "climateBand": "Cold-Moderate",
+    "freezeNotes": "Indoor basement or utility closet. Older 100A/150A suburban panels cannot support whole-house electric tankless—condensing gas or 30A HPWH wins.",
+    "gas199CondGpm": 5.38,
+    "gas199NonCondGpm": 4.6,
+    "gas160CondGpm": 4.33,
+    "elec36Gpm": 3.46,
+    "elec27Gpm": 2.6,
+    "elec18Gpm": 1.73,
+    "gasShowers": 2.7,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "New Jersey (NJ) — 49°F Winter Water (ΔT 71°F)",
+    "title": "New Jersey Tankless Water Heater Sizing — 49°F Winter Groundwater & GPM Derating",
+    "h1": "New Jersey (NJ) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "New Jersey winter groundwater averages 49°F (ΔT 71°F to 120°F). Compare real winter GPM of 199k BTU gas (5.38 GPM) vs 27kW (2.6 GPM) & 36kW (3.46 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in New Jersey?",
+    "snippetAnswer": "New Jersey winter groundwater drops to 49°F, requiring a 71°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.38 GPM (2.7 showers), while a 27kW electric drops to 2.6 GPM and a 36kW electric delivers 3.46 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in New Jersey?",
+        "a": "Utility and USGS municipal ground-temperature data places New Jersey winter incoming cold water around 49°F (rising to ~62°F in late summer). Always size a tankless heater for the 49°F winter worst case (ΔT 71°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in New Jersey during winter?",
+        "a": "At 49°F inlet water (ΔT 71°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.38 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in New Jersey?",
+        "a": "Verdict for New Jersey: Marginal (1–2 Showers Max on 36kW). At 49°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.6 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.46 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "new-mexico-tankless-water-heater-sizing",
+    "name": "New Mexico",
+    "abbr": "NM",
+    "winterF": 53,
+    "summerF": 66,
+    "deltaT": 67,
+    "climateBand": "High Desert",
+    "freezeNotes": "Albuquerque/Santa Fe elevation (5,000–7,000 ft) derates gas BTU output by 12–20%. Choose altitude-compensated condensing models like Navien/Rinnai.",
+    "gas199CondGpm": 5.7,
+    "gas199NonCondGpm": 4.87,
+    "gas160CondGpm": 4.59,
+    "elec36Gpm": 3.67,
+    "elec27Gpm": 2.75,
+    "elec18Gpm": 1.83,
+    "gasShowers": 2.9,
+    "elec27Showers": 1.4,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "New Mexico (NM) — 53°F Winter Water (ΔT 67°F)",
+    "title": "New Mexico Tankless Water Heater Sizing — 53°F Winter Groundwater & GPM Derating",
+    "h1": "New Mexico (NM) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "New Mexico winter groundwater averages 53°F (ΔT 67°F to 120°F). Compare real winter GPM of 199k BTU gas (5.7 GPM) vs 27kW (2.75 GPM) & 36kW (3.67 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in New Mexico?",
+    "snippetAnswer": "New Mexico winter groundwater drops to 53°F, requiring a 67°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.7 GPM (2.9 showers), while a 27kW electric drops to 2.75 GPM and a 36kW electric delivers 3.67 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in New Mexico?",
+        "a": "Utility and USGS municipal ground-temperature data places New Mexico winter incoming cold water around 53°F (rising to ~66°F in late summer). Always size a tankless heater for the 53°F winter worst case (ΔT 67°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in New Mexico during winter?",
+        "a": "At 53°F inlet water (ΔT 67°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.7 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in New Mexico?",
+        "a": "Verdict for New Mexico: Marginal (1–2 Showers Max on 36kW). At 53°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.75 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.67 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "new-york-tankless-water-heater-sizing",
+    "name": "New York",
+    "abbr": "NY",
+    "winterF": 44,
+    "summerF": 58,
+    "deltaT": 76,
+    "climateBand": "Cold Northeast",
+    "freezeNotes": "NYC Catskill water and Upstate wells run 41–46°F in January. Indoor direct-vent condensing gas or hybrid HPWH avoids brutal electric panel traps.",
+    "gas199CondGpm": 5.03,
+    "gas199NonCondGpm": 4.29,
+    "gas160CondGpm": 4.04,
+    "elec36Gpm": 3.24,
+    "elec27Gpm": 2.43,
+    "elec18Gpm": 1.62,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "New York (NY) — 44°F Winter Water (ΔT 76°F)",
+    "title": "New York Tankless Water Heater Sizing — 44°F Winter Groundwater & GPM Derating",
+    "h1": "New York (NY) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "New York winter groundwater averages 44°F (ΔT 76°F to 120°F). Compare real winter GPM of 199k BTU gas (5.03 GPM) vs 27kW (2.43 GPM) & 36kW (3.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in New York?",
+    "snippetAnswer": "New York winter groundwater drops to 44°F, requiring a 76°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.03 GPM (2.5 showers), while a 27kW electric drops to 2.43 GPM and a 36kW electric delivers 3.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in New York?",
+        "a": "Utility and USGS municipal ground-temperature data places New York winter incoming cold water around 44°F (rising to ~58°F in late summer). Always size a tankless heater for the 44°F winter worst case (ΔT 76°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in New York during winter?",
+        "a": "At 44°F inlet water (ΔT 76°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.03 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in New York?",
+        "a": "Verdict for New York: Not Recommended (Severe Winter GPM Collapse). At 44°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.43 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "north-carolina-tankless-water-heater-sizing",
+    "name": "North Carolina",
+    "abbr": "NC",
+    "winterF": 57,
+    "summerF": 69,
+    "deltaT": 63,
+    "climateBand": "Moderate Southeast",
+    "freezeNotes": "Piedmont/Coastal NC (57–60°F) allows indoor or freeze-protected garage installs; Blue Ridge mountains require 48°F cold-zone sizing.",
+    "gas199CondGpm": 6.06,
+    "gas199NonCondGpm": 5.18,
+    "gas160CondGpm": 4.88,
+    "elec36Gpm": 3.9,
+    "elec27Gpm": 2.93,
+    "elec18Gpm": 1.95,
+    "gasShowers": 3,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "North Carolina (NC) — 57°F Winter Water (ΔT 63°F)",
+    "title": "North Carolina Tankless Water Heater Sizing — 57°F Winter Groundwater & GPM Derating",
+    "h1": "North Carolina (NC) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "North Carolina winter groundwater averages 57°F (ΔT 63°F to 120°F). Compare real winter GPM of 199k BTU gas (6.06 GPM) vs 27kW (2.93 GPM) & 36kW (3.9 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in North Carolina?",
+    "snippetAnswer": "North Carolina winter groundwater drops to 57°F, requiring a 63°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.06 GPM (3 showers), while a 27kW electric drops to 2.93 GPM and a 36kW electric delivers 3.9 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in North Carolina?",
+        "a": "Utility and USGS municipal ground-temperature data places North Carolina winter incoming cold water around 57°F (rising to ~69°F in late summer). Always size a tankless heater for the 57°F winter worst case (ΔT 63°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in North Carolina during winter?",
+        "a": "At 57°F inlet water (ΔT 63°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.06 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in North Carolina?",
+        "a": "Verdict for North Carolina: Marginal (1–2 Showers Max on 36kW). At 57°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.93 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.9 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "north-dakota-tankless-water-heater-sizing",
+    "name": "North Dakota",
+    "abbr": "ND",
+    "winterF": 39,
+    "summerF": 52,
+    "deltaT": 81,
+    "climateBand": "Arctic Plains",
+    "freezeNotes": "39°F winter water (ΔT 81°F) is among the coldest in the Lower 48. Indoor direct-vent 199k BTU condensing gas is mandatory for multi-bath homes.",
+    "gas199CondGpm": 4.72,
+    "gas199NonCondGpm": 4.03,
+    "gas160CondGpm": 3.79,
+    "elec36Gpm": 3.04,
+    "elec27Gpm": 2.28,
+    "elec18Gpm": 1.52,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.1,
+    "elec36Showers": 1.5,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "North Dakota (ND) — 39°F Winter Water (ΔT 81°F)",
+    "title": "North Dakota Tankless Water Heater Sizing — 39°F Winter Groundwater & GPM Derating",
+    "h1": "North Dakota (ND) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "North Dakota winter groundwater averages 39°F (ΔT 81°F to 120°F). Compare real winter GPM of 199k BTU gas (4.72 GPM) vs 27kW (2.28 GPM) & 36kW (3.04 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in North Dakota?",
+    "snippetAnswer": "North Dakota winter groundwater drops to 39°F, requiring a 81°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.72 GPM (2.4 showers), while a 27kW electric drops to 2.28 GPM and a 36kW electric delivers 3.04 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in North Dakota?",
+        "a": "Utility and USGS municipal ground-temperature data places North Dakota winter incoming cold water around 39°F (rising to ~52°F in late summer). Always size a tankless heater for the 39°F winter worst case (ΔT 81°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in North Dakota during winter?",
+        "a": "At 39°F inlet water (ΔT 81°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.72 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in North Dakota?",
+        "a": "Verdict for North Dakota: Not Recommended (Severe Winter GPM Collapse). At 39°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.28 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.04 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "ohio-tankless-water-heater-sizing",
+    "name": "Ohio",
+    "abbr": "OH",
+    "winterF": 47,
+    "summerF": 60,
+    "deltaT": 73,
+    "climateBand": "Cold Midwest",
+    "freezeNotes": "47°F winter groundwater (ΔT 73°F). Indoor basement install with 2\" Schedule 40 PVC venting and condensate neutralizer before floor drain.",
+    "gas199CondGpm": 5.23,
+    "gas199NonCondGpm": 4.47,
+    "gas160CondGpm": 4.21,
+    "elec36Gpm": 3.37,
+    "elec27Gpm": 2.53,
+    "elec18Gpm": 1.68,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Ohio (OH) — 47°F Winter Water (ΔT 73°F)",
+    "title": "Ohio Tankless Water Heater Sizing — 47°F Winter Groundwater & GPM Derating",
+    "h1": "Ohio (OH) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Ohio winter groundwater averages 47°F (ΔT 73°F to 120°F). Compare real winter GPM of 199k BTU gas (5.23 GPM) vs 27kW (2.53 GPM) & 36kW (3.37 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Ohio?",
+    "snippetAnswer": "Ohio winter groundwater drops to 47°F, requiring a 73°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.23 GPM (2.6 showers), while a 27kW electric drops to 2.53 GPM and a 36kW electric delivers 3.37 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Ohio?",
+        "a": "Utility and USGS municipal ground-temperature data places Ohio winter incoming cold water around 47°F (rising to ~60°F in late summer). Always size a tankless heater for the 47°F winter worst case (ΔT 73°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Ohio during winter?",
+        "a": "At 47°F inlet water (ΔT 73°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.23 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Ohio?",
+        "a": "Verdict for Ohio: Not Recommended (Severe Winter GPM Collapse). At 47°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.53 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.37 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "oklahoma-tankless-water-heater-sizing",
+    "name": "Oklahoma",
+    "abbr": "OK",
+    "winterF": 57,
+    "summerF": 70,
+    "deltaT": 63,
+    "climateBand": "Moderate-Warm",
+    "freezeNotes": "Indoor garage or utility closet preferred due to sudden arctic fronts. 199k BTU condensing gas yields 6.07 GPM even in January.",
+    "gas199CondGpm": 6.06,
+    "gas199NonCondGpm": 5.18,
+    "gas160CondGpm": 4.88,
+    "elec36Gpm": 3.9,
+    "elec27Gpm": 2.93,
+    "elec18Gpm": 1.95,
+    "gasShowers": 3,
+    "elec27Showers": 1.5,
+    "elec36Showers": 2,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Oklahoma (OK) — 57°F Winter Water (ΔT 63°F)",
+    "title": "Oklahoma Tankless Water Heater Sizing — 57°F Winter Groundwater & GPM Derating",
+    "h1": "Oklahoma (OK) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Oklahoma winter groundwater averages 57°F (ΔT 63°F to 120°F). Compare real winter GPM of 199k BTU gas (6.06 GPM) vs 27kW (2.93 GPM) & 36kW (3.9 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Oklahoma?",
+    "snippetAnswer": "Oklahoma winter groundwater drops to 57°F, requiring a 63°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.06 GPM (3 showers), while a 27kW electric drops to 2.93 GPM and a 36kW electric delivers 3.9 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Oklahoma?",
+        "a": "Utility and USGS municipal ground-temperature data places Oklahoma winter incoming cold water around 57°F (rising to ~70°F in late summer). Always size a tankless heater for the 57°F winter worst case (ΔT 63°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Oklahoma during winter?",
+        "a": "At 57°F inlet water (ΔT 63°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.06 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Oklahoma?",
+        "a": "Verdict for Oklahoma: Marginal (1–2 Showers Max on 36kW). At 57°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.93 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.9 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "oregon-tankless-water-heater-sizing",
+    "name": "Oregon",
+    "abbr": "OR",
+    "winterF": 49,
+    "summerF": 59,
+    "deltaT": 71,
+    "climateBand": "Cool Pacific NW",
+    "freezeNotes": "Mild air but cold Cascade snowmelt water (48–50°F). Electric tankless struggles on older 150A panels; 199k BTU gas or 240V HPWH is ideal.",
+    "gas199CondGpm": 5.38,
+    "gas199NonCondGpm": 4.6,
+    "gas160CondGpm": 4.33,
+    "elec36Gpm": 3.46,
+    "elec27Gpm": 2.6,
+    "elec18Gpm": 1.73,
+    "gasShowers": 2.7,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Oregon (OR) — 49°F Winter Water (ΔT 71°F)",
+    "title": "Oregon Tankless Water Heater Sizing — 49°F Winter Groundwater & GPM Derating",
+    "h1": "Oregon (OR) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Oregon winter groundwater averages 49°F (ΔT 71°F to 120°F). Compare real winter GPM of 199k BTU gas (5.38 GPM) vs 27kW (2.6 GPM) & 36kW (3.46 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Oregon?",
+    "snippetAnswer": "Oregon winter groundwater drops to 49°F, requiring a 71°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.38 GPM (2.7 showers), while a 27kW electric drops to 2.6 GPM and a 36kW electric delivers 3.46 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Oregon?",
+        "a": "Utility and USGS municipal ground-temperature data places Oregon winter incoming cold water around 49°F (rising to ~59°F in late summer). Always size a tankless heater for the 49°F winter worst case (ΔT 71°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Oregon during winter?",
+        "a": "At 49°F inlet water (ΔT 71°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.38 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Oregon?",
+        "a": "Verdict for Oregon: Marginal (1–2 Showers Max on 36kW). At 49°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.6 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.46 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "pennsylvania-tankless-water-heater-sizing",
+    "name": "Pennsylvania",
+    "abbr": "PA",
+    "winterF": 47,
+    "summerF": 60,
+    "deltaT": 73,
+    "climateBand": "Cold Mid-Atlantic",
+    "freezeNotes": "47°F winter water across Pittsburgh/Philly suburbs. Indoor basement mounting with dedicated 3/4\" or 1\" black iron gas trunk prevents flameout.",
+    "gas199CondGpm": 5.23,
+    "gas199NonCondGpm": 4.47,
+    "gas160CondGpm": 4.21,
+    "elec36Gpm": 3.37,
+    "elec27Gpm": 2.53,
+    "elec18Gpm": 1.68,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Pennsylvania (PA) — 47°F Winter Water (ΔT 73°F)",
+    "title": "Pennsylvania Tankless Water Heater Sizing — 47°F Winter Groundwater & GPM Derating",
+    "h1": "Pennsylvania (PA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Pennsylvania winter groundwater averages 47°F (ΔT 73°F to 120°F). Compare real winter GPM of 199k BTU gas (5.23 GPM) vs 27kW (2.53 GPM) & 36kW (3.37 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Pennsylvania?",
+    "snippetAnswer": "Pennsylvania winter groundwater drops to 47°F, requiring a 73°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.23 GPM (2.6 showers), while a 27kW electric drops to 2.53 GPM and a 36kW electric delivers 3.37 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Pennsylvania?",
+        "a": "Utility and USGS municipal ground-temperature data places Pennsylvania winter incoming cold water around 47°F (rising to ~60°F in late summer). Always size a tankless heater for the 47°F winter worst case (ΔT 73°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Pennsylvania during winter?",
+        "a": "At 47°F inlet water (ΔT 73°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.23 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Pennsylvania?",
+        "a": "Verdict for Pennsylvania: Not Recommended (Severe Winter GPM Collapse). At 47°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.53 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.37 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "rhode-island-tankless-water-heater-sizing",
+    "name": "Rhode Island",
+    "abbr": "RI",
+    "winterF": 46,
+    "summerF": 59,
+    "deltaT": 74,
+    "climateBand": "Cold Coastal",
+    "freezeNotes": "Indoor basement install required. Salt-air coastal corrosion makes Category IV PVC venting vastly longer-lasting than Category III stainless.",
+    "gas199CondGpm": 5.16,
+    "gas199NonCondGpm": 4.41,
+    "gas160CondGpm": 4.15,
+    "elec36Gpm": 3.32,
+    "elec27Gpm": 2.49,
+    "elec18Gpm": 1.66,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Rhode Island (RI) — 46°F Winter Water (ΔT 74°F)",
+    "title": "Rhode Island Tankless Water Heater Sizing — 46°F Winter Groundwater & GPM Derating",
+    "h1": "Rhode Island (RI) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Rhode Island winter groundwater averages 46°F (ΔT 74°F to 120°F). Compare real winter GPM of 199k BTU gas (5.16 GPM) vs 27kW (2.49 GPM) & 36kW (3.32 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Rhode Island?",
+    "snippetAnswer": "Rhode Island winter groundwater drops to 46°F, requiring a 74°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.16 GPM (2.6 showers), while a 27kW electric drops to 2.49 GPM and a 36kW electric delivers 3.32 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Rhode Island?",
+        "a": "Utility and USGS municipal ground-temperature data places Rhode Island winter incoming cold water around 46°F (rising to ~59°F in late summer). Always size a tankless heater for the 46°F winter worst case (ΔT 74°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Rhode Island during winter?",
+        "a": "At 46°F inlet water (ΔT 74°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.16 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Rhode Island?",
+        "a": "Verdict for Rhode Island: Not Recommended (Severe Winter GPM Collapse). At 46°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.49 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.32 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "south-carolina-tankless-water-heater-sizing",
+    "name": "South Carolina",
+    "abbr": "SC",
+    "winterF": 61,
+    "summerF": 73,
+    "deltaT": 59,
+    "climateBand": "Warm Coastal",
+    "freezeNotes": "61°F winter water (ΔT 59°F). Outdoor units common in Charleston/Myrtle Beach with freeze-protection power backup; check 200A load before electric.",
+    "gas199CondGpm": 6.48,
+    "gas199NonCondGpm": 5.53,
+    "gas160CondGpm": 5.21,
+    "elec36Gpm": 4.17,
+    "elec27Gpm": 3.13,
+    "elec18Gpm": 2.08,
+    "gasShowers": 3.2,
+    "elec27Showers": 1.6,
+    "elec36Showers": 2.1,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "South Carolina (SC) — 61°F Winter Water (ΔT 59°F)",
+    "title": "South Carolina Tankless Water Heater Sizing — 61°F Winter Groundwater & GPM Derating",
+    "h1": "South Carolina (SC) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "South Carolina winter groundwater averages 61°F (ΔT 59°F to 120°F). Compare real winter GPM of 199k BTU gas (6.48 GPM) vs 27kW (3.13 GPM) & 36kW (4.17 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in South Carolina?",
+    "snippetAnswer": "South Carolina winter groundwater drops to 61°F, requiring a 59°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.48 GPM (3.2 showers), while a 27kW electric drops to 3.13 GPM and a 36kW electric delivers 4.17 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in South Carolina?",
+        "a": "Utility and USGS municipal ground-temperature data places South Carolina winter incoming cold water around 61°F (rising to ~73°F in late summer). Always size a tankless heater for the 61°F winter worst case (ΔT 59°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in South Carolina during winter?",
+        "a": "At 61°F inlet water (ΔT 59°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.48 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in South Carolina?",
+        "a": "Verdict for South Carolina: Viable on 200A Panel (27kW–36kW). At 61°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.13 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.17 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "south-dakota-tankless-water-heater-sizing",
+    "name": "South Dakota",
+    "abbr": "SD",
+    "winterF": 41,
+    "summerF": 54,
+    "deltaT": 79,
+    "climateBand": "Cold Plains",
+    "freezeNotes": "41°F winter inlet water (ΔT 79°F). Strictly indoor heated space with sealed 2-pipe concentric or dual-PVC intake/exhaust and freeze check valve.",
+    "gas199CondGpm": 4.84,
+    "gas199NonCondGpm": 4.13,
+    "gas160CondGpm": 3.89,
+    "elec36Gpm": 3.11,
+    "elec27Gpm": 2.33,
+    "elec18Gpm": 1.56,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "South Dakota (SD) — 41°F Winter Water (ΔT 79°F)",
+    "title": "South Dakota Tankless Water Heater Sizing — 41°F Winter Groundwater & GPM Derating",
+    "h1": "South Dakota (SD) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "South Dakota winter groundwater averages 41°F (ΔT 79°F to 120°F). Compare real winter GPM of 199k BTU gas (4.84 GPM) vs 27kW (2.33 GPM) & 36kW (3.11 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in South Dakota?",
+    "snippetAnswer": "South Dakota winter groundwater drops to 41°F, requiring a 79°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.84 GPM (2.4 showers), while a 27kW electric drops to 2.33 GPM and a 36kW electric delivers 3.11 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in South Dakota?",
+        "a": "Utility and USGS municipal ground-temperature data places South Dakota winter incoming cold water around 41°F (rising to ~54°F in late summer). Always size a tankless heater for the 41°F winter worst case (ΔT 79°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in South Dakota during winter?",
+        "a": "At 41°F inlet water (ΔT 79°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.84 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in South Dakota?",
+        "a": "Verdict for South Dakota: Not Recommended (Severe Winter GPM Collapse). At 41°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.33 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.11 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "tennessee-tankless-water-heater-sizing",
+    "name": "Tennessee",
+    "abbr": "TN",
+    "winterF": 56,
+    "summerF": 68,
+    "deltaT": 64,
+    "climateBand": "Moderate South",
+    "freezeNotes": "56°F winter groundwater (ΔT 64°F). Very favorable for 180k–199k BTU condensing gas (5.97 GPM winter output) and hybrid heat-pump water heaters.",
+    "gas199CondGpm": 5.97,
+    "gas199NonCondGpm": 5.1,
+    "gas160CondGpm": 4.8,
+    "elec36Gpm": 3.84,
+    "elec27Gpm": 2.88,
+    "elec18Gpm": 1.92,
+    "gasShowers": 3,
+    "elec27Showers": 1.4,
+    "elec36Showers": 1.9,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Tennessee (TN) — 56°F Winter Water (ΔT 64°F)",
+    "title": "Tennessee Tankless Water Heater Sizing — 56°F Winter Groundwater & GPM Derating",
+    "h1": "Tennessee (TN) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Tennessee winter groundwater averages 56°F (ΔT 64°F to 120°F). Compare real winter GPM of 199k BTU gas (5.97 GPM) vs 27kW (2.88 GPM) & 36kW (3.84 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Tennessee?",
+    "snippetAnswer": "Tennessee winter groundwater drops to 56°F, requiring a 64°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.97 GPM (3 showers), while a 27kW electric drops to 2.88 GPM and a 36kW electric delivers 3.84 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Tennessee?",
+        "a": "Utility and USGS municipal ground-temperature data places Tennessee winter incoming cold water around 56°F (rising to ~68°F in late summer). Always size a tankless heater for the 56°F winter worst case (ΔT 64°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Tennessee during winter?",
+        "a": "At 56°F inlet water (ΔT 64°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.97 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Tennessee?",
+        "a": "Verdict for Tennessee: Marginal (1–2 Showers Max on 36kW). At 56°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.88 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.84 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "texas-tankless-water-heater-sizing",
+    "name": "Texas",
+    "abbr": "TX",
+    "winterF": 62,
+    "summerF": 76,
+    "deltaT": 58,
+    "climateBand": "Warm South-Central",
+    "freezeNotes": "62°F average (Dallas 57°F, Houston/Austin 65°F). After the 2021 freeze, indoor attic/garage installs with automatic drain-down solenoid valves are best practice.",
+    "gas199CondGpm": 6.59,
+    "gas199NonCondGpm": 5.63,
+    "gas160CondGpm": 5.3,
+    "elec36Gpm": 4.24,
+    "elec27Gpm": 3.18,
+    "elec18Gpm": 2.12,
+    "gasShowers": 3.3,
+    "elec27Showers": 1.6,
+    "elec36Showers": 2.1,
+    "elecViable": "Viable on 200A Panel (27kW–36kW)",
+    "shortLabel": "Texas (TX) — 62°F Winter Water (ΔT 58°F)",
+    "title": "Texas Tankless Water Heater Sizing — 62°F Winter Groundwater & GPM Derating",
+    "h1": "Texas (TX) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Texas winter groundwater averages 62°F (ΔT 58°F to 120°F). Compare real winter GPM of 199k BTU gas (6.59 GPM) vs 27kW (3.18 GPM) & 36kW (4.24 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Texas?",
+    "snippetAnswer": "Texas winter groundwater drops to 62°F, requiring a 58°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 6.59 GPM (3.3 showers), while a 27kW electric drops to 3.18 GPM and a 36kW electric delivers 4.24 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Texas?",
+        "a": "Utility and USGS municipal ground-temperature data places Texas winter incoming cold water around 62°F (rising to ~76°F in late summer). Always size a tankless heater for the 62°F winter worst case (ΔT 58°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Texas during winter?",
+        "a": "At 62°F inlet water (ΔT 58°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 6.59 GPM—enough for 3 full 2.0 GPM showers simultaneously (or 4 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Texas?",
+        "a": "Verdict for Texas: Viable on 200A Panel (27kW–36kW). At 62°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 3.18 GPM and a 36kW unit (4× 40A = 160A breakers) produces 4.24 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "utah-tankless-water-heater-sizing",
+    "name": "Utah",
+    "abbr": "UT",
+    "winterF": 45,
+    "summerF": 57,
+    "deltaT": 75,
+    "climateBand": "Cold Mountain",
+    "freezeNotes": "45°F Wasatch snowmelt water + 4,300+ ft elevation derating (~10–15% BTU derate). Hard water requires scale cartridge + indoor condensing install.",
+    "gas199CondGpm": 5.09,
+    "gas199NonCondGpm": 4.35,
+    "gas160CondGpm": 4.1,
+    "elec36Gpm": 3.28,
+    "elec27Gpm": 2.46,
+    "elec18Gpm": 1.64,
+    "gasShowers": 2.5,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Utah (UT) — 45°F Winter Water (ΔT 75°F)",
+    "title": "Utah Tankless Water Heater Sizing — 45°F Winter Groundwater & GPM Derating",
+    "h1": "Utah (UT) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Utah winter groundwater averages 45°F (ΔT 75°F to 120°F). Compare real winter GPM of 199k BTU gas (5.09 GPM) vs 27kW (2.46 GPM) & 36kW (3.28 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Utah?",
+    "snippetAnswer": "Utah winter groundwater drops to 45°F, requiring a 75°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.09 GPM (2.5 showers), while a 27kW electric drops to 2.46 GPM and a 36kW electric delivers 3.28 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Utah?",
+        "a": "Utility and USGS municipal ground-temperature data places Utah winter incoming cold water around 45°F (rising to ~57°F in late summer). Always size a tankless heater for the 45°F winter worst case (ΔT 75°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Utah during winter?",
+        "a": "At 45°F inlet water (ΔT 75°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.09 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Utah?",
+        "a": "Verdict for Utah: Not Recommended (Severe Winter GPM Collapse). At 45°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.46 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.28 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "vermont-tankless-water-heater-sizing",
+    "name": "Vermont",
+    "abbr": "VT",
+    "winterF": 41,
+    "summerF": 53,
+    "deltaT": 79,
+    "climateBand": "Cold Northeast",
+    "freezeNotes": "41°F winter well water (ΔT 79°F). Heavy propane market—ensure 2-stage regulator and minimum 3/4\" pipe run to feed 199k BTU cold-weather loads.",
+    "gas199CondGpm": 4.84,
+    "gas199NonCondGpm": 4.13,
+    "gas160CondGpm": 3.89,
+    "elec36Gpm": 3.11,
+    "elec27Gpm": 2.33,
+    "elec18Gpm": 1.56,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Vermont (VT) — 41°F Winter Water (ΔT 79°F)",
+    "title": "Vermont Tankless Water Heater Sizing — 41°F Winter Groundwater & GPM Derating",
+    "h1": "Vermont (VT) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Vermont winter groundwater averages 41°F (ΔT 79°F to 120°F). Compare real winter GPM of 199k BTU gas (4.84 GPM) vs 27kW (2.33 GPM) & 36kW (3.11 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Vermont?",
+    "snippetAnswer": "Vermont winter groundwater drops to 41°F, requiring a 79°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.84 GPM (2.4 showers), while a 27kW electric drops to 2.33 GPM and a 36kW electric delivers 3.11 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Vermont?",
+        "a": "Utility and USGS municipal ground-temperature data places Vermont winter incoming cold water around 41°F (rising to ~53°F in late summer). Always size a tankless heater for the 41°F winter worst case (ΔT 79°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Vermont during winter?",
+        "a": "At 41°F inlet water (ΔT 79°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.84 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Vermont?",
+        "a": "Verdict for Vermont: Not Recommended (Severe Winter GPM Collapse). At 41°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.33 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.11 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "virginia-tankless-water-heater-sizing",
+    "name": "Virginia",
+    "abbr": "VA",
+    "winterF": 53,
+    "summerF": 66,
+    "deltaT": 67,
+    "climateBand": "Moderate Mid-Atlantic",
+    "freezeNotes": "53°F winter water (ΔT 67°F). Indoor utility closet or basement preferred. 199k BTU gas runs 2.8 simultaneous winter showers effortlessly.",
+    "gas199CondGpm": 5.7,
+    "gas199NonCondGpm": 4.87,
+    "gas160CondGpm": 4.59,
+    "elec36Gpm": 3.67,
+    "elec27Gpm": 2.75,
+    "elec18Gpm": 1.83,
+    "gasShowers": 2.9,
+    "elec27Showers": 1.4,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "Virginia (VA) — 53°F Winter Water (ΔT 67°F)",
+    "title": "Virginia Tankless Water Heater Sizing — 53°F Winter Groundwater & GPM Derating",
+    "h1": "Virginia (VA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Virginia winter groundwater averages 53°F (ΔT 67°F to 120°F). Compare real winter GPM of 199k BTU gas (5.7 GPM) vs 27kW (2.75 GPM) & 36kW (3.67 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Virginia?",
+    "snippetAnswer": "Virginia winter groundwater drops to 53°F, requiring a 67°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.7 GPM (2.9 showers), while a 27kW electric drops to 2.75 GPM and a 36kW electric delivers 3.67 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Virginia?",
+        "a": "Utility and USGS municipal ground-temperature data places Virginia winter incoming cold water around 53°F (rising to ~66°F in late summer). Always size a tankless heater for the 53°F winter worst case (ΔT 67°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Virginia during winter?",
+        "a": "At 53°F inlet water (ΔT 67°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.7 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Virginia?",
+        "a": "Verdict for Virginia: Marginal (1–2 Showers Max on 36kW). At 53°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.75 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.67 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "washington-tankless-water-heater-sizing",
+    "name": "Washington",
+    "abbr": "WA",
+    "winterF": 47,
+    "summerF": 57,
+    "deltaT": 73,
+    "climateBand": "Cool Pacific NW",
+    "freezeNotes": "Glacial/mountain runoff keeps winter water 46–48°F despite mild air. Cheap hydro power tempts buyers into 27kW–36kW electric, but watch the 200A panel trap!",
+    "gas199CondGpm": 5.23,
+    "gas199NonCondGpm": 4.47,
+    "gas160CondGpm": 4.21,
+    "elec36Gpm": 3.37,
+    "elec27Gpm": 2.53,
+    "elec18Gpm": 1.68,
+    "gasShowers": 2.6,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.7,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Washington (WA) — 47°F Winter Water (ΔT 73°F)",
+    "title": "Washington Tankless Water Heater Sizing — 47°F Winter Groundwater & GPM Derating",
+    "h1": "Washington (WA) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Washington winter groundwater averages 47°F (ΔT 73°F to 120°F). Compare real winter GPM of 199k BTU gas (5.23 GPM) vs 27kW (2.53 GPM) & 36kW (3.37 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Washington?",
+    "snippetAnswer": "Washington winter groundwater drops to 47°F, requiring a 73°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.23 GPM (2.6 showers), while a 27kW electric drops to 2.53 GPM and a 36kW electric delivers 3.37 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Washington?",
+        "a": "Utility and USGS municipal ground-temperature data places Washington winter incoming cold water around 47°F (rising to ~57°F in late summer). Always size a tankless heater for the 47°F winter worst case (ΔT 73°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Washington during winter?",
+        "a": "At 47°F inlet water (ΔT 73°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.23 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Washington?",
+        "a": "Verdict for Washington: Not Recommended (Severe Winter GPM Collapse). At 47°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.53 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.37 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "west-virginia-tankless-water-heater-sizing",
+    "name": "West Virginia",
+    "abbr": "WV",
+    "winterF": 50,
+    "summerF": 62,
+    "deltaT": 70,
+    "climateBand": "Cold-Moderate Appalachian",
+    "freezeNotes": "50°F winter groundwater (ΔT 70°F). Indoor basement install with sealed combustion and scale protection for rural well water.",
+    "gas199CondGpm": 5.46,
+    "gas199NonCondGpm": 4.66,
+    "gas160CondGpm": 4.39,
+    "elec36Gpm": 3.51,
+    "elec27Gpm": 2.63,
+    "elec18Gpm": 1.76,
+    "gasShowers": 2.7,
+    "elec27Showers": 1.3,
+    "elec36Showers": 1.8,
+    "elecViable": "Marginal (1–2 Showers Max on 36kW)",
+    "shortLabel": "West Virginia (WV) — 50°F Winter Water (ΔT 70°F)",
+    "title": "West Virginia Tankless Water Heater Sizing — 50°F Winter Groundwater & GPM Derating",
+    "h1": "West Virginia (WV) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "West Virginia winter groundwater averages 50°F (ΔT 70°F to 120°F). Compare real winter GPM of 199k BTU gas (5.46 GPM) vs 27kW (2.63 GPM) & 36kW (3.51 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in West Virginia?",
+    "snippetAnswer": "West Virginia winter groundwater drops to 50°F, requiring a 70°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 5.46 GPM (2.7 showers), while a 27kW electric drops to 2.63 GPM and a 36kW electric delivers 3.51 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in West Virginia?",
+        "a": "Utility and USGS municipal ground-temperature data places West Virginia winter incoming cold water around 50°F (rising to ~62°F in late summer). Always size a tankless heater for the 50°F winter worst case (ΔT 70°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in West Virginia during winter?",
+        "a": "At 50°F inlet water (ΔT 70°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 5.46 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in West Virginia?",
+        "a": "Verdict for West Virginia: Marginal (1–2 Showers Max on 36kW). At 50°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.63 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.51 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "wisconsin-tankless-water-heater-sizing",
+    "name": "Wisconsin",
+    "abbr": "WI",
+    "winterF": 41,
+    "summerF": 55,
+    "deltaT": 79,
+    "climateBand": "Cold Great Lakes",
+    "freezeNotes": "41°F winter inlet water (ΔT 79°F). Whole-house electric tankless collapses to 2.3–3.1 GPM; specify indoor 199k BTU condensing gas with PVC venting.",
+    "gas199CondGpm": 4.84,
+    "gas199NonCondGpm": 4.13,
+    "gas160CondGpm": 3.89,
+    "elec36Gpm": 3.11,
+    "elec27Gpm": 2.33,
+    "elec18Gpm": 1.56,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.6,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Wisconsin (WI) — 41°F Winter Water (ΔT 79°F)",
+    "title": "Wisconsin Tankless Water Heater Sizing — 41°F Winter Groundwater & GPM Derating",
+    "h1": "Wisconsin (WI) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Wisconsin winter groundwater averages 41°F (ΔT 79°F to 120°F). Compare real winter GPM of 199k BTU gas (4.84 GPM) vs 27kW (2.33 GPM) & 36kW (3.11 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Wisconsin?",
+    "snippetAnswer": "Wisconsin winter groundwater drops to 41°F, requiring a 79°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.84 GPM (2.4 showers), while a 27kW electric drops to 2.33 GPM and a 36kW electric delivers 3.11 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Wisconsin?",
+        "a": "Utility and USGS municipal ground-temperature data places Wisconsin winter incoming cold water around 41°F (rising to ~55°F in late summer). Always size a tankless heater for the 41°F winter worst case (ΔT 79°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Wisconsin during winter?",
+        "a": "At 41°F inlet water (ΔT 79°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.84 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Wisconsin?",
+        "a": "Verdict for Wisconsin: Not Recommended (Severe Winter GPM Collapse). At 41°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.33 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.11 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  },
+  {
+    "slug": "wyoming-tankless-water-heater-sizing",
+    "name": "Wyoming",
+    "abbr": "WY",
+    "winterF": 40,
+    "summerF": 52,
+    "deltaT": 80,
+    "climateBand": "Cold High-Altitude",
+    "freezeNotes": "40°F winter water + 5,000–7,000 ft altitude derating. Size with 199k BTU high-altitude condensing gas or dual cascade for 3+ bathroom lodges.",
+    "gas199CondGpm": 4.78,
+    "gas199NonCondGpm": 4.08,
+    "gas160CondGpm": 3.84,
+    "elec36Gpm": 3.07,
+    "elec27Gpm": 2.31,
+    "elec18Gpm": 1.54,
+    "gasShowers": 2.4,
+    "elec27Showers": 1.2,
+    "elec36Showers": 1.5,
+    "elecViable": "Not Recommended (Severe Winter GPM Collapse)",
+    "shortLabel": "Wyoming (WY) — 40°F Winter Water (ΔT 80°F)",
+    "title": "Wyoming Tankless Water Heater Sizing — 40°F Winter Groundwater & GPM Derating",
+    "h1": "Wyoming (WY) Tankless Water Heater Sizing & Winter GPM Derating",
+    "metaDescription": "Wyoming winter groundwater averages 40°F (ΔT 80°F to 120°F). Compare real winter GPM of 199k BTU gas (4.78 GPM) vs 27kW (2.31 GPM) & 36kW (3.07 GPM) electric tankless.",
+    "snippetQuestion": "What size tankless water heater do I need in Wyoming?",
+    "snippetAnswer": "Wyoming winter groundwater drops to 40°F, requiring a 80°F temperature rise to reach 120°F. A 199,000 BTU condensing gas tankless delivers 4.78 GPM (2.4 showers), while a 27kW electric drops to 2.31 GPM and a 36kW electric delivers 3.07 GPM.",
+    "faqs": [
+      {
+        "q": "What is the winter incoming groundwater temperature in Wyoming?",
+        "a": "Utility and USGS municipal ground-temperature data places Wyoming winter incoming cold water around 40°F (rising to ~52°F in late summer). Always size a tankless heater for the 40°F winter worst case (ΔT 80°F to 120°F)."
+      },
+      {
+        "q": "How many simultaneous showers can a 199,000 BTU gas tankless run in Wyoming during winter?",
+        "a": "At 40°F inlet water (ΔT 80°F), a 199,000 BTU condensing gas unit (0.96 UEF) outputs 4.78 GPM—enough for 2 full 2.0 GPM showers simultaneously (or 3 showers using 1.5 GPM WaterSense heads)."
+      },
+      {
+        "q": "Is an electric tankless water heater a good idea in Wyoming?",
+        "a": "Verdict for Wyoming: Not Recommended (Severe Winter GPM Collapse). At 40°F inlet water, a 27kW electric unit (requiring 3× 40A = 120A breakers) produces 2.31 GPM and a 36kW unit (4× 40A = 160A breakers) produces 3.07 GPM. If your panel is 100A–150A, choose gas or a 30A hybrid heat-pump tank."
+      }
+    ]
+  }
+]

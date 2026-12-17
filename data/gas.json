@@ -1,0 +1,2042 @@
+[
+  {
+    "slug": "120k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 120000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" (≤20 ft) or 3/4\" Black Iron",
+    "ventSpec": "2\" PVC Cat IV or 3\" Cat III SS",
+    "cfhDisplay": "120 CFH NG",
+    "gpm42": 2.95,
+    "gpm55": 3.54,
+    "gpm68": 4.43,
+    "notes": "1–2 bath apartment, ADU, or warm-climate bungalow. Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "120k BTU Natural Gas (NG) Tankless (2.95–4.43 GPM)",
+    "title": "120,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (120 CFH NG) & Venting",
+    "h1": "120,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "120,000 BTU Natural Gas (NG) condensing tankless delivers 2.95 GPM (42°F) to 4.43 GPM (68°F), burns 120 CFH NG, and requires 1/2\" (≤20 ft) or 3/4\" Black Iron.",
+    "snippetQuestion": "How many GPM and what gas line does a 120,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 120,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 2.95 GPM in 42°F winters, 3.54 GPM at 55°F, and 4.43 GPM at 68°F. It consumes 120 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 1/2\" (≤20 ft) or 3/4\" Black Iron with 2\" PVC Cat IV or 3\" Cat III SS.",
+    "faqs": [
+      {
+        "q": "How much fuel does a 120,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 120 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 120,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 120k BTU?",
+        "a": "Condensing units produce 0.43 MORE GPM in winter from the exact same 120k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "120k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 120000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV or 3\" Cat III SS",
+    "cfhDisplay": "1.31 gal/hr LP",
+    "gpm42": 2.95,
+    "gpm55": 3.54,
+    "gpm68": 4.43,
+    "notes": "1–2 bath apartment, ADU, or warm-climate bungalow. LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "120k BTU Liquid Propane (LP) Tankless (2.95–4.43 GPM)",
+    "title": "120,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (1.31 gal/hr LP) & Venting",
+    "h1": "120,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "120,000 BTU Liquid Propane (LP) condensing tankless delivers 2.95 GPM (42°F) to 4.43 GPM (68°F), burns 1.31 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 120,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 120,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 2.95 GPM in 42°F winters, 3.54 GPM at 55°F, and 4.43 GPM at 68°F. It consumes 1.31 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV or 3\" Cat III SS.",
+    "faqs": [
+      {
+        "q": "How much fuel does a 120,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 1.31 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 120,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 120k BTU?",
+        "a": "Condensing units produce 0.43 MORE GPM in winter from the exact same 120k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "140k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 140000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "3/4\" Black Iron (≤60 ft)",
+    "ventSpec": "2\" PVC Cat IV (up to 60 ft)",
+    "cfhDisplay": "140 CFH NG",
+    "gpm42": 3.45,
+    "gpm55": 4.14,
+    "gpm68": 5.17,
+    "notes": "2-bath home in moderate/warm climates. Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "140k BTU Natural Gas (NG) Tankless (3.45–5.17 GPM)",
+    "title": "140,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (140 CFH NG) & Venting",
+    "h1": "140,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "140,000 BTU Natural Gas (NG) condensing tankless delivers 3.45 GPM (42°F) to 5.17 GPM (68°F), burns 140 CFH NG, and requires 3/4\" Black Iron (≤60 ft).",
+    "snippetQuestion": "How many GPM and what gas line does a 140,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 140,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 3.45 GPM in 42°F winters, 4.14 GPM at 55°F, and 5.17 GPM at 68°F. It consumes 140 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 3/4\" Black Iron (≤60 ft) with 2\" PVC Cat IV (up to 60 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 140,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 140 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 140,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 140k BTU?",
+        "a": "Condensing units produce 0.51 MORE GPM in winter from the exact same 140k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "140k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 140000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (up to 60 ft)",
+    "cfhDisplay": "1.53 gal/hr LP",
+    "gpm42": 3.45,
+    "gpm55": 4.14,
+    "gpm68": 5.17,
+    "notes": "2-bath home in moderate/warm climates. LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "140k BTU Liquid Propane (LP) Tankless (3.45–5.17 GPM)",
+    "title": "140,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (1.53 gal/hr LP) & Venting",
+    "h1": "140,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "140,000 BTU Liquid Propane (LP) condensing tankless delivers 3.45 GPM (42°F) to 5.17 GPM (68°F), burns 1.53 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 140,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 140,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 3.45 GPM in 42°F winters, 4.14 GPM at 55°F, and 5.17 GPM at 68°F. It consumes 1.53 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV (up to 60 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 140,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 1.53 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 140,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 140k BTU?",
+        "a": "Condensing units produce 0.51 MORE GPM in winter from the exact same 140k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "150k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 150000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "3/4\" Black Iron (≤50 ft)",
+    "ventSpec": "2\" PVC Cat IV (up to 60 ft)",
+    "cfhDisplay": "150 CFH NG",
+    "gpm42": 3.69,
+    "gpm55": 4.43,
+    "gpm68": 5.54,
+    "notes": "2-bath family home with 1.5–2.0 GPM showerheads. Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "150k BTU Natural Gas (NG) Tankless (3.69–5.54 GPM)",
+    "title": "150,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (150 CFH NG) & Venting",
+    "h1": "150,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "150,000 BTU Natural Gas (NG) condensing tankless delivers 3.69 GPM (42°F) to 5.54 GPM (68°F), burns 150 CFH NG, and requires 3/4\" Black Iron (≤50 ft).",
+    "snippetQuestion": "How many GPM and what gas line does a 150,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 150,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 3.69 GPM in 42°F winters, 4.43 GPM at 55°F, and 5.54 GPM at 68°F. It consumes 150 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 3/4\" Black Iron (≤50 ft) with 2\" PVC Cat IV (up to 60 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 150,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 150 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 150,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 150k BTU?",
+        "a": "Condensing units produce 0.54 MORE GPM in winter from the exact same 150k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "150k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 150000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (up to 60 ft)",
+    "cfhDisplay": "1.64 gal/hr LP",
+    "gpm42": 3.69,
+    "gpm55": 4.43,
+    "gpm68": 5.54,
+    "notes": "2-bath family home with 1.5–2.0 GPM showerheads. LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "150k BTU Liquid Propane (LP) Tankless (3.69–5.54 GPM)",
+    "title": "150,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (1.64 gal/hr LP) & Venting",
+    "h1": "150,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "150,000 BTU Liquid Propane (LP) condensing tankless delivers 3.69 GPM (42°F) to 5.54 GPM (68°F), burns 1.64 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 150,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 150,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 3.69 GPM in 42°F winters, 4.43 GPM at 55°F, and 5.54 GPM at 68°F. It consumes 1.64 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV (up to 60 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 150,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 1.64 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 150,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 150k BTU?",
+        "a": "Condensing units produce 0.54 MORE GPM in winter from the exact same 150k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "160k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 160000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "3/4\" Black Iron (≤45 ft) or 1\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Sweet-spot 2–2.5 bath home (Navien 180A2 / Rinnai RU160iN class). Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "160k BTU Natural Gas (NG) Tankless (3.94–5.91 GPM)",
+    "title": "160,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (160 CFH NG) & Venting",
+    "h1": "160,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "160,000 BTU Natural Gas (NG) condensing tankless delivers 3.94 GPM (42°F) to 5.91 GPM (68°F), burns 160 CFH NG, and requires 3/4\" Black Iron (≤45 ft) or 1\" Trunk.",
+    "snippetQuestion": "How many GPM and what gas line does a 160,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 160,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 3.94 GPM in 42°F winters, 4.73 GPM at 55°F, and 5.91 GPM at 68°F. It consumes 160 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 3/4\" Black Iron (≤45 ft) or 1\" Trunk with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 160,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 160 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 160,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 160k BTU?",
+        "a": "Condensing units produce 0.58 MORE GPM in winter from the exact same 160k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "160k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 160000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "1.75 gal/hr LP",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Sweet-spot 2–2.5 bath home (Navien 180A2 / Rinnai RU160iN class). LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "160k BTU Liquid Propane (LP) Tankless (3.94–5.91 GPM)",
+    "title": "160,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (1.75 gal/hr LP) & Venting",
+    "h1": "160,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "160,000 BTU Liquid Propane (LP) condensing tankless delivers 3.94 GPM (42°F) to 5.91 GPM (68°F), burns 1.75 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 160,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 160,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 3.94 GPM in 42°F winters, 4.73 GPM at 55°F, and 5.91 GPM at 68°F. It consumes 1.75 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 160,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 1.75 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 160,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 160k BTU?",
+        "a": "Condensing units produce 0.58 MORE GPM in winter from the exact same 160k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "180k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 180000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "3/4\" Black Iron (≤35 ft) or 1\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "180 CFH NG",
+    "gpm42": 4.43,
+    "gpm55": 5.32,
+    "gpm68": 6.65,
+    "notes": "2.5–3 bath northern home or 3-bath moderate-climate home. Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "180k BTU Natural Gas (NG) Tankless (4.43–6.65 GPM)",
+    "title": "180,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (180 CFH NG) & Venting",
+    "h1": "180,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "180,000 BTU Natural Gas (NG) condensing tankless delivers 4.43 GPM (42°F) to 6.65 GPM (68°F), burns 180 CFH NG, and requires 3/4\" Black Iron (≤35 ft) or 1\" Trunk.",
+    "snippetQuestion": "How many GPM and what gas line does a 180,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 180,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 4.43 GPM in 42°F winters, 5.32 GPM at 55°F, and 6.65 GPM at 68°F. It consumes 180 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 3/4\" Black Iron (≤35 ft) or 1\" Trunk with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 180,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 180 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 180,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 180k BTU?",
+        "a": "Condensing units produce 0.65 MORE GPM in winter from the exact same 180k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "180k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 180000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "1.97 gal/hr LP",
+    "gpm42": 4.43,
+    "gpm55": 5.32,
+    "gpm68": 6.65,
+    "notes": "2.5–3 bath northern home or 3-bath moderate-climate home. LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "180k BTU Liquid Propane (LP) Tankless (4.43–6.65 GPM)",
+    "title": "180,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (1.97 gal/hr LP) & Venting",
+    "h1": "180,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "180,000 BTU Liquid Propane (LP) condensing tankless delivers 4.43 GPM (42°F) to 6.65 GPM (68°F), burns 1.97 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 180,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 180,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 4.43 GPM in 42°F winters, 5.32 GPM at 55°F, and 6.65 GPM at 68°F. It consumes 1.97 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 180,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 1.97 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 180,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 180k BTU?",
+        "a": "Condensing units produce 0.65 MORE GPM in winter from the exact same 180k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "199k-btu-natural-gas-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 199000,
+    "fuel": "Natural Gas (NG)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "3/4\" (≤25 ft) or 1\" Black Iron Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Flagship whole-house 3–4 bath capacity (max residential non-commercial BTU). Verify utility gas meter capacity (standard 250 CFH meter may need upgrade to 425 CFH when paired with a 100k BTU furnace).",
+    "shortLabel": "199k BTU Natural Gas (NG) Tankless (4.9–7.35 GPM)",
+    "title": "199,000 BTU Natural Gas (NG) Tankless Sizing — GPM, Gas Pipe (199 CFH NG) & Venting",
+    "h1": "199,000 BTU Natural Gas (NG) Tankless Water Heater Sizing Guide",
+    "metaDescription": "199,000 BTU Natural Gas (NG) condensing tankless delivers 4.9 GPM (42°F) to 7.35 GPM (68°F), burns 199 CFH NG, and requires 3/4\" (≤25 ft) or 1\" Black Iron Trunk.",
+    "snippetQuestion": "How many GPM and what gas line does a 199,000 BTU natural gas (ng) tankless need?",
+    "snippetAnswer": "A 199,000 BTU Natural Gas (NG) condensing tankless (0.96 UEF) delivers 4.9 GPM in 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. It consumes 199 CFH NG at 7\" WC (min 3.5\" WC dynamic) and requires 3/4\" (≤25 ft) or 1\" Black Iron Trunk with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 199,000 BTU natural gas (ng) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 199 CFH NG. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my natural gas (ng) pipe is undersized for 199,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 3.5\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 199k BTU?",
+        "a": "Condensing units produce 0.72 MORE GPM in winter from the exact same 199k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "199k-btu-propane-tankless-sizing",
+    "category": "BTU Class & Fuel",
+    "btu": 199000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing (vs 0.82 Non-Condensing)",
+    "pipeSpec": "1/2\" Copper/CSST (≤40 ft) or 3/4\" Trunk",
+    "ventSpec": "2\" PVC Cat IV (60 ft) / 3\" (150 ft)",
+    "cfhDisplay": "2.17 gal/hr LP",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Flagship whole-house 3–4 bath capacity (max residential non-commercial BTU). LP packs 2.5× higher energy density per cubic foot, allowing smaller pipe diameters—but verify 250–500 gal tank vaporization rate below 20°F!",
+    "shortLabel": "199k BTU Liquid Propane (LP) Tankless (4.9–7.35 GPM)",
+    "title": "199,000 BTU Liquid Propane (LP) Tankless Sizing — GPM, Gas Pipe (2.17 gal/hr LP) & Venting",
+    "h1": "199,000 BTU Liquid Propane (LP) Tankless Water Heater Sizing Guide",
+    "metaDescription": "199,000 BTU Liquid Propane (LP) condensing tankless delivers 4.9 GPM (42°F) to 7.35 GPM (68°F), burns 2.17 gal/hr LP, and requires 1/2\"–3/4\" LP line.",
+    "snippetQuestion": "How many GPM and what gas line does a 199,000 BTU liquid propane (lp) tankless need?",
+    "snippetAnswer": "A 199,000 BTU Liquid Propane (LP) condensing tankless (0.96 UEF) delivers 4.9 GPM in 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. It consumes 2.17 gal/hr LP at 11\" WC (min 8.0\" WC dynamic) and requires 1/2\"–3/4\" LP line with 2\" PVC Cat IV (60 ft) / 3\" (150 ft).",
+    "faqs": [
+      {
+        "q": "How much fuel does a 199,000 BTU liquid propane (lp) tankless burn at full fire?",
+        "a": "At maximum modulation it consumes 2.17 gal/hr LP. Under normal 1-shower flow (40% load), modulating burners throttle down to 15,000–65,000 BTU/hr."
+      },
+      {
+        "q": "What happens if my liquid propane (lp) pipe is undersized for 199,000 BTU?",
+        "a": "Dynamic gas pressure drops below min 8.0\" WC dynamic when a second shower or furnace kicks on—triggering Ignition Failure error codes (Code 11/12 on Rinnai, E003 on Navien)."
+      },
+      {
+        "q": "Should I choose condensing (0.96 UEF) or non-condensing (0.82 UEF) at 199k BTU?",
+        "a": "Condensing units produce 0.72 MORE GPM in winter from the exact same 199k BTU burner and use cheap 2\" Schedule 40 PVC venting instead of expensive $400–$800 Category III stainless steel."
+      }
+    ]
+  },
+  {
+    "slug": "half-inch-black-iron-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1/2\" Schedule 40 Black Iron (172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Under standard IFGC 0.5\" WC drop tables, 1/2\" black iron maxes out around 118k BTU at 20 ft—EXCEPT Navien NPE-A2 negative-pressure gas valves, which are UL-approved for 1/2\" up to 24 ft (NG).",
+    "shortLabel": "1/2\" Schedule 40 Black Iron for 150k–160k BTU Tankless",
+    "title": "Can 1/2\" Schedule 40 Black Iron Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1/2\" Schedule 40 Black Iron Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1/2\" Schedule 40 Black Iron feeding a 150k–160k BTU Tankless: capacity table (172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1/2\" schedule 40 black iron gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "Usually NO on standard 7\" WC Natural Gas (with narrow exceptions). 1/2\" Schedule 40 Black Iron carries 172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft. Under standard IFGC 0.5\" WC drop tables, 1/2\" black iron maxes out around 118k BTU at 20 ft—EXCEPT Navien NPE-A2 negative-pressure gas valves, which are UL-approved for 1/2\" up to 24 ft (NG).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1/2\" Schedule 40 Black Iron carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "half-inch-black-iron-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1/2\" Schedule 40 Black Iron (172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Under standard IFGC 0.5\" WC drop tables, 1/2\" black iron maxes out around 118k BTU at 20 ft—EXCEPT Navien NPE-A2 negative-pressure gas valves, which are UL-approved for 1/2\" up to 24 ft (NG).",
+    "shortLabel": "1/2\" Schedule 40 Black Iron for 199,000 BTU Tankless",
+    "title": "Can 1/2\" Schedule 40 Black Iron Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1/2\" Schedule 40 Black Iron Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1/2\" Schedule 40 Black Iron feeding a 199,000 BTU Tankless: capacity table (172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1/2\" schedule 40 black iron gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "Usually NO on standard 7\" WC Natural Gas (with narrow exceptions). 1/2\" Schedule 40 Black Iron carries 172 CFH @ 10 ft | 118 CFH @ 20 ft | 95 CFH @ 30 ft. Under standard IFGC 0.5\" WC drop tables, 1/2\" black iron maxes out around 118k BTU at 20 ft—EXCEPT Navien NPE-A2 negative-pressure gas valves, which are UL-approved for 1/2\" up to 24 ft (NG).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1/2\" Schedule 40 Black Iron carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "three-quarter-inch-black-iron-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "3/4\" Schedule 40 Black Iron (360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Workhorse gas line for tankless retrofits: safely feeds a 199k BTU unit up to ~30 ft equivalent length (add 5 ft per 90° elbow) and 160k BTU up to ~45 ft.",
+    "shortLabel": "3/4\" Schedule 40 Black Iron for 150k–160k BTU Tankless",
+    "title": "Can 3/4\" Schedule 40 Black Iron Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "3/4\" Schedule 40 Black Iron Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 3/4\" Schedule 40 Black Iron feeding a 150k–160k BTU Tankless: capacity table (360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 3/4\" schedule 40 black iron gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 3/4\" Schedule 40 Black Iron carries 360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft. Workhorse gas line for tankless retrofits: safely feeds a 199k BTU unit up to ~30 ft equivalent length (add 5 ft per 90° elbow) and 160k BTU up to ~45 ft.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 3/4\" Schedule 40 Black Iron carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "three-quarter-inch-black-iron-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "3/4\" Schedule 40 Black Iron (360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Workhorse gas line for tankless retrofits: safely feeds a 199k BTU unit up to ~30 ft equivalent length (add 5 ft per 90° elbow) and 160k BTU up to ~45 ft.",
+    "shortLabel": "3/4\" Schedule 40 Black Iron for 199,000 BTU Tankless",
+    "title": "Can 3/4\" Schedule 40 Black Iron Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "3/4\" Schedule 40 Black Iron Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 3/4\" Schedule 40 Black Iron feeding a 199,000 BTU Tankless: capacity table (360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 3/4\" schedule 40 black iron gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 3/4\" Schedule 40 Black Iron carries 360 CFH @ 10 ft | 247 CFH @ 20 ft | 199 CFH @ 30 ft | 170 CFH @ 40 ft. Workhorse gas line for tankless retrofits: safely feeds a 199k BTU unit up to ~30 ft equivalent length (add 5 ft per 90° elbow) and 160k BTU up to ~45 ft.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 3/4\" Schedule 40 Black Iron carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "one-inch-black-iron-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1\" Schedule 40 Black Iron (678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Gold-standard main trunk for 199k BTU tankless units on 40–90 ft runs or when sharing the trunk with a 100k BTU furnace.",
+    "shortLabel": "1\" Schedule 40 Black Iron for 150k–160k BTU Tankless",
+    "title": "Can 1\" Schedule 40 Black Iron Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1\" Schedule 40 Black Iron Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1\" Schedule 40 Black Iron feeding a 150k–160k BTU Tankless: capacity table (678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1\" schedule 40 black iron gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 1\" Schedule 40 Black Iron carries 678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft. Gold-standard main trunk for 199k BTU tankless units on 40–90 ft runs or when sharing the trunk with a 100k BTU furnace.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1\" Schedule 40 Black Iron carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "one-inch-black-iron-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1\" Schedule 40 Black Iron (678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Gold-standard main trunk for 199k BTU tankless units on 40–90 ft runs or when sharing the trunk with a 100k BTU furnace.",
+    "shortLabel": "1\" Schedule 40 Black Iron for 199,000 BTU Tankless",
+    "title": "Can 1\" Schedule 40 Black Iron Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1\" Schedule 40 Black Iron Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1\" Schedule 40 Black Iron feeding a 199,000 BTU Tankless: capacity table (678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1\" schedule 40 black iron gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 1\" Schedule 40 Black Iron carries 678 CFH @ 10 ft | 466 CFH @ 20 ft | 374 CFH @ 30 ft | 260 CFH @ 60 ft | 195 CFH @ 100 ft. Gold-standard main trunk for 199k BTU tankless units on 40–90 ft runs or when sharing the trunk with a 100k BTU furnace.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1\" Schedule 40 Black Iron carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "half-inch-csst-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1/2\" Corrugated Stainless (CSST EHD 18/19) (120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Corrugated ridges create ~2× the friction loss of smooth black iron! Standard 1/2\" CSST CANNOT feed a 150k–199k BTU natural gas tankless (only LP at 11\" WC up to ~25 ft).",
+    "shortLabel": "1/2\" Corrugated Stainless (CSST EHD 18/19) for 150k–160k BTU Tankless",
+    "title": "Can 1/2\" Corrugated Stainless (CSST EHD 18/19) Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1/2\" Corrugated Stainless (CSST EHD 18/19) Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1/2\" Corrugated Stainless (CSST EHD 18/19) feeding a 150k–160k BTU Tankless: capacity table (120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1/2\" corrugated stainless (csst ehd 18/19) gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "Usually NO on standard 7\" WC Natural Gas (with narrow exceptions). 1/2\" Corrugated Stainless (CSST EHD 18/19) carries 120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft. Corrugated ridges create ~2× the friction loss of smooth black iron! Standard 1/2\" CSST CANNOT feed a 150k–199k BTU natural gas tankless (only LP at 11\" WC up to ~25 ft).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1/2\" Corrugated Stainless (CSST EHD 18/19) carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "half-inch-csst-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1/2\" Corrugated Stainless (CSST EHD 18/19) (120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Corrugated ridges create ~2× the friction loss of smooth black iron! Standard 1/2\" CSST CANNOT feed a 150k–199k BTU natural gas tankless (only LP at 11\" WC up to ~25 ft).",
+    "shortLabel": "1/2\" Corrugated Stainless (CSST EHD 18/19) for 199,000 BTU Tankless",
+    "title": "Can 1/2\" Corrugated Stainless (CSST EHD 18/19) Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1/2\" Corrugated Stainless (CSST EHD 18/19) Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1/2\" Corrugated Stainless (CSST EHD 18/19) feeding a 199,000 BTU Tankless: capacity table (120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1/2\" corrugated stainless (csst ehd 18/19) gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "Usually NO on standard 7\" WC Natural Gas (with narrow exceptions). 1/2\" Corrugated Stainless (CSST EHD 18/19) carries 120 CFH @ 10 ft | 85 CFH @ 20 ft | 69 CFH @ 30 ft. Corrugated ridges create ~2× the friction loss of smooth black iron! Standard 1/2\" CSST CANNOT feed a 150k–199k BTU natural gas tankless (only LP at 11\" WC up to ~25 ft).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1/2\" Corrugated Stainless (CSST EHD 18/19) carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "three-quarter-inch-csst-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "3/4\" Corrugated Stainless (CSST EHD 23/25) (255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Handles 160k BTU up to ~25 ft, or 199k BTU only on very short ≤15 ft dedicated drops (or on 2 PSI hybrid systems with a regulator at the unit).",
+    "shortLabel": "3/4\" Corrugated Stainless (CSST EHD 23/25) for 150k–160k BTU Tankless",
+    "title": "Can 3/4\" Corrugated Stainless (CSST EHD 23/25) Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "3/4\" Corrugated Stainless (CSST EHD 23/25) Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 3/4\" Corrugated Stainless (CSST EHD 23/25) feeding a 150k–160k BTU Tankless: capacity table (255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 3/4\" corrugated stainless (csst ehd 23/25) gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 3/4\" Corrugated Stainless (CSST EHD 23/25) carries 255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft. Handles 160k BTU up to ~25 ft, or 199k BTU only on very short ≤15 ft dedicated drops (or on 2 PSI hybrid systems with a regulator at the unit).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 3/4\" Corrugated Stainless (CSST EHD 23/25) carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "three-quarter-inch-csst-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "3/4\" Corrugated Stainless (CSST EHD 23/25) (255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Handles 160k BTU up to ~25 ft, or 199k BTU only on very short ≤15 ft dedicated drops (or on 2 PSI hybrid systems with a regulator at the unit).",
+    "shortLabel": "3/4\" Corrugated Stainless (CSST EHD 23/25) for 199,000 BTU Tankless",
+    "title": "Can 3/4\" Corrugated Stainless (CSST EHD 23/25) Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "3/4\" Corrugated Stainless (CSST EHD 23/25) Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 3/4\" Corrugated Stainless (CSST EHD 23/25) feeding a 199,000 BTU Tankless: capacity table (255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 3/4\" corrugated stainless (csst ehd 23/25) gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "Usually NO on standard 7\" WC Natural Gas (with narrow exceptions). 3/4\" Corrugated Stainless (CSST EHD 23/25) carries 255 CFH @ 10 ft | 180 CFH @ 20 ft | 145 CFH @ 30 ft | 125 CFH @ 40 ft. Handles 160k BTU up to ~25 ft, or 199k BTU only on very short ≤15 ft dedicated drops (or on 2 PSI hybrid systems with a regulator at the unit).",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 3/4\" Corrugated Stainless (CSST EHD 23/25) carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "one-inch-csst-pipe-for-160k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 160000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1\" Corrugated Stainless (CSST EHD 30/31) (550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Proper CSST size for 199k BTU natural gas tankless runs between 20 ft and 65 ft at standard 7\" WC residential pressure.",
+    "shortLabel": "1\" Corrugated Stainless (CSST EHD 30/31) for 150k–160k BTU Tankless",
+    "title": "Can 1\" Corrugated Stainless (CSST EHD 30/31) Run a 150k–160k BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1\" Corrugated Stainless (CSST EHD 30/31) Gas Pipe Sizing for a 150k–160k BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1\" Corrugated Stainless (CSST EHD 30/31) feeding a 150k–160k BTU Tankless: capacity table (550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1\" corrugated stainless (csst ehd 30/31) gas line feed a 150k–160k btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 1\" Corrugated Stainless (CSST EHD 30/31) carries 550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft. Proper CSST size for 199k BTU natural gas tankless runs between 20 ft and 65 ft at standard 7\" WC residential pressure.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 150k–160k BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1\" Corrugated Stainless (CSST EHD 30/31) carry 160,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "one-inch-csst-pipe-for-199k-btu-tankless",
+    "category": "Gas Pipe Sizing (NFPA 54)",
+    "btu": 199000,
+    "fuel": "Natural Gas (7\" WC / 0.5\" WC Drop)",
+    "eff": "IFGC Table 402.4(2) Verified",
+    "pipeSpec": "1\" Corrugated Stainless (CSST EHD 30/31) (550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft)",
+    "ventSpec": "Verify sediment trap (drip leg) + full-port 3/4\" shutoff valve at unit",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Proper CSST size for 199k BTU natural gas tankless runs between 20 ft and 65 ft at standard 7\" WC residential pressure.",
+    "shortLabel": "1\" Corrugated Stainless (CSST EHD 30/31) for 199,000 BTU Tankless",
+    "title": "Can 1\" Corrugated Stainless (CSST EHD 30/31) Run a 199,000 BTU Tankless? Max Length & NFPA 54 Chart",
+    "h1": "1\" Corrugated Stainless (CSST EHD 30/31) Gas Pipe Sizing for a 199,000 BTU Tankless",
+    "metaDescription": "NFPA 54 / IFGC pipe sizing check for 1\" Corrugated Stainless (CSST EHD 30/31) feeding a 199,000 BTU Tankless: capacity table (550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft), elbow penalties & pressure-drop rules.",
+    "snippetQuestion": "Can a 1\" corrugated stainless (csst ehd 30/31) gas line feed a 199,000 btu tankless?",
+    "snippetAnswer": "YES within IFGC length limits. 1\" Corrugated Stainless (CSST EHD 30/31) carries 550 CFH @ 10 ft | 390 CFH @ 20 ft | 315 CFH @ 30 ft | 215 CFH @ 60 ft. Proper CSST size for 199k BTU natural gas tankless runs between 20 ft and 65 ft at standard 7\" WC residential pressure.",
+    "faqs": [
+      {
+        "q": "How do 90° elbows affect max gas pipe run length for a 199,000 BTU Tankless?",
+        "a": "Each 90° elbow adds roughly 2–5 feet of equivalent friction length (and a tee adds 4–6 feet). Always measure total developed length from the meter to the furthest appliance."
+      },
+      {
+        "q": "Does switching from 7\" WC Natural Gas to a 2 PSI system let 1\" Corrugated Stainless (CSST EHD 30/31) carry 199,000 BTU?",
+        "a": "Yes! A 2 PSI elevated-pressure gas system with a dedicated line-pressure regulator installed 6–10 ft upstream of the tankless multiplies pipe carrying capacity by 3× to 5×."
+      },
+      {
+        "q": "What size flex connector should connect the shutoff valve to the tankless?",
+        "a": "Always use a high-capacity 3/4\" ID corrugated stainless appliance connector rated for ≥200,000 BTU (short ≤24\" length). Never use a standard 1/2\" stove or dryer flex hose."
+      }
+    ]
+  },
+  {
+    "slug": "2-inch-pvc-cat-iv-venting-rules",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Category IV Condensing",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "2\" Schedule 40 Solid-Core PVC/CPVC (Max 60–65 ft)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Up to 60–65 ft max equivalent length (subtract 5–8 ft per 90° elbow). Never use cellular foam-core PVC; slope 1/4\" per foot back toward the heater for condensate drainage.",
+    "shortLabel": "2\" Schedule 40 PVC Category IV Venting",
+    "title": "2\" Schedule 40 PVC Category IV Venting — Tankless Code Clearances & Engineering Specs",
+    "h1": "2\" Schedule 40 PVC Category IV Venting: Code Requirements & Best Practices",
+    "metaDescription": "2\" Schedule 40 PVC Category IV Venting engineering guide: 2\" Schedule 40 Solid-Core PVC/CPVC (Max 60–65 ft). Up to 60–65 ft max equivalent length (subtract 5–8 ft per 90° elbow). Never use cellular foam-core PVC; slope 1/4\" ",
+    "snippetQuestion": "What are the code rules for 2\" schedule 40 pvc category iv venting?",
+    "snippetAnswer": "2\" Schedule 40 Solid-Core PVC/CPVC (Max 60–65 ft). Up to 60–65 ft max equivalent length (subtract 5–8 ft per 90° elbow). Never use cellular foam-core PVC; slope 1/4\" per foot back toward the heater for condensate drainage.",
+    "faqs": [
+      {
+        "q": "Does 2\" schedule 40 pvc category iv venting affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "3-inch-pvc-cat-iv-long-run-venting",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Category IV Condensing",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "3\" Schedule 40 Solid-Core PVC (Max 150 ft)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Upgrades maximum vent run from 60 ft to 150 ft on Navien, Rinnai & Rheem condensing models. Essential for basement center-core installs.",
+    "shortLabel": "3\" Schedule 40 PVC Category IV Long-Run Venting",
+    "title": "3\" Schedule 40 PVC Category IV Long-Run Venting — Tankless Code Clearances & Engineering Specs",
+    "h1": "3\" Schedule 40 PVC Category IV Long-Run Venting: Code Requirements & Best Practices",
+    "metaDescription": "3\" Schedule 40 PVC Category IV Long-Run Venting engineering guide: 3\" Schedule 40 Solid-Core PVC (Max 150 ft). Upgrades maximum vent run from 60 ft to 150 ft on Navien, Rinnai & Rheem condensing models. Essential for basement ",
+    "snippetQuestion": "What are the code rules for 3\" schedule 40 pvc category iv long-run venting?",
+    "snippetAnswer": "3\" Schedule 40 Solid-Core PVC (Max 150 ft). Upgrades maximum vent run from 60 ft to 150 ft on Navien, Rinnai & Rheem condensing models. Essential for basement center-core installs.",
+    "faqs": [
+      {
+        "q": "Does 3\" schedule 40 pvc category iv long-run venting affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "2-inch-polypropylene-venting-tankless",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Category IV Condensing",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "2\" UL-1738 Polypropylene (230°F rated)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Higher temperature rating than Schedule 40 PVC (230°F vs 149°F) with gasketed snap-lock joints and zero primer/cement VOCs—required in Massachusetts & some commercial codes.",
+    "shortLabel": "2\" Polypropylene (PP) Flexible/Rigid Venting",
+    "title": "2\" Polypropylene (PP) Flexible/Rigid Venting — Tankless Code Clearances & Engineering Specs",
+    "h1": "2\" Polypropylene (PP) Flexible/Rigid Venting: Code Requirements & Best Practices",
+    "metaDescription": "2\" Polypropylene (PP) Flexible/Rigid Venting engineering guide: 2\" UL-1738 Polypropylene (230°F rated). Higher temperature rating than Schedule 40 PVC (230°F vs 149°F) with gasketed snap-lock joints and zero primer/ceme",
+    "snippetQuestion": "What are the code rules for 2\" polypropylene (pp) flexible/rigid venting?",
+    "snippetAnswer": "2\" UL-1738 Polypropylene (230°F rated). Higher temperature rating than Schedule 40 PVC (230°F vs 149°F) with gasketed snap-lock joints and zero primer/cement VOCs—required in Massachusetts & some commercial codes.",
+    "faqs": [
+      {
+        "q": "Does 2\" polypropylene (pp) flexible/rigid venting affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "category-iii-stainless-steel-venting",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Category III Non-Condensing",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "3\" or 4\" AL29-4C Stainless Steel",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Required for 0.82 UEF non-condensing gas tankless heaters with 300°F+ flue gases. Costs $450–$900 in fittings alone—often erasing the upfront savings over a condensing PVC unit!",
+    "shortLabel": "Category III Stainless Steel (Non-Condensing Venting)",
+    "title": "Category III Stainless Steel (Non-Condensing Venting) — Tankless Code Clearances & Engineering Specs",
+    "h1": "Category III Stainless Steel (Non-Condensing Venting): Code Requirements & Best Practices",
+    "metaDescription": "Category III Stainless Steel (Non-Condensing Venting) engineering guide: 3\" or 4\" AL29-4C Stainless Steel. Required for 0.82 UEF non-condensing gas tankless heaters with 300°F+ flue gases. Costs $450–$900 in fittings alone",
+    "snippetQuestion": "What are the code rules for category iii stainless steel (non-condensing venting)?",
+    "snippetAnswer": "3\" or 4\" AL29-4C Stainless Steel. Required for 0.82 UEF non-condensing gas tankless heaters with 300°F+ flue gases. Costs $450–$900 in fittings alone—often erasing the upfront savings over a condensing PVC unit!",
+    "faqs": [
+      {
+        "q": "Does category iii stainless steel (non-condensing venting) affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "direct-vent-vs-room-air-combustion",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Sealed Combustion Intake",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "Dual 2\" PVC or Concentric Termination",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Drawing outdoor air via a 2-pipe sealed intake prevents negative-pressure backdrafting in tight homes and protects the burner from laundry bleach/lint corrosion.",
+    "shortLabel": "Direct-Vent (2-Pipe) vs Room-Air Combustion",
+    "title": "Direct-Vent (2-Pipe) vs Room-Air Combustion — Tankless Code Clearances & Engineering Specs",
+    "h1": "Direct-Vent (2-Pipe) vs Room-Air Combustion: Code Requirements & Best Practices",
+    "metaDescription": "Direct-Vent (2-Pipe) vs Room-Air Combustion engineering guide: Dual 2\" PVC or Concentric Termination. Drawing outdoor air via a 2-pipe sealed intake prevents negative-pressure backdrafting in tight homes and protects ",
+    "snippetQuestion": "What are the code rules for direct-vent (2-pipe) vs room-air combustion?",
+    "snippetAnswer": "Dual 2\" PVC or Concentric Termination. Drawing outdoor air via a 2-pipe sealed intake prevents negative-pressure backdrafting in tight homes and protects the burner from laundry bleach/lint corrosion.",
+    "faqs": [
+      {
+        "q": "Does direct-vent (2-pipe) vs room-air combustion affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "condensate-neutralizer-drain-rules",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Condensing Exhaust pH 3.2–4.0",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "Limestone / Calcite Neutralizer Tube + 1/2\" Vinyl/PVC",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Condensing tankless units produce 0.5–1.5 gallons/day of acidic condensate (pH ~3.5) that corrodes cast-iron and concrete sewer pipes. Always pass through a calcite neutralizer.",
+    "shortLabel": "Condensate Neutralizer & Acidic Drain Rules",
+    "title": "Condensate Neutralizer & Acidic Drain Rules — Tankless Code Clearances & Engineering Specs",
+    "h1": "Condensate Neutralizer & Acidic Drain Rules: Code Requirements & Best Practices",
+    "metaDescription": "Condensate Neutralizer & Acidic Drain Rules engineering guide: Limestone / Calcite Neutralizer Tube + 1/2\" Vinyl/PVC. Condensing tankless units produce 0.5–1.5 gallons/day of acidic condensate (pH ~3.5) that corrodes cast-iron and co",
+    "snippetQuestion": "What are the code rules for condensate neutralizer & acidic drain rules?",
+    "snippetAnswer": "Limestone / Calcite Neutralizer Tube + 1/2\" Vinyl/PVC. Condensing tankless units produce 0.5–1.5 gallons/day of acidic condensate (pH ~3.5) that corrodes cast-iron and concrete sewer pipes. Always pass through a calcite neutralizer.",
+    "faqs": [
+      {
+        "q": "Does condensate neutralizer & acidic drain rules affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "indoor-vs-outdoor-tankless-freeze-zones",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Outdoor Ventless vs Indoor Direct-Vent",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "No Vent Pipe Needed Outdoors (Warm Zones Only)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Outdoor units save $300–$600 in venting in FL/TX/CA, but lose freeze protection during power outages. Always mount indoors in IECC Climate Zones 4–8.",
+    "shortLabel": "Indoor vs Outdoor Gas Tankless Installation",
+    "title": "Indoor vs Outdoor Gas Tankless Installation — Tankless Code Clearances & Engineering Specs",
+    "h1": "Indoor vs Outdoor Gas Tankless Installation: Code Requirements & Best Practices",
+    "metaDescription": "Indoor vs Outdoor Gas Tankless Installation engineering guide: No Vent Pipe Needed Outdoors (Warm Zones Only). Outdoor units save $300–$600 in venting in FL/TX/CA, but lose freeze protection during power outages. Always mount ",
+    "snippetQuestion": "What are the code rules for indoor vs outdoor gas tankless installation?",
+    "snippetAnswer": "No Vent Pipe Needed Outdoors (Warm Zones Only). Outdoor units save $300–$600 in venting in FL/TX/CA, but lose freeze protection during power outages. Always mount indoors in IECC Climate Zones 4–8.",
+    "faqs": [
+      {
+        "q": "Does indoor vs outdoor gas tankless installation affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "sidewall-vent-termination-clearances",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Direct-Vent Clearances",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "12\" Above Snow Line, 12\" From Operable Windows (Direct-Vent)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Direct-vent condensing units require 12\" clearance from windows/doors (4 ft for non-direct-vent), 3 ft above forced-air intakes, and 12\" above maximum winter snowpack.",
+    "shortLabel": "Sidewall Vent Termination Clearances (NFPA 54)",
+    "title": "Sidewall Vent Termination Clearances (NFPA 54) — Tankless Code Clearances & Engineering Specs",
+    "h1": "Sidewall Vent Termination Clearances (NFPA 54): Code Requirements & Best Practices",
+    "metaDescription": "Sidewall Vent Termination Clearances (NFPA 54) engineering guide: 12\" Above Snow Line, 12\" From Operable Windows (Direct-Vent). Direct-vent condensing units require 12\" clearance from windows/doors (4 ft for non-direct-vent), 3 ft above forced",
+    "snippetQuestion": "What are the code rules for sidewall vent termination clearances (nfpa 54)?",
+    "snippetAnswer": "12\" Above Snow Line, 12\" From Operable Windows (Direct-Vent). Direct-vent condensing units require 12\" clearance from windows/doors (4 ft for non-direct-vent), 3 ft above forced-air intakes, and 12\" above maximum winter snowpack.",
+    "faqs": [
+      {
+        "q": "Does sidewall vent termination clearances (nfpa 54) affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "converting-40-gal-tank-b-vent-to-tankless",
+    "category": "Venting & Installation Code",
+    "btu": 180000,
+    "fuel": "Retrofit Chimney Liner",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "NEVER Reuse Type-B Galvanized Vent for Tankless!",
+    "cfhDisplay": "180 CFH NG",
+    "gpm42": 4.43,
+    "gpm55": 5.32,
+    "gpm68": 6.65,
+    "notes": "Tankless heaters operate under positive vent pressure—reusing a gravity Type-B galvanized tank flue causes lethal carbon monoxide leaks and rapid acid corrosion. Run 2\" PVC or PP flex liner inside it instead.",
+    "shortLabel": "Converting 40-Gal Tank B-Vent to Tankless",
+    "title": "Converting 40-Gal Tank B-Vent to Tankless — Tankless Code Clearances & Engineering Specs",
+    "h1": "Converting 40-Gal Tank B-Vent to Tankless: Code Requirements & Best Practices",
+    "metaDescription": "Converting 40-Gal Tank B-Vent to Tankless engineering guide: NEVER Reuse Type-B Galvanized Vent for Tankless!. Tankless heaters operate under positive vent pressure—reusing a gravity Type-B galvanized tank flue causes lethal c",
+    "snippetQuestion": "What are the code rules for converting 40-gal tank b-vent to tankless?",
+    "snippetAnswer": "NEVER Reuse Type-B Galvanized Vent for Tankless!. Tankless heaters operate under positive vent pressure—reusing a gravity Type-B galvanized tank flue causes lethal carbon monoxide leaks and rapid acid corrosion. Run 2\" PVC or PP flex liner inside it instead.",
+    "faqs": [
+      {
+        "q": "Does converting 40-gal tank b-vent to tankless affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.43 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "high-altitude-gas-tankless-derating",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Thin-Air Combustion",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "2%–4% BTU Loss per 1,000 ft Above 2,000 ft",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "At 5,280 ft (Denver) or 7,000 ft (Flagstaff/Santa Fe), a 199k BTU unit drops to ~165k–175k effective BTU. Flip OEM high-altitude dip-switches or choose negative-pressure modulating valves.",
+    "shortLabel": "High-Altitude Gas Tankless Derating (2,000–8,000 ft)",
+    "title": "High-Altitude Gas Tankless Derating (2,000–8,000 ft) — Tankless Code Clearances & Engineering Specs",
+    "h1": "High-Altitude Gas Tankless Derating (2,000–8,000 ft): Code Requirements & Best Practices",
+    "metaDescription": "High-Altitude Gas Tankless Derating (2,000–8,000 ft) engineering guide: 2%–4% BTU Loss per 1,000 ft Above 2,000 ft. At 5,280 ft (Denver) or 7,000 ft (Flagstaff/Santa Fe), a 199k BTU unit drops to ~165k–175k effective BTU. Flip OEM ",
+    "snippetQuestion": "What are the code rules for high-altitude gas tankless derating (2,000–8,000 ft)?",
+    "snippetAnswer": "2%–4% BTU Loss per 1,000 ft Above 2,000 ft. At 5,280 ft (Denver) or 7,000 ft (Flagstaff/Santa Fe), a 199k BTU unit drops to ~165k–175k effective BTU. Flip OEM high-altitude dip-switches or choose negative-pressure modulating valves.",
+    "faqs": [
+      {
+        "q": "Does high-altitude gas tankless derating (2,000–8,000 ft) affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "recirculation-pump-crossover-vs-dedicated-return",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Instant Hot Water Loop",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "Dedicated 1/2\" Return Line OR Under-Sink Crossover Tee",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Navien A2 and Rinnai RXP include internal recirculation pumps. A dedicated return loop keeps cold pipes crisp; a thermal crossover valve retrofits existing homes in 15 minutes with slight cold-line warming.",
+    "shortLabel": "Built-In Recirculation Pump: Crossover Valve vs Dedicated Return",
+    "title": "Built-In Recirculation Pump: Crossover Valve vs Dedicated Return — Tankless Code Clearances & Engineering Specs",
+    "h1": "Built-In Recirculation Pump: Crossover Valve vs Dedicated Return: Code Requirements & Best Practices",
+    "metaDescription": "Built-In Recirculation Pump: Crossover Valve vs Dedicated Return engineering guide: Dedicated 1/2\" Return Line OR Under-Sink Crossover Tee. Navien A2 and Rinnai RXP include internal recirculation pumps. A dedicated return loop keeps cold pipes crisp; a th",
+    "snippetQuestion": "What are the code rules for built-in recirculation pump: crossover valve vs dedicated return?",
+    "snippetAnswer": "Dedicated 1/2\" Return Line OR Under-Sink Crossover Tee. Navien A2 and Rinnai RXP include internal recirculation pumps. A dedicated return loop keeps cold pipes crisp; a thermal crossover valve retrofits existing homes in 15 minutes with slight cold-line warming.",
+    "faqs": [
+      {
+        "q": "Does built-in recirculation pump: crossover valve vs dedicated return affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "descaling-isolation-valve-flush-hard-water",
+    "category": "Venting & Installation Code",
+    "btu": 199000,
+    "fuel": "Scale Prevention",
+    "eff": "0.96 UEF Condensing Standard",
+    "pipeSpec": "3/4\" or 1\" Black Iron / CSST (Sized to Developed Length)",
+    "ventSpec": "3/4\" Brass Tankless Service Valves + Submersible Pump + 4 Gal Vinegar",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Hard water (>7 GPG) builds insulating calcium inside high-intensity heat exchangers, slashing efficiency and voiding warranties. Always install 3/4\" service isolation valves on day one.",
+    "shortLabel": "Isolation Flush Valves & Annual Descaling Maintenance",
+    "title": "Isolation Flush Valves & Annual Descaling Maintenance — Tankless Code Clearances & Engineering Specs",
+    "h1": "Isolation Flush Valves & Annual Descaling Maintenance: Code Requirements & Best Practices",
+    "metaDescription": "Isolation Flush Valves & Annual Descaling Maintenance engineering guide: 3/4\" Brass Tankless Service Valves + Submersible Pump + 4 Gal Vinegar. Hard water (>7 GPG) builds insulating calcium inside high-intensity heat exchangers, slashing efficiency and voidin",
+    "snippetQuestion": "What are the code rules for isolation flush valves & annual descaling maintenance?",
+    "snippetAnswer": "3/4\" Brass Tankless Service Valves + Submersible Pump + 4 Gal Vinegar. Hard water (>7 GPG) builds insulating calcium inside high-intensity heat exchangers, slashing efficiency and voiding warranties. Always install 3/4\" service isolation valves on day one.",
+    "faqs": [
+      {
+        "q": "Does isolation flush valves & annual descaling maintenance affect my tankless water heater warranty?",
+        "a": "Yes. Major manufacturers (Navien, Rinnai, Rheem, Takagi) explicitly void heat-exchanger warranties if venting materials, condensate neutralization, or annual hard-water descaling rules are violated."
+      },
+      {
+        "q": "Can I use standard white PVC drain pipe (DWV foam core) for condensing exhaust?",
+        "a": "No—always verify pipe markings state ASTM D1785 Solid-Core Schedule 40 PVC (or CPVC/UL-1738 Polypropylene). Cellular foam-core DWV pipe is prohibited for exhaust flue gases."
+      },
+      {
+        "q": "How does proper venting impact real-world GPM output?",
+        "a": "Exceeding equivalent vent length triggers high-exhaust pressure fault shutoffs or forces burner derating, robbing 10%–25% of your winter 4.9 GPM peak flow."
+      }
+    ]
+  },
+  {
+    "slug": "navien-npe-240a2-gpm-pipe-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 199900,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing (Dual Stainless HX)",
+    "pipeSpec": "1/2\" NG up to 24 ft (Negative Pressure Valve) or 3/4\" up to 100+ ft",
+    "ventSpec": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft",
+    "cfhDisplay": "199.9 CFH NG",
+    "gpm42": 4.92,
+    "gpm55": 5.9,
+    "gpm68": 7.38,
+    "notes": "Industry benchmark 199.9k BTU unit with built-in ComfortFlow buffer tank + recirculation pump and 15:1 turndown ratio (eliminates cold-water sandwich).",
+    "shortLabel": "Navien NPE-240A2 (199k BTU)",
+    "title": "Navien NPE-240A2 — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Navien NPE-240A2: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Navien NPE-240A2 engineering specs (199,900 BTU, 0.96 UEF Condensing (Dual Stainless HX)): 4.92 GPM in 42°F winters, 7.38 GPM in 68°F warm zones, 1/2\" NG up to 24 ft (Negative Pressure Valve) or 3/4\" up to 100+ ft, 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "snippetQuestion": "How many GPM does the Navien NPE-240A2 deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,900 BTU (0.96 UEF Condensing (Dual Stainless HX)), Navien NPE-240A2 delivers 4.92 GPM in cold 42°F winters, 5.9 GPM at 55°F, and 7.38 GPM at 68°F. Gas sizing: 1/2\" NG up to 24 ft (Negative Pressure Valve) or 3/4\" up to 100+ ft. Venting: 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Navien NPE-240A2 support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.92 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.38 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Navien NPE-240A2?",
+        "a": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Navien NPE-240A2 run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "navien-npe-210a2-gpm-pipe-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 180000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing (Dual Stainless HX)",
+    "pipeSpec": "1/2\" NG up to 24 ft or 3/4\" Black Iron",
+    "ventSpec": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft",
+    "cfhDisplay": "180 CFH NG",
+    "gpm42": 4.43,
+    "gpm55": 5.32,
+    "gpm68": 6.65,
+    "notes": "180k BTU mid-tier condensing unit with built-in buffer tank and recirc pump—ideal for 2–3 bath homes wanting zero cold-water sandwich.",
+    "shortLabel": "Navien NPE-210A2 (180k BTU)",
+    "title": "Navien NPE-210A2 — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Navien NPE-210A2: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Navien NPE-210A2 engineering specs (180,000 BTU, 0.96 UEF Condensing (Dual Stainless HX)): 4.43 GPM in 42°F winters, 6.65 GPM in 68°F warm zones, 1/2\" NG up to 24 ft or 3/4\" Black Iron, 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "snippetQuestion": "How many GPM does the Navien NPE-210A2 deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 180,000 BTU (0.96 UEF Condensing (Dual Stainless HX)), Navien NPE-210A2 delivers 4.43 GPM in cold 42°F winters, 5.32 GPM at 55°F, and 6.65 GPM at 68°F. Gas sizing: 1/2\" NG up to 24 ft or 3/4\" Black Iron. Venting: 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Navien NPE-210A2 support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.43 GPM (2.2 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 6.65 GPM (3.3 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Navien NPE-210A2?",
+        "a": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Navien NPE-210A2 run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "navien-npe-180a2-gpm-pipe-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 150000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing (Dual Stainless HX)",
+    "pipeSpec": "1/2\" NG up to 24 ft or 3/4\" Black Iron",
+    "ventSpec": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft",
+    "cfhDisplay": "150 CFH NG",
+    "gpm42": 3.69,
+    "gpm55": 4.43,
+    "gpm68": 5.54,
+    "notes": "150k BTU condensing tankless ideal for 2-bath moderate/warm homes with existing 1/2\" gas lines under 24 ft.",
+    "shortLabel": "Navien NPE-180A2 (150k BTU)",
+    "title": "Navien NPE-180A2 — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Navien NPE-180A2: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Navien NPE-180A2 engineering specs (150,000 BTU, 0.96 UEF Condensing (Dual Stainless HX)): 3.69 GPM in 42°F winters, 5.54 GPM in 68°F warm zones, 1/2\" NG up to 24 ft or 3/4\" Black Iron, 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "snippetQuestion": "How many GPM does the Navien NPE-180A2 deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 150,000 BTU (0.96 UEF Condensing (Dual Stainless HX)), Navien NPE-180A2 delivers 3.69 GPM in cold 42°F winters, 4.43 GPM at 55°F, and 5.54 GPM at 68°F. Gas sizing: 1/2\" NG up to 24 ft or 3/4\" Black Iron. Venting: 2\" PVC up to 75 ft / 3\" PVC up to 150 ft.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Navien NPE-180A2 support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 3.69 GPM (1.8 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 5.54 GPM (2.8 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Navien NPE-180A2?",
+        "a": "2\" PVC up to 75 ft / 3\" PVC up to 150 ft. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Navien NPE-180A2 run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "rinnai-ru199in-gpm-pipe-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 199000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.95 UEF Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤30 ft) or 1\" Trunk",
+    "ventSpec": "2\" PVC (65 ft) / 3\" PVC (150 ft) / Concentric",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Flagship Rinnai 199k BTU condensing unit with commercial-grade copper/stainless heat exchangers, 13:1 turndown, and Circ-Logic ready controls.",
+    "shortLabel": "Rinnai SENSEI RU199iN (199k BTU)",
+    "title": "Rinnai SENSEI RU199iN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rinnai SENSEI RU199iN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rinnai SENSEI RU199iN engineering specs (199,000 BTU, 0.95 UEF Condensing): 4.9 GPM in 42°F winters, 7.35 GPM in 68°F warm zones, 3/4\" Black Iron (≤30 ft) or 1\" Trunk, 2\" PVC (65 ft) / 3\" PVC (150 ft) / Concentric.",
+    "snippetQuestion": "How many GPM does the Rinnai SENSEI RU199iN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,000 BTU (0.95 UEF Condensing), Rinnai SENSEI RU199iN delivers 4.9 GPM in cold 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤30 ft) or 1\" Trunk. Venting: 2\" PVC (65 ft) / 3\" PVC (150 ft) / Concentric.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rinnai SENSEI RU199iN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.9 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.35 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rinnai SENSEI RU199iN?",
+        "a": "2\" PVC (65 ft) / 3\" PVC (150 ft) / Concentric. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rinnai SENSEI RU199iN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤30 ft) or 1\" Trunk to prevent starvation faults when firing at full 199,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "rinnai-ru160in-gpm-pipe-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 160000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.95 UEF Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤45 ft)",
+    "ventSpec": "2\" PVC (65 ft) / 3\" PVC (150 ft)",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "160k BTU Rinnai SENSEI model delivering 8.0–9.0 GPM in warm zones and 3.9 GPM in frigid 42°F winters.",
+    "shortLabel": "Rinnai SENSEI RU160iN (160k BTU)",
+    "title": "Rinnai SENSEI RU160iN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rinnai SENSEI RU160iN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rinnai SENSEI RU160iN engineering specs (160,000 BTU, 0.95 UEF Condensing): 3.94 GPM in 42°F winters, 5.91 GPM in 68°F warm zones, 3/4\" Black Iron (≤45 ft), 2\" PVC (65 ft) / 3\" PVC (150 ft).",
+    "snippetQuestion": "How many GPM does the Rinnai SENSEI RU160iN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 160,000 BTU (0.95 UEF Condensing), Rinnai SENSEI RU160iN delivers 3.94 GPM in cold 42°F winters, 4.73 GPM at 55°F, and 5.91 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤45 ft). Venting: 2\" PVC (65 ft) / 3\" PVC (150 ft).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rinnai SENSEI RU160iN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 3.94 GPM (2 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 5.91 GPM (3 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rinnai SENSEI RU160iN?",
+        "a": "2\" PVC (65 ft) / 3\" PVC (150 ft). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rinnai SENSEI RU160iN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤45 ft) to prevent starvation faults when firing at full 160,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "rinnai-rxp199in-smart-sense-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 199000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.98 UEF Ultra-Condensing + Smart-Circ",
+    "pipeSpec": "3/4\" or 1\" Gas Trunk (Auto NG/LP Conversion)",
+    "ventSpec": "2\" PVC (75 ft) / 3\" PVC (150 ft)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Next-gen Rinnai RXP with built-in Smart-Circ intelligent recirculation pump, 0.98 UEF, and seamless field NG/LP fuel conversion.",
+    "shortLabel": "Rinnai SENSEI RXP199iN (199k BTU)",
+    "title": "Rinnai SENSEI RXP199iN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rinnai SENSEI RXP199iN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rinnai SENSEI RXP199iN engineering specs (199,000 BTU, 0.98 UEF Ultra-Condensing + Smart-Circ): 4.9 GPM in 42°F winters, 7.35 GPM in 68°F warm zones, 3/4\" or 1\" Gas Trunk (Auto NG/LP Conversion), 2\" PVC (75 ft) / 3\" PVC (150 ft).",
+    "snippetQuestion": "How many GPM does the Rinnai SENSEI RXP199iN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,000 BTU (0.98 UEF Ultra-Condensing + Smart-Circ), Rinnai SENSEI RXP199iN delivers 4.9 GPM in cold 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. Gas sizing: 3/4\" or 1\" Gas Trunk (Auto NG/LP Conversion). Venting: 2\" PVC (75 ft) / 3\" PVC (150 ft).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rinnai SENSEI RXP199iN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.9 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.35 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rinnai SENSEI RXP199iN?",
+        "a": "2\" PVC (75 ft) / 3\" PVC (150 ft). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rinnai SENSEI RXP199iN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" or 1\" Gas Trunk (Auto NG/LP Conversion) to prevent starvation faults when firing at full 199,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "rinnai-rl75in-non-condensing-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 180000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.82 UEF Non-Condensing Copper HX",
+    "pipeSpec": "3/4\" Black Iron (≤35 ft)",
+    "ventSpec": "3\"/5\" Concentric Category III Stainless ONLY",
+    "cfhDisplay": "180 CFH NG",
+    "gpm42": 3.78,
+    "gpm55": 4.54,
+    "gpm68": 5.68,
+    "notes": "Proven 180k BTU non-condensing indoor unit—lower sticker price, but expensive Category III stainless venting and 15% lower winter GPM than condensing models.",
+    "shortLabel": "Rinnai RL75iN (Non-Condensing) (180k BTU)",
+    "title": "Rinnai RL75iN (Non-Condensing) — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rinnai RL75iN (Non-Condensing): Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rinnai RL75iN (Non-Condensing) engineering specs (180,000 BTU, 0.82 UEF Non-Condensing Copper HX): 3.78 GPM in 42°F winters, 5.68 GPM in 68°F warm zones, 3/4\" Black Iron (≤35 ft), 3\"/5\" Concentric Category III Stainless ONLY.",
+    "snippetQuestion": "How many GPM does the Rinnai RL75iN (Non-Condensing) deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 180,000 BTU (0.82 UEF Non-Condensing Copper HX), Rinnai RL75iN (Non-Condensing) delivers 3.78 GPM in cold 42°F winters, 4.54 GPM at 55°F, and 5.68 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤35 ft). Venting: 3\"/5\" Concentric Category III Stainless ONLY.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rinnai RL75iN (Non-Condensing) support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 3.78 GPM (1.9 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 5.68 GPM (2.8 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rinnai RL75iN (Non-Condensing)?",
+        "a": "3\"/5\" Concentric Category III Stainless ONLY. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rinnai RL75iN (Non-Condensing) run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤35 ft) to prevent starvation faults when firing at full 180,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "rheem-rtgh-95dvln-gpm-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 199900,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤30 ft) or 1\" Trunk",
+    "ventSpec": "2\" PVC (60 ft) / 3\" PVC (150 ft)",
+    "cfhDisplay": "199.9 CFH NG",
+    "gpm42": 4.92,
+    "gpm55": 5.9,
+    "gpm68": 7.38,
+    "notes": "Retail-accessible 199.9k BTU condensing workhorse with stainless steel heat exchanger, EcoNet Wi-Fi leak detection, and 15-year HX warranty.",
+    "shortLabel": "Rheem Performance Platinum RTGH-95DVLN (199k BTU)",
+    "title": "Rheem Performance Platinum RTGH-95DVLN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rheem Performance Platinum RTGH-95DVLN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rheem Performance Platinum RTGH-95DVLN engineering specs (199,900 BTU, 0.96 UEF Condensing): 4.92 GPM in 42°F winters, 7.38 GPM in 68°F warm zones, 3/4\" Black Iron (≤30 ft) or 1\" Trunk, 2\" PVC (60 ft) / 3\" PVC (150 ft).",
+    "snippetQuestion": "How many GPM does the Rheem Performance Platinum RTGH-95DVLN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,900 BTU (0.96 UEF Condensing), Rheem Performance Platinum RTGH-95DVLN delivers 4.92 GPM in cold 42°F winters, 5.9 GPM at 55°F, and 7.38 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤30 ft) or 1\" Trunk. Venting: 2\" PVC (60 ft) / 3\" PVC (150 ft).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rheem Performance Platinum RTGH-95DVLN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.92 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.38 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rheem Performance Platinum RTGH-95DVLN?",
+        "a": "2\" PVC (60 ft) / 3\" PVC (150 ft). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rheem Performance Platinum RTGH-95DVLN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤30 ft) or 1\" Trunk to prevent starvation faults when firing at full 199,900 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "rheem-rtgh-84dvln-gpm-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 157000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤45 ft)",
+    "ventSpec": "2\" PVC (60 ft) / 3\" PVC (150 ft)",
+    "cfhDisplay": "157 CFH NG",
+    "gpm42": 3.86,
+    "gpm55": 4.64,
+    "gpm68": 5.8,
+    "notes": "157k BTU Rheem condensing mid-size heater ideal for 2-bath homes in moderate and southern states.",
+    "shortLabel": "Rheem RTGH-84DVLN (157k BTU)",
+    "title": "Rheem RTGH-84DVLN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rheem RTGH-84DVLN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rheem RTGH-84DVLN engineering specs (157,000 BTU, 0.96 UEF Condensing): 3.86 GPM in 42°F winters, 5.8 GPM in 68°F warm zones, 3/4\" Black Iron (≤45 ft), 2\" PVC (60 ft) / 3\" PVC (150 ft).",
+    "snippetQuestion": "How many GPM does the Rheem RTGH-84DVLN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 157,000 BTU (0.96 UEF Condensing), Rheem RTGH-84DVLN delivers 3.86 GPM in cold 42°F winters, 4.64 GPM at 55°F, and 5.8 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤45 ft). Venting: 2\" PVC (60 ft) / 3\" PVC (150 ft).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rheem RTGH-84DVLN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 3.86 GPM (1.9 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 5.8 GPM (2.9 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rheem RTGH-84DVLN?",
+        "a": "2\" PVC (60 ft) / 3\" PVC (150 ft). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rheem RTGH-84DVLN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤45 ft) to prevent starvation faults when firing at full 157,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "takagi-t-h3-dv-n-gpm-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 199000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.95 UEF Condensing (Commercial-Grade HRS35 Copper + SS)",
+    "pipeSpec": "3/4\" or 1\" Black Iron",
+    "ventSpec": "3\" PVC (70 ft) / 4\" PVC (100 ft)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Plumber-favorite heavy-duty 199k BTU condensing unit rated for residential & light commercial cascades up to 4 units.",
+    "shortLabel": "Takagi T-H3-DV-N (199k BTU)",
+    "title": "Takagi T-H3-DV-N — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Takagi T-H3-DV-N: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Takagi T-H3-DV-N engineering specs (199,000 BTU, 0.95 UEF Condensing (Commercial-Grade HRS35 Copper + SS)): 4.9 GPM in 42°F winters, 7.35 GPM in 68°F warm zones, 3/4\" or 1\" Black Iron, 3\" PVC (70 ft) / 4\" PVC (100 ft).",
+    "snippetQuestion": "How many GPM does the Takagi T-H3-DV-N deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,000 BTU (0.95 UEF Condensing (Commercial-Grade HRS35 Copper + SS)), Takagi T-H3-DV-N delivers 4.9 GPM in cold 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. Gas sizing: 3/4\" or 1\" Black Iron. Venting: 3\" PVC (70 ft) / 4\" PVC (100 ft).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Takagi T-H3-DV-N support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.9 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.35 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Takagi T-H3-DV-N?",
+        "a": "3\" PVC (70 ft) / 4\" PVC (100 ft). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Takagi T-H3-DV-N run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" or 1\" Black Iron to prevent starvation faults when firing at full 199,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "takagi-t-kjr2-in-non-condensing-specs",
+    "category": "Brand Models & Comparisons",
+    "btu": 140000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.82 UEF Non-Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤60 ft)",
+    "ventSpec": "4\" Category III Stainless Steel",
+    "cfhDisplay": "140 CFH NG",
+    "gpm42": 2.94,
+    "gpm55": 3.53,
+    "gpm68": 4.42,
+    "notes": "Compact 140k BTU non-condensing unit built for 1–2 bath homes, cabins, and hydronic radiant loops.",
+    "shortLabel": "Takagi T-KJr2-IN (140k BTU)",
+    "title": "Takagi T-KJr2-IN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Takagi T-KJr2-IN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Takagi T-KJr2-IN engineering specs (140,000 BTU, 0.82 UEF Non-Condensing): 2.94 GPM in 42°F winters, 4.42 GPM in 68°F warm zones, 3/4\" Black Iron (≤60 ft), 4\" Category III Stainless Steel.",
+    "snippetQuestion": "How many GPM does the Takagi T-KJr2-IN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 140,000 BTU (0.82 UEF Non-Condensing), Takagi T-KJr2-IN delivers 2.94 GPM in cold 42°F winters, 3.53 GPM at 55°F, and 4.42 GPM at 68°F. Gas sizing: 3/4\" Black Iron (≤60 ft). Venting: 4\" Category III Stainless Steel.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Takagi T-KJr2-IN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 2.94 GPM (1.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 4.42 GPM (2.2 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Takagi T-KJr2-IN?",
+        "a": "4\" Category III Stainless Steel. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Takagi T-KJr2-IN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to 3/4\" Black Iron (≤60 ft) to prevent starvation faults when firing at full 140,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "noritz-ez111dv-top-mount-retrofit",
+    "category": "Brand Models & Comparisons",
+    "btu": 199900,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "1/2\" NG (≤24 ft) or 3/4\" Top-Connected",
+    "ventSpec": "2\" Flexible Polypropylene Chimney Liner Included",
+    "cfhDisplay": "199.9 CFH NG",
+    "gpm42": 4.92,
+    "gpm55": 5.9,
+    "gpm68": 7.38,
+    "notes": "Engineered specifically to replace tank water heaters fast—top-mounted water/gas connections and flex PP vent drop right down old B-vent shafts.",
+    "shortLabel": "Noritz EZ111DV (Top-Mount Retrofit) (199k BTU)",
+    "title": "Noritz EZ111DV (Top-Mount Retrofit) — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Noritz EZ111DV (Top-Mount Retrofit): Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Noritz EZ111DV (Top-Mount Retrofit) engineering specs (199,900 BTU, 0.96 UEF Condensing): 4.92 GPM in 42°F winters, 7.38 GPM in 68°F warm zones, 1/2\" NG (≤24 ft) or 3/4\" Top-Connected, 2\" Flexible Polypropylene Chimney Liner Included.",
+    "snippetQuestion": "How many GPM does the Noritz EZ111DV (Top-Mount Retrofit) deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,900 BTU (0.96 UEF Condensing), Noritz EZ111DV (Top-Mount Retrofit) delivers 4.92 GPM in cold 42°F winters, 5.9 GPM at 55°F, and 7.38 GPM at 68°F. Gas sizing: 1/2\" NG (≤24 ft) or 3/4\" Top-Connected. Venting: 2\" Flexible Polypropylene Chimney Liner Included.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Noritz EZ111DV (Top-Mount Retrofit) support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.92 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.38 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Noritz EZ111DV (Top-Mount Retrofit)?",
+        "a": "2\" Flexible Polypropylene Chimney Liner Included. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Noritz EZ111DV (Top-Mount Retrofit) run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "navien-npe-240a2-vs-rinnai-ru199in",
+    "category": "Brand Models & Comparisons",
+    "btu": 199900,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF vs 0.95 UEF Head-to-Head",
+    "pipeSpec": "Navien wins 1/2\" retrofit (24 ft); Rinnai needs 3/4\"",
+    "ventSpec": "Both use 2\"/3\" Schedule 40 PVC",
+    "cfhDisplay": "199.9 CFH NG",
+    "gpm42": 4.92,
+    "gpm55": 5.9,
+    "gpm68": 7.38,
+    "notes": "Navien NPE-240A2 includes a built-in buffer tank + recirc pump + 1/2\" gas valve; Rinnai RU199iN offers legendary valve reliability (upgrade to RXP199iN for built-in recirc).",
+    "shortLabel": "Navien NPE-240A2 vs Rinnai RU199iN (199k BTU)",
+    "title": "Navien NPE-240A2 vs Rinnai RU199iN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Navien NPE-240A2 vs Rinnai RU199iN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Navien NPE-240A2 vs Rinnai RU199iN engineering specs (199,900 BTU, 0.96 UEF vs 0.95 UEF Head-to-Head): 4.92 GPM in 42°F winters, 7.38 GPM in 68°F warm zones, Navien wins 1/2\" retrofit (24 ft); Rinnai needs 3/4\", Both use 2\"/3\" Schedule 40 PVC.",
+    "snippetQuestion": "How many GPM does the Navien NPE-240A2 vs Rinnai RU199iN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,900 BTU (0.96 UEF vs 0.95 UEF Head-to-Head), Navien NPE-240A2 vs Rinnai RU199iN delivers 4.92 GPM in cold 42°F winters, 5.9 GPM at 55°F, and 7.38 GPM at 68°F. Gas sizing: Navien wins 1/2\" retrofit (24 ft); Rinnai needs 3/4\". Venting: Both use 2\"/3\" Schedule 40 PVC.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Navien NPE-240A2 vs Rinnai RU199iN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.92 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.38 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Navien NPE-240A2 vs Rinnai RU199iN?",
+        "a": "Both use 2\"/3\" Schedule 40 PVC. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Navien NPE-240A2 vs Rinnai RU199iN run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "rinnai-ru199in-vs-rheem-rtgh-95dvln",
+    "category": "Brand Models & Comparisons",
+    "btu": 199000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.95 UEF vs 0.96 UEF Comparison",
+    "pipeSpec": "Both require 3/4\" (≤30 ft) or 1\" Black Iron",
+    "ventSpec": "Both use 2\" (60–65 ft) / 3\" (150 ft) PVC",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Both output identical winter GPM (4.85–4.92 GPM @ 42°F). Rheem wins on big-box availability & lower cost; Rinnai wins on supply-house parts longevity and commercial pedigree.",
+    "shortLabel": "Rinnai RU199iN vs Rheem RTGH-95DVLN (199k BTU)",
+    "title": "Rinnai RU199iN vs Rheem RTGH-95DVLN — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Rinnai RU199iN vs Rheem RTGH-95DVLN: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Rinnai RU199iN vs Rheem RTGH-95DVLN engineering specs (199,000 BTU, 0.95 UEF vs 0.96 UEF Comparison): 4.9 GPM in 42°F winters, 7.35 GPM in 68°F warm zones, Both require 3/4\" (≤30 ft) or 1\" Black Iron, Both use 2\" (60–65 ft) / 3\" (150 ft) PVC.",
+    "snippetQuestion": "How many GPM does the Rinnai RU199iN vs Rheem RTGH-95DVLN deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,000 BTU (0.95 UEF vs 0.96 UEF Comparison), Rinnai RU199iN vs Rheem RTGH-95DVLN delivers 4.9 GPM in cold 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. Gas sizing: Both require 3/4\" (≤30 ft) or 1\" Black Iron. Venting: Both use 2\" (60–65 ft) / 3\" (150 ft) PVC.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Rinnai RU199iN vs Rheem RTGH-95DVLN support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.9 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.35 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Rinnai RU199iN vs Rheem RTGH-95DVLN?",
+        "a": "Both use 2\" (60–65 ft) / 3\" (150 ft) PVC. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Rinnai RU199iN vs Rheem RTGH-95DVLN run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to Both require 3/4\" (≤30 ft) or 1\" Black Iron to prevent starvation faults when firing at full 199,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "navien-npe-240a2-vs-takagi-t-h3-dv-n",
+    "category": "Brand Models & Comparisons",
+    "btu": 199900,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF vs 0.95 UEF Comparison",
+    "pipeSpec": "Navien allows 1/2\" up to 24 ft; Takagi requires 3/4\"–1\"",
+    "ventSpec": "Navien uses 2\" PVC; Takagi requires 3\" PVC min",
+    "cfhDisplay": "199.9 CFH NG",
+    "gpm42": 4.92,
+    "gpm55": 5.9,
+    "gpm68": 7.38,
+    "notes": "Choose Navien NPE-240A2 for easy 2\" PVC & 1/2\" gas retrofits plus built-in recirc; choose Takagi T-H3-DV-N for rugged commercial-grade HRS35 copper primary HX durability.",
+    "shortLabel": "Navien NPE-240A2 vs Takagi T-H3-DV-N (199k BTU)",
+    "title": "Navien NPE-240A2 vs Takagi T-H3-DV-N — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Navien NPE-240A2 vs Takagi T-H3-DV-N: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Navien NPE-240A2 vs Takagi T-H3-DV-N engineering specs (199,900 BTU, 0.96 UEF vs 0.95 UEF Comparison): 4.92 GPM in 42°F winters, 7.38 GPM in 68°F warm zones, Navien allows 1/2\" up to 24 ft; Takagi requires 3/4\"–1\", Navien uses 2\" PVC; Takagi requires 3\" PVC min.",
+    "snippetQuestion": "How many GPM does the Navien NPE-240A2 vs Takagi T-H3-DV-N deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,900 BTU (0.96 UEF vs 0.95 UEF Comparison), Navien NPE-240A2 vs Takagi T-H3-DV-N delivers 4.92 GPM in cold 42°F winters, 5.9 GPM at 55°F, and 7.38 GPM at 68°F. Gas sizing: Navien allows 1/2\" up to 24 ft; Takagi requires 3/4\"–1\". Venting: Navien uses 2\" PVC; Takagi requires 3\" PVC min.",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Navien NPE-240A2 vs Takagi T-H3-DV-N support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.92 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.38 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Navien NPE-240A2 vs Takagi T-H3-DV-N?",
+        "a": "Navien uses 2\" PVC; Takagi requires 3\" PVC min. Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Navien NPE-240A2 vs Takagi T-H3-DV-N run on an existing 1/2\" gas line?",
+        "a": "Yes, on dedicated short runs up to 24 feet (Natural Gas) thanks to its negative-pressure gas valve—verify dynamic pressure stays ≥3.5\" WC under full furnace + tankless load."
+      }
+    ]
+  },
+  {
+    "slug": "condensing-096-vs-non-condensing-082-roi",
+    "category": "Brand Models & Comparisons",
+    "btu": 199000,
+    "fuel": "Natural Gas / Propane Convertible",
+    "eff": "0.96 UEF vs 0.82 UEF Thermal Comparison",
+    "pipeSpec": "Same 199k BTU gas pipe requirement",
+    "ventSpec": "2\" PVC ($60) vs Cat III Stainless ($550+)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Condensing units deliver +17% more winter GPM from the same burner, cost LESS total installed once Cat III stainless venting is priced in, and save $85–$140/yr in gas.",
+    "shortLabel": "Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI (199k BTU)",
+    "title": "Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI — Real Winter GPM, Gas Line & Venting Specs",
+    "h1": "Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI: Real-World GPM, Pipe Sizing & Engineering Review",
+    "metaDescription": "Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI engineering specs (199,000 BTU, 0.96 UEF vs 0.82 UEF Thermal Comparison): 4.9 GPM in 42°F winters, 7.35 GPM in 68°F warm zones, Same 199k BTU gas pipe requirement, 2\" PVC ($60) vs Cat III Stainless ($550+).",
+    "snippetQuestion": "How many GPM does the Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI deliver and what gas line does it require?",
+    "snippetAnswer": "Rated at 199,000 BTU (0.96 UEF vs 0.82 UEF Thermal Comparison), Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI delivers 4.9 GPM in cold 42°F winters, 5.88 GPM at 55°F, and 7.35 GPM at 68°F. Gas sizing: Same 199k BTU gas pipe requirement. Venting: 2\" PVC ($60) vs Cat III Stainless ($550+).",
+    "faqs": [
+      {
+        "q": "How many simultaneous showers can Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI support in winter?",
+        "a": "In 42°F northern winter water (ΔT 78°F), it outputs 4.9 GPM (2.5 standard 2.0 GPM showers). In 68°F warm southern water, output jumps to 7.35 GPM (3.7 showers)."
+      },
+      {
+        "q": "What vent pipe material is required for Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI?",
+        "a": "2\" PVC ($60) vs Cat III Stainless ($550+). Always slope horizontal condensing runs 1/4\" per foot back toward the heater and include a condensate neutralizer."
+      },
+      {
+        "q": "Can Condensing (0.96 UEF) vs Non-Condensing (0.82 UEF) ROI run on an existing 1/2\" gas line?",
+        "a": "No for Natural Gas—upgrade to Same 199k BTU gas pipe requirement to prevent starvation faults when firing at full 199,000 BTU."
+      }
+    ]
+  },
+  {
+    "slug": "replacing-40-gal-tank-with-160k-tankless",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 160000,
+    "fuel": "Natural Gas / LP",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "Upgrade 40k BTU 1/2\" line to 3/4\" Black Iron",
+    "ventSpec": "Replace Type-B flue with 2\" PVC Cat IV",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "A 40-gal tank only burns 40,000 BTU/hr on a 1/2\" gas line—stepping up to a 160k BTU tankless quadruples instantaneous gas demand (160 CFH), requiring a 3/4\" line check and PVC direct venting.",
+    "shortLabel": "Replacing a 40-Gal Gas Tank with 160k BTU Tankless",
+    "title": "Replacing a 40-Gal Gas Tank with 160k BTU Tankless — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "Replacing a 40-Gal Gas Tank with 160k BTU Tankless: Complete Engineering & Upgrade Guide",
+    "metaDescription": "Replacing a 40-Gal Gas Tank with 160k BTU Tankless: exact winter GPM (3.94–5.91 GPM), gas line sizing (Upgrade 40k BTU 1/2\" line to 3/4\" Black Iron), venting (Replace Type-B flue with 2\" PVC Cat IV), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for replacing a 40-gal gas tank with 160k btu tankless?",
+    "snippetAnswer": "Plan for 160,000 BTU capacity (3.94 GPM at 42°F winter water to 5.91 GPM at 68°F). Gas supply: Upgrade 40k BTU 1/2\" line to 3/4\" Black Iron. Venting: Replace Type-B flue with 2\" PVC Cat IV. A 40-gal tank only burns 40,000 BTU/hr on a 1/2\" gas line—stepping up to a 160k BTU tankless quadruples instantaneous gas demand (160 CFH), requiring a 3/4\" line check and PVC direct venting.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "replacing-50-gal-tank-with-199k-tankless",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 199000,
+    "fuel": "Natural Gas / LP",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "Upgrade to 3/4\" (≤30 ft) or 1\" Gas Trunk",
+    "ventSpec": "Replace Type-B flue with 2\"/3\" PVC Cat IV",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "Standard 50-gal replacement for 2.5–3.5 bath homes. Gives endless back-to-back showers and reclaims 6 sq ft of floor space—just verify your gas meter is ≥250–425 CFH.",
+    "shortLabel": "Replacing a 50-Gal Gas Tank with 199k BTU Tankless",
+    "title": "Replacing a 50-Gal Gas Tank with 199k BTU Tankless — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "Replacing a 50-Gal Gas Tank with 199k BTU Tankless: Complete Engineering & Upgrade Guide",
+    "metaDescription": "Replacing a 50-Gal Gas Tank with 199k BTU Tankless: exact winter GPM (4.9–7.35 GPM), gas line sizing (Upgrade to 3/4\" (≤30 ft) or 1\" Gas Trunk), venting (Replace Type-B flue with 2\"/3\" PVC Cat IV), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for replacing a 50-gal gas tank with 199k btu tankless?",
+    "snippetAnswer": "Plan for 199,000 BTU capacity (4.9 GPM at 42°F winter water to 7.35 GPM at 68°F). Gas supply: Upgrade to 3/4\" (≤30 ft) or 1\" Gas Trunk. Venting: Replace Type-B flue with 2\"/3\" PVC Cat IV. Standard 50-gal replacement for 2.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "replacing-75-gal-tank-with-tankless-or-cascade",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 199000,
+    "fuel": "Natural Gas / LP",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "1\" or 1-1/4\" Gas Trunk Required",
+    "ventSpec": "Dual 2\" PVC or Common-Vent 3\"–4\" PVC",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "A 75-gal tank can dump 8+ GPM instantly into a soaking tub + 2 showers. In cold northern climates (<48°F), a single 199k BTU tankless (4.9 GPM) will feel slower—cascade two 199k units or keep a mixing-valved tank.",
+    "shortLabel": "Replacing a 75-Gal High-Output Tank (199k vs Dual Cascade)",
+    "title": "Replacing a 75-Gal High-Output Tank (199k vs Dual Cascade) — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "Replacing a 75-Gal High-Output Tank (199k vs Dual Cascade): Complete Engineering & Upgrade Guide",
+    "metaDescription": "Replacing a 75-Gal High-Output Tank (199k vs Dual Cascade): exact winter GPM (4.9–7.35 GPM), gas line sizing (1\" or 1-1/4\" Gas Trunk Required), venting (Dual 2\" PVC or Common-Vent 3\"–4\" PVC), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for replacing a 75-gal high-output tank (199k vs dual cascade)?",
+    "snippetAnswer": "Plan for 199,000 BTU capacity (4.9 GPM at 42°F winter water to 7.35 GPM at 68°F). Gas supply: 1\" or 1-1/4\" Gas Trunk Required. Venting: Dual 2\" PVC or Common-Vent 3\"–4\" PVC. A 75-gal tank can dump 8+ GPM instantly into a soaking tub + 2 showers.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "dual-199k-cascaded-398k-btu-luxury-home",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 398000,
+    "fuel": "Natural Gas / LP Commercial-Grade",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "1-1/4\" Black Iron Main Trunk (400 CFH)",
+    "ventSpec": "Common-Vent 3\"–4\" PVC/PP (Check OEM Cascade Kit)",
+    "cfhDisplay": "398 CFH NG",
+    "gpm42": 9.8,
+    "gpm55": 11.76,
+    "gpm68": 14.7,
+    "notes": "Cascading two 199k BTU Navien or Rinnai units delivers 9.8+ GPM even in 42°F winter water (5 simultaneous showers!) with built-in redundancy and automatic lead-lag wear balancing.",
+    "shortLabel": "Dual 199k BTU Cascaded Tankless (398k BTU Total)",
+    "title": "Dual 199k BTU Cascaded Tankless (398k BTU Total) — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "Dual 199k BTU Cascaded Tankless (398k BTU Total): Complete Engineering & Upgrade Guide",
+    "metaDescription": "Dual 199k BTU Cascaded Tankless (398k BTU Total): exact winter GPM (9.8–14.7 GPM), gas line sizing (1-1/4\" Black Iron Main Trunk (400 CFH)), venting (Common-Vent 3\"–4\" PVC/PP (Check OEM Cascade Kit)), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for dual 199k btu cascaded tankless (398k btu total)?",
+    "snippetAnswer": "Plan for 398,000 BTU capacity (9.8 GPM at 42°F winter water to 14.7 GPM at 68°F). Gas supply: 1-1/4\" Black Iron Main Trunk (400 CFH). Venting: Common-Vent 3\"–4\" PVC/PP (Check OEM Cascade Kit). Cascading two 199k BTU Navien or Rinnai units delivers 9.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "199k-btu-propane-tank-minimum-size-winter",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 199000,
+    "fuel": "Liquid Propane (LP)",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "2-Stage Regulator + 1/2\"–3/4\" LP Line",
+    "ventSpec": "Verify Tank Vaporization Rate at 0°F–20°F",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "A 100-lb cylinder or nearly empty 250-gal tank cannot vaporize 2.17 gal/hr (199k BTU) in freezing weather—causing tank freeze-up and flameout. Specify a 500-gal LP tank in cold states.",
+    "shortLabel": "199k BTU Propane Tank Minimum Size (250-Gal vs 500-Gal)",
+    "title": "199k BTU Propane Tank Minimum Size (250-Gal vs 500-Gal) — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "199k BTU Propane Tank Minimum Size (250-Gal vs 500-Gal): Complete Engineering & Upgrade Guide",
+    "metaDescription": "199k BTU Propane Tank Minimum Size (250-Gal vs 500-Gal): exact winter GPM (4.9–7.35 GPM), gas line sizing (2-Stage Regulator + 1/2\"–3/4\" LP Line), venting (Verify Tank Vaporization Rate at 0°F–20°F), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for 199k btu propane tank minimum size (250-gal vs 500-gal)?",
+    "snippetAnswer": "Plan for 199,000 BTU capacity (4.9 GPM at 42°F winter water to 7.35 GPM at 68°F). Gas supply: 2-Stage Regulator + 1/2\"–3/4\" LP Line. Venting: Verify Tank Vaporization Rate at 0°F–20°F. A 100-lb cylinder or nearly empty 250-gal tank cannot vaporize 2.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "gas-meter-upgrade-250-cfh-vs-425-cfh-check",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 199000,
+    "fuel": "Utility Natural Gas Service",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "Total Connected Load = Tankless + Furnace + Range + Dryer",
+    "ventSpec": "Contact Gas Utility for Free/Low-Cost Meter Swap",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "A 199k BTU tankless + 100k BTU furnace + 65k BTU range totals 364 CFH—overwhelming a legacy 250 CFH residential gas meter! Call your gas utility for a 425 CFH meter upgrade before install.",
+    "shortLabel": "Gas Meter Capacity Check: 250 CFH vs 425 CFH for 199k BTU",
+    "title": "Gas Meter Capacity Check: 250 CFH vs 425 CFH for 199k BTU — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "Gas Meter Capacity Check: 250 CFH vs 425 CFH for 199k BTU: Complete Engineering & Upgrade Guide",
+    "metaDescription": "Gas Meter Capacity Check: 250 CFH vs 425 CFH for 199k BTU: exact winter GPM (4.9–7.35 GPM), gas line sizing (Total Connected Load = Tankless + Furnace + Range + Dryer), venting (Contact Gas Utility for Free/Low-Cost Meter Swap), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for gas meter capacity check: 250 cfh vs 425 cfh for 199k btu?",
+    "snippetAnswer": "Plan for 199,000 BTU capacity (4.9 GPM at 42°F winter water to 7.35 GPM at 68°F). Gas supply: Total Connected Load = Tankless + Furnace + Range + Dryer. Venting: Contact Gas Utility for Free/Low-Cost Meter Swap. A 199k BTU tankless + 100k BTU furnace + 65k BTU range totals 364 CFH—overwhelming a legacy 250 CFH residential gas meter! Call your gas utility for a 425 CFH meter upgrade before install.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "2-bathroom-home-gas-tankless-btu-sizing",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 160000,
+    "fuel": "Natural Gas / LP",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "3/4\" Black Iron (≤45 ft)",
+    "ventSpec": "2\" PVC Schedule 40 Cat IV",
+    "cfhDisplay": "160 CFH NG",
+    "gpm42": 3.94,
+    "gpm55": 4.73,
+    "gpm68": 5.91,
+    "notes": "Most 2-bath homes peak at 4.0–5.5 GPM (2 showers + sink). Specify 160k BTU in warm/moderate zones (55–68°F) or 199k BTU in cold northern winters (42°F).",
+    "shortLabel": "2-Bathroom Home Gas Tankless BTU Sizing",
+    "title": "2-Bathroom Home Gas Tankless BTU Sizing — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "2-Bathroom Home Gas Tankless BTU Sizing: Complete Engineering & Upgrade Guide",
+    "metaDescription": "2-Bathroom Home Gas Tankless BTU Sizing: exact winter GPM (3.94–5.91 GPM), gas line sizing (3/4\" Black Iron (≤45 ft)), venting (2\" PVC Schedule 40 Cat IV), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for 2-bathroom home gas tankless btu sizing?",
+    "snippetAnswer": "Plan for 160,000 BTU capacity (3.94 GPM at 42°F winter water to 5.91 GPM at 68°F). Gas supply: 3/4\" Black Iron (≤45 ft). Venting: 2\" PVC Schedule 40 Cat IV. Most 2-bath homes peak at 4.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  },
+  {
+    "slug": "4-bathroom-home-gas-tankless-btu-sizing",
+    "category": "Whole-House Retrofits & Cascades",
+    "btu": 199000,
+    "fuel": "Natural Gas / LP",
+    "eff": "0.96 UEF Condensing",
+    "pipeSpec": "1\" Black Iron Main Trunk",
+    "ventSpec": "2\"/3\" PVC Cat IV (Consider Dual Cascade in Cold Zones)",
+    "cfhDisplay": "199 CFH NG",
+    "gpm42": 4.9,
+    "gpm55": 5.88,
+    "gpm68": 7.35,
+    "notes": "4-bath homes peak at 6.0–8.0 GPM. A single 199k BTU condensing unit handles 7.35 GPM in warm 68°F states, while cold 42°F northern 4-bath homes need either 1.5 GPM showerheads or dual-cascaded 199k units.",
+    "shortLabel": "4-Bathroom Home Gas Tankless BTU Sizing",
+    "title": "4-Bathroom Home Gas Tankless BTU Sizing — BTU, GPM & Gas Infrastructure Checklist",
+    "h1": "4-Bathroom Home Gas Tankless BTU Sizing: Complete Engineering & Upgrade Guide",
+    "metaDescription": "4-Bathroom Home Gas Tankless BTU Sizing: exact winter GPM (4.9–7.35 GPM), gas line sizing (1\" Black Iron Main Trunk), venting (2\"/3\" PVC Cat IV (Consider Dual Cascade in Cold Zones)), and utility meter checks.",
+    "snippetQuestion": "What upgrades are needed for 4-bathroom home gas tankless btu sizing?",
+    "snippetAnswer": "Plan for 199,000 BTU capacity (4.9 GPM at 42°F winter water to 7.35 GPM at 68°F). Gas supply: 1\" Black Iron Main Trunk. Venting: 2\"/3\" PVC Cat IV (Consider Dual Cascade in Cold Zones). 4-bath homes peak at 6.",
+    "faqs": [
+      {
+        "q": "Do I always need a larger gas pipe when upgrading from a tank water heater?",
+        "a": "In 70%+ of homes, yes—a 40k BTU tank runs on 1/2\" iron, whereas a 199k BTU tankless demands 5× the instantaneous gas volume. Always verify total connected BTU load and equivalent length."
+      },
+      {
+        "q": "How long does a gas utility meter upgrade from 250 CFH to 425 CFH take?",
+        "a": "Most gas utilities swap a 250 CFH meter to a 425 CFH meter for $0–$250 within 1–3 weeks once your plumber submits a load-addition request."
+      },
+      {
+        "q": "When is cascading two 199k BTU units better than one?",
+        "a": "Whenever peak simultaneous demand exceeds 5.0 GPM in cold northern winters (e.g., 3+ simultaneous showers or a large soaking tub + shower in <48°F groundwater)."
+      }
+    ]
+  }
+]

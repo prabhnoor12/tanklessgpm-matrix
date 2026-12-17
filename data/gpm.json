@@ -1,0 +1,3419 @@
+[
+  {
+    "slug": "1-shower-cold-climate-tankless-sizing",
+    "scenarioKey": "1-shower",
+    "scenarioName": "1 Standard Shower",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 2,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Single-bath cabin, ADU, or studio apartment morning shower.",
+    "btuCond": 81250,
+    "btuNonCond": 95122,
+    "kwReq": 22.84,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 24,
+      "breakers": "3× 40A DP (120A)",
+      "wire": "3× 8 AWG Copper",
+      "minPanel": "200A",
+      "verdict": "Fails 100A/150A panel; requires 200A service"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Standard Shower (Cold 42°F — 2.0 GPM)",
+    "title": "1 Standard Shower Tankless Water Heater Size — Cold 42°F (2.0 GPM, 81k BTU / 22.84 kW)",
+    "h1": "1 Standard Shower Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 1 Standard Shower (2.0 GPM) with 42°F incoming water (ΔT 78°F): requires 81,250 BTU condensing gas or 22.84 kW electric (3× 40A DP (120A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 standard shower in cold 42°f groundwater?",
+    "snippetAnswer": "Running 1 Standard Shower demands 2.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 81,250 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 22.84 kW electric (3× 40A DP (120A), min 200A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 standard shower at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 2.9 GPM of reserve headroom above your 2.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 standard shower in cold 42°f climates?",
+        "a": "It can, requiring 22.84 kW (24 kW class) with 3× 40A DP (120A) breakers and 3× 8 AWG Copper. However, verify your home has at least a 200A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-moderate-climate-tankless-sizing",
+    "scenarioKey": "1-shower",
+    "scenarioName": "1 Standard Shower",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 2,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Single-bath cabin, ADU, or studio apartment morning shower.",
+    "btuCond": 67709,
+    "btuNonCond": 79269,
+    "kwReq": 19.03,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 24,
+      "breakers": "3× 40A DP (120A)",
+      "wire": "3× 8 AWG Copper",
+      "minPanel": "200A",
+      "verdict": "Fails 100A/150A panel; requires 200A service"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Standard Shower (Moderate 55°F — 2.0 GPM)",
+    "title": "1 Standard Shower Tankless Water Heater Size — Moderate 55°F (2.0 GPM, 68k BTU / 19.03 kW)",
+    "h1": "1 Standard Shower Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 1 Standard Shower (2.0 GPM) with 55°F incoming water (ΔT 65°F): requires 67,709 BTU condensing gas or 19.03 kW electric (3× 40A DP (120A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 standard shower in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 1 Standard Shower demands 2.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 67,709 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 19.03 kW electric (3× 40A DP (120A), min 200A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 standard shower at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 3.88 GPM of reserve headroom above your 2.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 standard shower in moderate 55°f climates?",
+        "a": "It can, requiring 19.03 kW (24 kW class) with 3× 40A DP (120A) breakers and 3× 8 AWG Copper. However, verify your home has at least a 200A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-warm-climate-tankless-sizing",
+    "scenarioKey": "1-shower",
+    "scenarioName": "1 Standard Shower",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 2,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Single-bath cabin, ADU, or studio apartment morning shower.",
+    "btuCond": 54167,
+    "btuNonCond": 63415,
+    "kwReq": 15.23,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 18,
+      "breakers": "2× 40A DP (80A)",
+      "wire": "2× 8 AWG Copper",
+      "minPanel": "150A",
+      "verdict": "Fails 100A panel; requires 150A–200A service"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Standard Shower (Warm 68°F — 2.0 GPM)",
+    "title": "1 Standard Shower Tankless Water Heater Size — Warm 68°F (2.0 GPM, 54k BTU / 15.23 kW)",
+    "h1": "1 Standard Shower Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 1 Standard Shower (2.0 GPM) with 68°F incoming water (ΔT 52°F): requires 54,167 BTU condensing gas or 15.23 kW electric (2× 40A DP (80A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 standard shower in warm 68°f groundwater?",
+    "snippetAnswer": "Running 1 Standard Shower demands 2.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 54,167 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 15.23 kW electric (2× 40A DP (80A), min 150A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 standard shower at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 5.35 GPM of reserve headroom above your 2.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 standard shower in warm 68°f climates?",
+        "a": "It can, requiring 15.23 kW (18 kW class) with 2× 40A DP (80A) breakers and 2× 8 AWG Copper. However, verify your home has at least a 150A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-bath-sink-cold-climate-tankless-sizing",
+    "scenarioKey": "1-shower-bath-sink",
+    "scenarioName": "1 Shower + Bathroom Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Bathroom Faucet (1.0 GPM)"
+    ],
+    "gpm": 3,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Couple sharing one bathroom during peak morning routine.",
+    "btuCond": 121875,
+    "btuNonCond": 142683,
+    "kwReq": 34.26,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Bathroom Sink (Cold 42°F — 3.0 GPM)",
+    "title": "1 Shower + Bathroom Sink Tankless Water Heater Size — Cold 42°F (3.0 GPM, 122k BTU / 34.26 kW)",
+    "h1": "1 Shower + Bathroom Sink Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Bathroom Sink (3.0 GPM) with 42°F incoming water (ΔT 78°F): requires 121,875 BTU condensing gas or 34.26 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + bathroom sink in cold 42°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Bathroom Sink demands 3.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 121,875 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 34.26 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + bathroom sink at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 1.9 GPM of reserve headroom above your 3.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + bathroom sink in cold 42°f climates?",
+        "a": "It can, requiring 34.26 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-bath-sink-moderate-climate-tankless-sizing",
+    "scenarioKey": "1-shower-bath-sink",
+    "scenarioName": "1 Shower + Bathroom Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Bathroom Faucet (1.0 GPM)"
+    ],
+    "gpm": 3,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Couple sharing one bathroom during peak morning routine.",
+    "btuCond": 101563,
+    "btuNonCond": 118903,
+    "kwReq": 28.55,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Bathroom Sink (Moderate 55°F — 3.0 GPM)",
+    "title": "1 Shower + Bathroom Sink Tankless Water Heater Size — Moderate 55°F (3.0 GPM, 102k BTU / 28.55 kW)",
+    "h1": "1 Shower + Bathroom Sink Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Bathroom Sink (3.0 GPM) with 55°F incoming water (ΔT 65°F): requires 101,563 BTU condensing gas or 28.55 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + bathroom sink in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Bathroom Sink demands 3.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 101,563 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 28.55 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + bathroom sink at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 2.88 GPM of reserve headroom above your 3.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + bathroom sink in moderate 55°f climates?",
+        "a": "It can, requiring 28.55 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-bath-sink-warm-climate-tankless-sizing",
+    "scenarioKey": "1-shower-bath-sink",
+    "scenarioName": "1 Shower + Bathroom Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Bathroom Faucet (1.0 GPM)"
+    ],
+    "gpm": 3,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Couple sharing one bathroom during peak morning routine.",
+    "btuCond": 81250,
+    "btuNonCond": 95122,
+    "kwReq": 22.84,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 24,
+      "breakers": "3× 40A DP (120A)",
+      "wire": "3× 8 AWG Copper",
+      "minPanel": "200A",
+      "verdict": "Fails 100A/150A panel; requires 200A service"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Bathroom Sink (Warm 68°F — 3.0 GPM)",
+    "title": "1 Shower + Bathroom Sink Tankless Water Heater Size — Warm 68°F (3.0 GPM, 81k BTU / 22.84 kW)",
+    "h1": "1 Shower + Bathroom Sink Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Bathroom Sink (3.0 GPM) with 68°F incoming water (ΔT 52°F): requires 81,250 BTU condensing gas or 22.84 kW electric (3× 40A DP (120A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + bathroom sink in warm 68°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Bathroom Sink demands 3.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 81,250 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 22.84 kW electric (3× 40A DP (120A), min 200A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + bathroom sink at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 4.35 GPM of reserve headroom above your 3.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + bathroom sink in warm 68°f climates?",
+        "a": "It can, requiring 22.84 kW (24 kW class) with 3× 40A DP (120A) breakers and 3× 8 AWG Copper. However, verify your home has at least a 200A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-kitchen-sink-cold-climate-tankless-sizing",
+    "scenarioKey": "1-shower-kitchen-sink",
+    "scenarioName": "1 Shower + Kitchen Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Kitchen Faucet (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "One person showering while washing dishes or filling pots in the kitchen.",
+    "btuCond": 142188,
+    "btuNonCond": 166464,
+    "kwReq": 39.97,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "1 Shower + Kitchen Sink (Cold 42°F — 3.5 GPM)",
+    "title": "1 Shower + Kitchen Sink Tankless Water Heater Size — Cold 42°F (3.5 GPM, 142k BTU / 39.97 kW)",
+    "h1": "1 Shower + Kitchen Sink Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Kitchen Sink (3.5 GPM) with 42°F incoming water (ΔT 78°F): requires 142,188 BTU condensing gas or 39.97 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + kitchen sink in cold 42°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Kitchen Sink demands 3.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 142,188 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 39.97 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + kitchen sink at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 1.4 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + kitchen sink in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 3.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 0.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-kitchen-sink-moderate-climate-tankless-sizing",
+    "scenarioKey": "1-shower-kitchen-sink",
+    "scenarioName": "1 Shower + Kitchen Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Kitchen Faucet (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "One person showering while washing dishes or filling pots in the kitchen.",
+    "btuCond": 118490,
+    "btuNonCond": 138720,
+    "kwReq": 33.31,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Kitchen Sink (Moderate 55°F — 3.5 GPM)",
+    "title": "1 Shower + Kitchen Sink Tankless Water Heater Size — Moderate 55°F (3.5 GPM, 118k BTU / 33.31 kW)",
+    "h1": "1 Shower + Kitchen Sink Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Kitchen Sink (3.5 GPM) with 55°F incoming water (ΔT 65°F): requires 118,490 BTU condensing gas or 33.31 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + kitchen sink in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Kitchen Sink demands 3.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 118,490 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 33.31 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + kitchen sink at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 2.38 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + kitchen sink in moderate 55°f climates?",
+        "a": "It can, requiring 33.31 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-kitchen-sink-warm-climate-tankless-sizing",
+    "scenarioKey": "1-shower-kitchen-sink",
+    "scenarioName": "1 Shower + Kitchen Sink",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Kitchen Faucet (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "One person showering while washing dishes or filling pots in the kitchen.",
+    "btuCond": 94792,
+    "btuNonCond": 110976,
+    "kwReq": 26.65,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 27,
+      "breakers": "3× 40A DP (120A)",
+      "wire": "3× 8 AWG Copper",
+      "minPanel": "200A",
+      "verdict": "Consumes 60% of a 200A panel — NEC load calc required"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Kitchen Sink (Warm 68°F — 3.5 GPM)",
+    "title": "1 Shower + Kitchen Sink Tankless Water Heater Size — Warm 68°F (3.5 GPM, 95k BTU / 26.65 kW)",
+    "h1": "1 Shower + Kitchen Sink Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Kitchen Sink (3.5 GPM) with 68°F incoming water (ΔT 52°F): requires 94,792 BTU condensing gas or 26.65 kW electric (3× 40A DP (120A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + kitchen sink in warm 68°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Kitchen Sink demands 3.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 94,792 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 26.65 kW electric (3× 40A DP (120A), min 200A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + kitchen sink at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 3.85 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + kitchen sink in warm 68°f climates?",
+        "a": "It can, requiring 26.65 kW (27 kW class) with 3× 40A DP (120A) breakers and 3× 8 AWG Copper. However, verify your home has at least a 200A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-dishwasher-cold-climate-tankless-sizing",
+    "scenarioKey": "1-shower-dishwasher",
+    "scenarioName": "1 Shower + Dishwasher",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Energy Star Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Evening shower overlapping with a dishwasher hot-water fill cycle.",
+    "btuCond": 142188,
+    "btuNonCond": 166464,
+    "kwReq": 39.97,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "1 Shower + Dishwasher (Cold 42°F — 3.5 GPM)",
+    "title": "1 Shower + Dishwasher Tankless Water Heater Size — Cold 42°F (3.5 GPM, 142k BTU / 39.97 kW)",
+    "h1": "1 Shower + Dishwasher Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Dishwasher (3.5 GPM) with 42°F incoming water (ΔT 78°F): requires 142,188 BTU condensing gas or 39.97 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + dishwasher in cold 42°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Dishwasher demands 3.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 142,188 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 39.97 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + dishwasher at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 1.4 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + dishwasher in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 3.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 0.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-dishwasher-moderate-climate-tankless-sizing",
+    "scenarioKey": "1-shower-dishwasher",
+    "scenarioName": "1 Shower + Dishwasher",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Energy Star Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Evening shower overlapping with a dishwasher hot-water fill cycle.",
+    "btuCond": 118490,
+    "btuNonCond": 138720,
+    "kwReq": 33.31,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Dishwasher (Moderate 55°F — 3.5 GPM)",
+    "title": "1 Shower + Dishwasher Tankless Water Heater Size — Moderate 55°F (3.5 GPM, 118k BTU / 33.31 kW)",
+    "h1": "1 Shower + Dishwasher Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Dishwasher (3.5 GPM) with 55°F incoming water (ΔT 65°F): requires 118,490 BTU condensing gas or 33.31 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + dishwasher in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Dishwasher demands 3.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 118,490 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 33.31 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + dishwasher at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 2.38 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + dishwasher in moderate 55°f climates?",
+        "a": "It can, requiring 33.31 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-dishwasher-warm-climate-tankless-sizing",
+    "scenarioKey": "1-shower-dishwasher",
+    "scenarioName": "1 Shower + Dishwasher",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Energy Star Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 3.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Evening shower overlapping with a dishwasher hot-water fill cycle.",
+    "btuCond": 94792,
+    "btuNonCond": 110976,
+    "kwReq": 26.65,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 27,
+      "breakers": "3× 40A DP (120A)",
+      "wire": "3× 8 AWG Copper",
+      "minPanel": "200A",
+      "verdict": "Consumes 60% of a 200A panel — NEC load calc required"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Dishwasher (Warm 68°F — 3.5 GPM)",
+    "title": "1 Shower + Dishwasher Tankless Water Heater Size — Warm 68°F (3.5 GPM, 95k BTU / 26.65 kW)",
+    "h1": "1 Shower + Dishwasher Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Dishwasher (3.5 GPM) with 68°F incoming water (ΔT 52°F): requires 94,792 BTU condensing gas or 26.65 kW electric (3× 40A DP (120A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + dishwasher in warm 68°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Dishwasher demands 3.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 94,792 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 26.65 kW electric (3× 40A DP (120A), min 200A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + dishwasher at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 3.85 GPM of reserve headroom above your 3.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + dishwasher in warm 68°f climates?",
+        "a": "It can, requiring 26.65 kW (27 kW class) with 3× 40A DP (120A) breakers and 3× 8 AWG Copper. However, verify your home has at least a 200A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-washing-machine-cold-climate-tankless-sizing",
+    "scenarioKey": "1-shower-washing-machine",
+    "scenarioName": "1 Shower + Washing Machine",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Front-Load Washer Hot Fill (2.0 GPM)"
+    ],
+    "gpm": 4,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Shower running while laundry machine opens its hot-water solenoid valve.",
+    "btuCond": 162500,
+    "btuNonCond": 190244,
+    "kwReq": 45.68,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "1 Shower + Washing Machine (Cold 42°F — 4.0 GPM)",
+    "title": "1 Shower + Washing Machine Tankless Water Heater Size — Cold 42°F (4.0 GPM, 163k BTU / 45.68 kW)",
+    "h1": "1 Shower + Washing Machine Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Washing Machine (4.0 GPM) with 42°F incoming water (ΔT 78°F): requires 162,500 BTU condensing gas or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + washing machine in cold 42°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Washing Machine demands 4.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 162,500 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + washing machine at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 0.9 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + washing machine in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 4.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 0.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-washing-machine-moderate-climate-tankless-sizing",
+    "scenarioKey": "1-shower-washing-machine",
+    "scenarioName": "1 Shower + Washing Machine",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Front-Load Washer Hot Fill (2.0 GPM)"
+    ],
+    "gpm": 4,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Shower running while laundry machine opens its hot-water solenoid valve.",
+    "btuCond": 135417,
+    "btuNonCond": 158537,
+    "kwReq": 38.07,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "1 Shower + Washing Machine (Moderate 55°F — 4.0 GPM)",
+    "title": "1 Shower + Washing Machine Tankless Water Heater Size — Moderate 55°F (4.0 GPM, 135k BTU / 38.07 kW)",
+    "h1": "1 Shower + Washing Machine Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Washing Machine (4.0 GPM) with 55°F incoming water (ΔT 65°F): requires 135,417 BTU condensing gas or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + washing machine in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Washing Machine demands 4.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 135,417 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + washing machine at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 1.88 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + washing machine in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 4.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 0.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "1-shower-washing-machine-warm-climate-tankless-sizing",
+    "scenarioKey": "1-shower-washing-machine",
+    "scenarioName": "1 Shower + Washing Machine",
+    "fixtures": [
+      "1× Standard Shower (2.0 GPM)",
+      "1× Front-Load Washer Hot Fill (2.0 GPM)"
+    ],
+    "gpm": 4,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Shower running while laundry machine opens its hot-water solenoid valve.",
+    "btuCond": 108334,
+    "btuNonCond": 126830,
+    "kwReq": 30.45,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "1 Shower + Washing Machine (Warm 68°F — 4.0 GPM)",
+    "title": "1 Shower + Washing Machine Tankless Water Heater Size — Warm 68°F (4.0 GPM, 108k BTU / 30.45 kW)",
+    "h1": "1 Shower + Washing Machine Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 1 Shower + Washing Machine (4.0 GPM) with 68°F incoming water (ΔT 52°F): requires 108,334 BTU condensing gas or 30.45 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 1 shower + washing machine in warm 68°f groundwater?",
+    "snippetAnswer": "Running 1 Shower + Washing Machine demands 4.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 108,334 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 30.45 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 1 shower + washing machine at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 3.35 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 1 shower + washing machine in warm 68°f climates?",
+        "a": "It can, requiring 30.45 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers",
+    "scenarioName": "2 Showers Simultaneously",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 4,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Most common 2-bathroom family peak demand test.",
+    "btuCond": 162500,
+    "btuNonCond": 190244,
+    "kwReq": 45.68,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers Simultaneously (Cold 42°F — 4.0 GPM)",
+    "title": "2 Showers Simultaneously Tankless Water Heater Size — Cold 42°F (4.0 GPM, 163k BTU / 45.68 kW)",
+    "h1": "2 Showers Simultaneously Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers Simultaneously (4.0 GPM) with 42°F incoming water (ΔT 78°F): requires 162,500 BTU condensing gas or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers simultaneously in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers Simultaneously demands 4.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 162,500 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers simultaneously at 42°F inlet water?",
+        "a": "Yes. At ΔT 78°F (42°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 4.9 GPM, leaving 0.9 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers simultaneously in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 4.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 0.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers",
+    "scenarioName": "2 Showers Simultaneously",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 4,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Most common 2-bathroom family peak demand test.",
+    "btuCond": 135417,
+    "btuNonCond": 158537,
+    "kwReq": 38.07,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers Simultaneously (Moderate 55°F — 4.0 GPM)",
+    "title": "2 Showers Simultaneously Tankless Water Heater Size — Moderate 55°F (4.0 GPM, 135k BTU / 38.07 kW)",
+    "h1": "2 Showers Simultaneously Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers Simultaneously (4.0 GPM) with 55°F incoming water (ΔT 65°F): requires 135,417 BTU condensing gas or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers simultaneously in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers Simultaneously demands 4.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 135,417 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers simultaneously at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 1.88 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers simultaneously in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 4.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 0.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers",
+    "scenarioName": "2 Showers Simultaneously",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 4,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Most common 2-bathroom family peak demand test.",
+    "btuCond": 108334,
+    "btuNonCond": 126830,
+    "kwReq": 30.45,
+    "gasRec": {
+      "label": "120,000 BTU Condensing Gas",
+      "btu": 120000,
+      "pipe": "1/2\" (≤20 ft) or 3/4\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 36,
+      "breakers": "4× 40A DP (160A)",
+      "wire": "4× 8 AWG Copper",
+      "minPanel": "200A–320A",
+      "verdict": "Panel Trap: 160A draw often forces a 320A/400A upgrade or Gas/Hybrid"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": true,
+    "shortLabel": "2 Showers Simultaneously (Warm 68°F — 4.0 GPM)",
+    "title": "2 Showers Simultaneously Tankless Water Heater Size — Warm 68°F (4.0 GPM, 108k BTU / 30.45 kW)",
+    "h1": "2 Showers Simultaneously Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers Simultaneously (4.0 GPM) with 68°F incoming water (ΔT 52°F): requires 108,334 BTU condensing gas or 30.45 kW electric (4× 40A DP (160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers simultaneously in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers Simultaneously demands 4.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 108,334 BTU/hr condensing gas (120,000 BTU Condensing Gas) or 30.45 kW electric (4× 40A DP (160A), min 200A–320A panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers simultaneously at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 3.35 GPM of reserve headroom above your 4.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers simultaneously in warm 68°f climates?",
+        "a": "It can, requiring 30.45 kW (36 kW class) with 4× 40A DP (160A) breakers and 4× 8 AWG Copper. However, verify your home has at least a 200A–320A main electrical panel before buying."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-bath-sink-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers-bath-sink",
+    "scenarioName": "2 Showers + Bathroom Faucet",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Bathroom Sink (1.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Two active showers plus a third family member shaving or washing hands.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Bathroom Faucet (Cold 42°F — 5.0 GPM)",
+    "title": "2 Showers + Bathroom Faucet Tankless Water Heater Size — Cold 42°F (5.0 GPM, 203k BTU / 57.1 kW)",
+    "h1": "2 Showers + Bathroom Faucet Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Bathroom Faucet (5.0 GPM) with 42°F incoming water (ΔT 78°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + bathroom faucet in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Bathroom Faucet demands 5.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + bathroom faucet at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 0.1 GPM short of 5.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + bathroom faucet in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 1.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-bath-sink-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers-bath-sink",
+    "scenarioName": "2 Showers + Bathroom Faucet",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Bathroom Sink (1.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Two active showers plus a third family member shaving or washing hands.",
+    "btuCond": 169271,
+    "btuNonCond": 198171,
+    "kwReq": 47.58,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Bathroom Faucet (Moderate 55°F — 5.0 GPM)",
+    "title": "2 Showers + Bathroom Faucet Tankless Water Heater Size — Moderate 55°F (5.0 GPM, 169k BTU / 47.58 kW)",
+    "h1": "2 Showers + Bathroom Faucet Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Bathroom Faucet (5.0 GPM) with 55°F incoming water (ΔT 65°F): requires 169,271 BTU condensing gas or 47.58 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + bathroom faucet in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Bathroom Faucet demands 5.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 169,271 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 47.58 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + bathroom faucet at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 0.88 GPM of reserve headroom above your 5.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + bathroom faucet in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 1.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-bath-sink-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers-bath-sink",
+    "scenarioName": "2 Showers + Bathroom Faucet",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Bathroom Sink (1.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Two active showers plus a third family member shaving or washing hands.",
+    "btuCond": 135417,
+    "btuNonCond": 158537,
+    "kwReq": 38.07,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Bathroom Faucet (Warm 68°F — 5.0 GPM)",
+    "title": "2 Showers + Bathroom Faucet Tankless Water Heater Size — Warm 68°F (5.0 GPM, 135k BTU / 38.07 kW)",
+    "h1": "2 Showers + Bathroom Faucet Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Bathroom Faucet (5.0 GPM) with 68°F incoming water (ΔT 52°F): requires 135,417 BTU condensing gas or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + bathroom faucet in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Bathroom Faucet demands 5.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 135,417 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + bathroom faucet at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 2.35 GPM of reserve headroom above your 5.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + bathroom faucet in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 0.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-kitchen-sink-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers-kitchen-sink",
+    "scenarioName": "2 Showers + Kitchen Sink",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Busy 3-bedroom family morning with two showers and breakfast cleanup.",
+    "btuCond": 223438,
+    "btuNonCond": 261586,
+    "kwReq": 62.81,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Kitchen Sink (Cold 42°F — 5.5 GPM)",
+    "title": "2 Showers + Kitchen Sink Tankless Water Heater Size — Cold 42°F (5.5 GPM, 223k BTU / 62.81 kW)",
+    "h1": "2 Showers + Kitchen Sink Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Kitchen Sink (5.5 GPM) with 42°F incoming water (ΔT 78°F): requires 223,438 BTU condensing gas or 62.81 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + kitchen sink in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Kitchen Sink demands 5.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 223,438 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 62.81 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + kitchen sink at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 0.6 GPM short of 5.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + kitchen sink in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 2.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-kitchen-sink-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers-kitchen-sink",
+    "scenarioName": "2 Showers + Kitchen Sink",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Busy 3-bedroom family morning with two showers and breakfast cleanup.",
+    "btuCond": 186198,
+    "btuNonCond": 217988,
+    "kwReq": 52.34,
+    "gasRec": {
+      "label": "199,000 BTU Condensing Gas",
+      "btu": 199000,
+      "pipe": "3/4\" (≤30 ft) or 1\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Kitchen Sink (Moderate 55°F — 5.5 GPM)",
+    "title": "2 Showers + Kitchen Sink Tankless Water Heater Size — Moderate 55°F (5.5 GPM, 186k BTU / 52.34 kW)",
+    "h1": "2 Showers + Kitchen Sink Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Kitchen Sink (5.5 GPM) with 55°F incoming water (ΔT 65°F): requires 186,198 BTU condensing gas or 52.34 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + kitchen sink in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Kitchen Sink demands 5.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 186,198 BTU/hr condensing gas (199,000 BTU Condensing Gas) or 52.34 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + kitchen sink at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 0.38 GPM of reserve headroom above your 5.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + kitchen sink in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 1.72 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-kitchen-sink-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers-kitchen-sink",
+    "scenarioName": "2 Showers + Kitchen Sink",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Busy 3-bedroom family morning with two showers and breakfast cleanup.",
+    "btuCond": 148959,
+    "btuNonCond": 174391,
+    "kwReq": 41.87,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Kitchen Sink (Warm 68°F — 5.5 GPM)",
+    "title": "2 Showers + Kitchen Sink Tankless Water Heater Size — Warm 68°F (5.5 GPM, 149k BTU / 41.87 kW)",
+    "h1": "2 Showers + Kitchen Sink Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Kitchen Sink (5.5 GPM) with 68°F incoming water (ΔT 52°F): requires 148,959 BTU condensing gas or 41.87 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + kitchen sink in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Kitchen Sink demands 5.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 148,959 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 41.87 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + kitchen sink at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 1.85 GPM of reserve headroom above your 5.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + kitchen sink in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 0.77 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher",
+    "scenarioName": "2 Showers + Dishwasher",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "After-dinner cleanup coinciding with two simultaneous showers.",
+    "btuCond": 223438,
+    "btuNonCond": 261586,
+    "kwReq": 62.81,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher (Cold 42°F — 5.5 GPM)",
+    "title": "2 Showers + Dishwasher Tankless Water Heater Size — Cold 42°F (5.5 GPM, 223k BTU / 62.81 kW)",
+    "h1": "2 Showers + Dishwasher Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher (5.5 GPM) with 42°F incoming water (ΔT 78°F): requires 223,438 BTU condensing gas or 62.81 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher demands 5.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 223,438 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 62.81 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 0.6 GPM short of 5.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 2.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher",
+    "scenarioName": "2 Showers + Dishwasher",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "After-dinner cleanup coinciding with two simultaneous showers.",
+    "btuCond": 186198,
+    "btuNonCond": 217988,
+    "kwReq": 52.34,
+    "gasRec": {
+      "label": "199,000 BTU Condensing Gas",
+      "btu": 199000,
+      "pipe": "3/4\" (≤30 ft) or 1\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher (Moderate 55°F — 5.5 GPM)",
+    "title": "2 Showers + Dishwasher Tankless Water Heater Size — Moderate 55°F (5.5 GPM, 186k BTU / 52.34 kW)",
+    "h1": "2 Showers + Dishwasher Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher (5.5 GPM) with 55°F incoming water (ΔT 65°F): requires 186,198 BTU condensing gas or 52.34 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher demands 5.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 186,198 BTU/hr condensing gas (199,000 BTU Condensing Gas) or 52.34 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 0.38 GPM of reserve headroom above your 5.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 1.72 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher",
+    "scenarioName": "2 Showers + Dishwasher",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 5.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "After-dinner cleanup coinciding with two simultaneous showers.",
+    "btuCond": 148959,
+    "btuNonCond": 174391,
+    "kwReq": 41.87,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher (Warm 68°F — 5.5 GPM)",
+    "title": "2 Showers + Dishwasher Tankless Water Heater Size — Warm 68°F (5.5 GPM, 149k BTU / 41.87 kW)",
+    "h1": "2 Showers + Dishwasher Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher (5.5 GPM) with 68°F incoming water (ΔT 52°F): requires 148,959 BTU condensing gas or 41.87 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher demands 5.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 148,959 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 41.87 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 1.85 GPM of reserve headroom above your 5.5 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 5.5 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 0.77 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-washing-machine-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers-washing-machine",
+    "scenarioName": "2 Showers + Washing Machine",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "High-demand household peak where laundry draw hits during twin showers.",
+    "btuCond": 243750,
+    "btuNonCond": 285366,
+    "kwReq": 68.52,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Washing Machine (Cold 42°F — 6.0 GPM)",
+    "title": "2 Showers + Washing Machine Tankless Water Heater Size — Cold 42°F (6.0 GPM, 244k BTU / 68.52 kW)",
+    "h1": "2 Showers + Washing Machine Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Washing Machine (6.0 GPM) with 42°F incoming water (ΔT 78°F): requires 243,750 BTU condensing gas or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + washing machine in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Washing Machine demands 6.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 243,750 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + washing machine at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 1.1 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + washing machine in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 2.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-washing-machine-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers-washing-machine",
+    "scenarioName": "2 Showers + Washing Machine",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "High-demand household peak where laundry draw hits during twin showers.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Washing Machine (Moderate 55°F — 6.0 GPM)",
+    "title": "2 Showers + Washing Machine Tankless Water Heater Size — Moderate 55°F (6.0 GPM, 203k BTU / 57.1 kW)",
+    "h1": "2 Showers + Washing Machine Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Washing Machine (6.0 GPM) with 55°F incoming water (ΔT 65°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + washing machine in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Washing Machine demands 6.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + washing machine at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 0.12 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + washing machine in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 2.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-washing-machine-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers-washing-machine",
+    "scenarioName": "2 Showers + Washing Machine",
+    "fixtures": [
+      "2× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "High-demand household peak where laundry draw hits during twin showers.",
+    "btuCond": 162500,
+    "btuNonCond": 190244,
+    "kwReq": 45.68,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Washing Machine (Warm 68°F — 6.0 GPM)",
+    "title": "2 Showers + Washing Machine Tankless Water Heater Size — Warm 68°F (6.0 GPM, 163k BTU / 45.68 kW)",
+    "h1": "2 Showers + Washing Machine Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Washing Machine (6.0 GPM) with 68°F incoming water (ΔT 52°F): requires 162,500 BTU condensing gas or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + washing machine in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Washing Machine demands 6.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 162,500 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + washing machine at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 1.35 GPM of reserve headroom above your 6.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + washing machine in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 1.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-kitchen-cold-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher-kitchen",
+    "scenarioName": "2 Showers + Dishwasher + Kitchen Sink",
+    "fixtures": [
+      "2× Showers (4.0 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Full family rush hour stretching single-unit condensing gas capacity.",
+    "btuCond": 284375,
+    "btuNonCond": 332927,
+    "kwReq": 79.94,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher + Kitchen Sink (Cold 42°F — 7.0 GPM)",
+    "title": "2 Showers + Dishwasher + Kitchen Sink Tankless Water Heater Size — Cold 42°F (7.0 GPM, 284k BTU / 79.94 kW)",
+    "h1": "2 Showers + Dishwasher + Kitchen Sink Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher + Kitchen Sink (7.0 GPM) with 42°F incoming water (ΔT 78°F): requires 284,375 BTU condensing gas or 79.94 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher + kitchen sink in cold 42°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher + Kitchen Sink demands 7.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 284,375 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 79.94 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher + kitchen sink at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 2.1 GPM short of 7.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher + kitchen sink in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 3.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-kitchen-moderate-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher-kitchen",
+    "scenarioName": "2 Showers + Dishwasher + Kitchen Sink",
+    "fixtures": [
+      "2× Showers (4.0 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Full family rush hour stretching single-unit condensing gas capacity.",
+    "btuCond": 236980,
+    "btuNonCond": 277440,
+    "kwReq": 66.62,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher + Kitchen Sink (Moderate 55°F — 7.0 GPM)",
+    "title": "2 Showers + Dishwasher + Kitchen Sink Tankless Water Heater Size — Moderate 55°F (7.0 GPM, 237k BTU / 66.62 kW)",
+    "h1": "2 Showers + Dishwasher + Kitchen Sink Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher + Kitchen Sink (7.0 GPM) with 55°F incoming water (ΔT 65°F): requires 236,980 BTU condensing gas or 66.62 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher + kitchen sink in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher + Kitchen Sink demands 7.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 236,980 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 66.62 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher + kitchen sink at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 1.12 GPM short of 7.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher + kitchen sink in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 3.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "2-showers-dishwasher-kitchen-warm-climate-tankless-sizing",
+    "scenarioKey": "2-showers-dishwasher-kitchen",
+    "scenarioName": "2 Showers + Dishwasher + Kitchen Sink",
+    "fixtures": [
+      "2× Showers (4.0 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Kitchen Sink (1.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Full family rush hour stretching single-unit condensing gas capacity.",
+    "btuCond": 189584,
+    "btuNonCond": 221952,
+    "kwReq": 53.29,
+    "gasRec": {
+      "label": "199,000 BTU Condensing Gas",
+      "btu": 199000,
+      "pipe": "3/4\" (≤30 ft) or 1\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "2 Showers + Dishwasher + Kitchen Sink (Warm 68°F — 7.0 GPM)",
+    "title": "2 Showers + Dishwasher + Kitchen Sink Tankless Water Heater Size — Warm 68°F (7.0 GPM, 190k BTU / 53.29 kW)",
+    "h1": "2 Showers + Dishwasher + Kitchen Sink Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 2 Showers + Dishwasher + Kitchen Sink (7.0 GPM) with 68°F incoming water (ΔT 52°F): requires 189,584 BTU condensing gas or 53.29 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 2 showers + dishwasher + kitchen sink in warm 68°f groundwater?",
+    "snippetAnswer": "Running 2 Showers + Dishwasher + Kitchen Sink demands 7.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 189,584 BTU/hr condensing gas (199,000 BTU Condensing Gas) or 53.29 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 2 showers + dishwasher + kitchen sink at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 0.35 GPM of reserve headroom above your 7.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 2 showers + dishwasher + kitchen sink in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 2.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-cold-climate-tankless-sizing",
+    "scenarioKey": "3-showers",
+    "scenarioName": "3 Showers Simultaneously",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 6,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Three-bathroom home or multi-generational house morning peak.",
+    "btuCond": 243750,
+    "btuNonCond": 285366,
+    "kwReq": 68.52,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers Simultaneously (Cold 42°F — 6.0 GPM)",
+    "title": "3 Showers Simultaneously Tankless Water Heater Size — Cold 42°F (6.0 GPM, 244k BTU / 68.52 kW)",
+    "h1": "3 Showers Simultaneously Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers Simultaneously (6.0 GPM) with 42°F incoming water (ΔT 78°F): requires 243,750 BTU condensing gas or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers simultaneously in cold 42°f groundwater?",
+    "snippetAnswer": "Running 3 Showers Simultaneously demands 6.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 243,750 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers simultaneously at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 1.1 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers simultaneously in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 2.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-moderate-climate-tankless-sizing",
+    "scenarioKey": "3-showers",
+    "scenarioName": "3 Showers Simultaneously",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 6,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Three-bathroom home or multi-generational house morning peak.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers Simultaneously (Moderate 55°F — 6.0 GPM)",
+    "title": "3 Showers Simultaneously Tankless Water Heater Size — Moderate 55°F (6.0 GPM, 203k BTU / 57.1 kW)",
+    "h1": "3 Showers Simultaneously Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers Simultaneously (6.0 GPM) with 55°F incoming water (ΔT 65°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers simultaneously in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 3 Showers Simultaneously demands 6.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers simultaneously at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 0.12 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers simultaneously in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 2.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-warm-climate-tankless-sizing",
+    "scenarioKey": "3-showers",
+    "scenarioName": "3 Showers Simultaneously",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 6,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Three-bathroom home or multi-generational house morning peak.",
+    "btuCond": 162500,
+    "btuNonCond": 190244,
+    "kwReq": 45.68,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers Simultaneously (Warm 68°F — 6.0 GPM)",
+    "title": "3 Showers Simultaneously Tankless Water Heater Size — Warm 68°F (6.0 GPM, 163k BTU / 45.68 kW)",
+    "h1": "3 Showers Simultaneously Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers Simultaneously (6.0 GPM) with 68°F incoming water (ΔT 52°F): requires 162,500 BTU condensing gas or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers simultaneously in warm 68°f groundwater?",
+    "snippetAnswer": "Running 3 Showers Simultaneously demands 6.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 162,500 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers simultaneously at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 1.35 GPM of reserve headroom above your 6.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers simultaneously in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 1.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-dishwasher-cold-climate-tankless-sizing",
+    "scenarioKey": "3-showers-dishwasher",
+    "scenarioName": "3 Showers + Dishwasher",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 7.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Large 3-bath household running an appliance alongside three showers.",
+    "btuCond": 304688,
+    "btuNonCond": 356708,
+    "kwReq": 85.65,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Dishwasher (Cold 42°F — 7.5 GPM)",
+    "title": "3 Showers + Dishwasher Tankless Water Heater Size — Cold 42°F (7.5 GPM, 305k BTU / 85.65 kW)",
+    "h1": "3 Showers + Dishwasher Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Dishwasher (7.5 GPM) with 42°F incoming water (ΔT 78°F): requires 304,688 BTU condensing gas or 85.65 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + dishwasher in cold 42°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Dishwasher demands 7.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 304,688 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 85.65 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + dishwasher at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 2.6 GPM short of 7.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + dishwasher in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 7.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 4.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-dishwasher-moderate-climate-tankless-sizing",
+    "scenarioKey": "3-showers-dishwasher",
+    "scenarioName": "3 Showers + Dishwasher",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 7.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Large 3-bath household running an appliance alongside three showers.",
+    "btuCond": 253907,
+    "btuNonCond": 297257,
+    "kwReq": 71.38,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Dishwasher (Moderate 55°F — 7.5 GPM)",
+    "title": "3 Showers + Dishwasher Tankless Water Heater Size — Moderate 55°F (7.5 GPM, 254k BTU / 71.38 kW)",
+    "h1": "3 Showers + Dishwasher Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Dishwasher (7.5 GPM) with 55°F incoming water (ΔT 65°F): requires 253,907 BTU condensing gas or 71.38 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + dishwasher in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Dishwasher demands 7.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 253,907 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 71.38 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + dishwasher at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 1.62 GPM short of 7.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + dishwasher in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 7.5 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 3.72 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-dishwasher-warm-climate-tankless-sizing",
+    "scenarioKey": "3-showers-dishwasher",
+    "scenarioName": "3 Showers + Dishwasher",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Dishwasher (1.5 GPM)"
+    ],
+    "gpm": 7.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Large 3-bath household running an appliance alongside three showers.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Dishwasher (Warm 68°F — 7.5 GPM)",
+    "title": "3 Showers + Dishwasher Tankless Water Heater Size — Warm 68°F (7.5 GPM, 203k BTU / 57.1 kW)",
+    "h1": "3 Showers + Dishwasher Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Dishwasher (7.5 GPM) with 68°F incoming water (ΔT 52°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + dishwasher in warm 68°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Dishwasher demands 7.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + dishwasher at 68°F inlet water?",
+        "a": "No — at ΔT 52°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 7.35 GPM, which is 0.15 GPM short of 7.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + dishwasher in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 7.5 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 2.77 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-washing-machine-cold-climate-tankless-sizing",
+    "scenarioKey": "3-showers-washing-machine",
+    "scenarioName": "3 Showers + Washing Machine",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Peak 8.0 GPM load that exceeds 199k BTU gas units in cold northern winters.",
+    "btuCond": 325000,
+    "btuNonCond": 380488,
+    "kwReq": 91.36,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Washing Machine (Cold 42°F — 8.0 GPM)",
+    "title": "3 Showers + Washing Machine Tankless Water Heater Size — Cold 42°F (8.0 GPM, 325k BTU / 91.36 kW)",
+    "h1": "3 Showers + Washing Machine Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Washing Machine (8.0 GPM) with 42°F incoming water (ΔT 78°F): requires 325,000 BTU condensing gas or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + washing machine in cold 42°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Washing Machine demands 8.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 325,000 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + washing machine at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 3.1 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + washing machine in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 4.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-washing-machine-moderate-climate-tankless-sizing",
+    "scenarioKey": "3-showers-washing-machine",
+    "scenarioName": "3 Showers + Washing Machine",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Peak 8.0 GPM load that exceeds 199k BTU gas units in cold northern winters.",
+    "btuCond": 270834,
+    "btuNonCond": 317074,
+    "kwReq": 76.13,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Washing Machine (Moderate 55°F — 8.0 GPM)",
+    "title": "3 Showers + Washing Machine Tankless Water Heater Size — Moderate 55°F (8.0 GPM, 271k BTU / 76.13 kW)",
+    "h1": "3 Showers + Washing Machine Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Washing Machine (8.0 GPM) with 55°F incoming water (ΔT 65°F): requires 270,834 BTU condensing gas or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + washing machine in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Washing Machine demands 8.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 270,834 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + washing machine at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 2.12 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + washing machine in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 4.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-washing-machine-warm-climate-tankless-sizing",
+    "scenarioKey": "3-showers-washing-machine",
+    "scenarioName": "3 Showers + Washing Machine",
+    "fixtures": [
+      "3× Standard Showers (2.0 GPM each)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Peak 8.0 GPM load that exceeds 199k BTU gas units in cold northern winters.",
+    "btuCond": 216667,
+    "btuNonCond": 253659,
+    "kwReq": 60.91,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Washing Machine (Warm 68°F — 8.0 GPM)",
+    "title": "3 Showers + Washing Machine Tankless Water Heater Size — Warm 68°F (8.0 GPM, 217k BTU / 60.91 kW)",
+    "h1": "3 Showers + Washing Machine Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Washing Machine (8.0 GPM) with 68°F incoming water (ΔT 52°F): requires 216,667 BTU condensing gas or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + washing machine in warm 68°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Washing Machine demands 8.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 216,667 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + washing machine at 68°F inlet water?",
+        "a": "No — at ΔT 52°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 7.35 GPM, which is 0.65 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + washing machine in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 3.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-kitchen-laundry-cold-climate-tankless-sizing",
+    "scenarioKey": "3-showers-kitchen-laundry",
+    "scenarioName": "3 Showers + Kitchen Sink + Laundry",
+    "fixtures": [
+      "3× Showers (6.0 GPM)",
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 9.5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Extreme 9.5 GPM luxury family peak requiring dual-cascaded gas units in cold zones.",
+    "btuCond": 385938,
+    "btuNonCond": 451830,
+    "kwReq": 108.49,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Kitchen Sink + Laundry (Cold 42°F — 9.5 GPM)",
+    "title": "3 Showers + Kitchen Sink + Laundry Tankless Water Heater Size — Cold 42°F (9.5 GPM, 386k BTU / 108.49 kW)",
+    "h1": "3 Showers + Kitchen Sink + Laundry Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Kitchen Sink + Laundry (9.5 GPM) with 42°F incoming water (ΔT 78°F): requires 385,938 BTU condensing gas or 108.49 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + kitchen sink + laundry in cold 42°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Kitchen Sink + Laundry demands 9.5 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 385,938 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 108.49 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + kitchen sink + laundry at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 4.6 GPM short of 9.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + kitchen sink + laundry in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 9.5 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 6.35 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-kitchen-laundry-moderate-climate-tankless-sizing",
+    "scenarioKey": "3-showers-kitchen-laundry",
+    "scenarioName": "3 Showers + Kitchen Sink + Laundry",
+    "fixtures": [
+      "3× Showers (6.0 GPM)",
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 9.5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Extreme 9.5 GPM luxury family peak requiring dual-cascaded gas units in cold zones.",
+    "btuCond": 321615,
+    "btuNonCond": 376525,
+    "kwReq": 90.41,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Kitchen Sink + Laundry (Moderate 55°F — 9.5 GPM)",
+    "title": "3 Showers + Kitchen Sink + Laundry Tankless Water Heater Size — Moderate 55°F (9.5 GPM, 322k BTU / 90.41 kW)",
+    "h1": "3 Showers + Kitchen Sink + Laundry Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Kitchen Sink + Laundry (9.5 GPM) with 55°F incoming water (ΔT 65°F): requires 321,615 BTU condensing gas or 90.41 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + kitchen sink + laundry in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Kitchen Sink + Laundry demands 9.5 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 321,615 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 90.41 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + kitchen sink + laundry at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 3.62 GPM short of 9.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + kitchen sink + laundry in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 9.5 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 5.72 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "3-showers-kitchen-laundry-warm-climate-tankless-sizing",
+    "scenarioKey": "3-showers-kitchen-laundry",
+    "scenarioName": "3 Showers + Kitchen Sink + Laundry",
+    "fixtures": [
+      "3× Showers (6.0 GPM)",
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 9.5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Extreme 9.5 GPM luxury family peak requiring dual-cascaded gas units in cold zones.",
+    "btuCond": 257292,
+    "btuNonCond": 301220,
+    "kwReq": 72.33,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "3 Showers + Kitchen Sink + Laundry (Warm 68°F — 9.5 GPM)",
+    "title": "3 Showers + Kitchen Sink + Laundry Tankless Water Heater Size — Warm 68°F (9.5 GPM, 257k BTU / 72.33 kW)",
+    "h1": "3 Showers + Kitchen Sink + Laundry Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 3 Showers + Kitchen Sink + Laundry (9.5 GPM) with 68°F incoming water (ΔT 52°F): requires 257,292 BTU condensing gas or 72.33 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 3 showers + kitchen sink + laundry in warm 68°f groundwater?",
+    "snippetAnswer": "Running 3 Showers + Kitchen Sink + Laundry demands 9.5 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 257,292 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 72.33 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 3 showers + kitchen sink + laundry at 68°F inlet water?",
+        "a": "No — at ΔT 52°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 7.35 GPM, which is 2.15 GPM short of 9.5 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 3 showers + kitchen sink + laundry in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 9.5 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 4.77 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-1-shower-cold-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-1-shower",
+    "scenarioName": "Soaking Tub + 1 Shower",
+    "fixtures": [
+      "1× Deep Soaking Tub Filler (4.0 GPM)",
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Roman tub filler running fast hot fill while a second bath shower operates.",
+    "btuCond": 243750,
+    "btuNonCond": 285366,
+    "kwReq": 68.52,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 1 Shower (Cold 42°F — 6.0 GPM)",
+    "title": "Soaking Tub + 1 Shower Tankless Water Heater Size — Cold 42°F (6.0 GPM, 244k BTU / 68.52 kW)",
+    "h1": "Soaking Tub + 1 Shower Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 1 Shower (6.0 GPM) with 42°F incoming water (ΔT 78°F): requires 243,750 BTU condensing gas or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 1 shower in cold 42°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 1 Shower demands 6.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 243,750 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 68.52 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 1 shower at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 1.1 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 1 shower in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 2.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-1-shower-moderate-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-1-shower",
+    "scenarioName": "Soaking Tub + 1 Shower",
+    "fixtures": [
+      "1× Deep Soaking Tub Filler (4.0 GPM)",
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Roman tub filler running fast hot fill while a second bath shower operates.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 1 Shower (Moderate 55°F — 6.0 GPM)",
+    "title": "Soaking Tub + 1 Shower Tankless Water Heater Size — Moderate 55°F (6.0 GPM, 203k BTU / 57.1 kW)",
+    "h1": "Soaking Tub + 1 Shower Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 1 Shower (6.0 GPM) with 55°F incoming water (ΔT 65°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 1 shower in moderate 55°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 1 Shower demands 6.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 1 shower at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 0.12 GPM short of 6.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 1 shower in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 2.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-1-shower-warm-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-1-shower",
+    "scenarioName": "Soaking Tub + 1 Shower",
+    "fixtures": [
+      "1× Deep Soaking Tub Filler (4.0 GPM)",
+      "1× Standard Shower (2.0 GPM)"
+    ],
+    "gpm": 6,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Roman tub filler running fast hot fill while a second bath shower operates.",
+    "btuCond": 162500,
+    "btuNonCond": 190244,
+    "kwReq": 45.68,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 1 Shower (Warm 68°F — 6.0 GPM)",
+    "title": "Soaking Tub + 1 Shower Tankless Water Heater Size — Warm 68°F (6.0 GPM, 163k BTU / 45.68 kW)",
+    "h1": "Soaking Tub + 1 Shower Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 1 Shower (6.0 GPM) with 68°F incoming water (ΔT 52°F): requires 162,500 BTU condensing gas or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 1 shower in warm 68°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 1 Shower demands 6.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 162,500 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 45.68 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 1 shower at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 1.35 GPM of reserve headroom above your 6.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 1 shower in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 6.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 1.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-2-showers-cold-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-2-showers",
+    "scenarioName": "Soaking Tub + 2 Showers",
+    "fixtures": [
+      "1× Soaking Tub Filler (4.0 GPM)",
+      "2× Standard Showers (4.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Master suite soaking tub fill plus two kids bathroom showers at once.",
+    "btuCond": 325000,
+    "btuNonCond": 380488,
+    "kwReq": 91.36,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 2 Showers (Cold 42°F — 8.0 GPM)",
+    "title": "Soaking Tub + 2 Showers Tankless Water Heater Size — Cold 42°F (8.0 GPM, 325k BTU / 91.36 kW)",
+    "h1": "Soaking Tub + 2 Showers Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 2 Showers (8.0 GPM) with 42°F incoming water (ΔT 78°F): requires 325,000 BTU condensing gas or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 2 showers in cold 42°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 2 Showers demands 8.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 325,000 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 2 showers at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 3.1 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 2 showers in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 4.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-2-showers-moderate-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-2-showers",
+    "scenarioName": "Soaking Tub + 2 Showers",
+    "fixtures": [
+      "1× Soaking Tub Filler (4.0 GPM)",
+      "2× Standard Showers (4.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Master suite soaking tub fill plus two kids bathroom showers at once.",
+    "btuCond": 270834,
+    "btuNonCond": 317074,
+    "kwReq": 76.13,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 2 Showers (Moderate 55°F — 8.0 GPM)",
+    "title": "Soaking Tub + 2 Showers Tankless Water Heater Size — Moderate 55°F (8.0 GPM, 271k BTU / 76.13 kW)",
+    "h1": "Soaking Tub + 2 Showers Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 2 Showers (8.0 GPM) with 55°F incoming water (ΔT 65°F): requires 270,834 BTU condensing gas or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 2 showers in moderate 55°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 2 Showers demands 8.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 270,834 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 2 showers at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 2.12 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 2 showers in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 4.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "soaking-tub-2-showers-warm-climate-tankless-sizing",
+    "scenarioKey": "soaking-tub-2-showers",
+    "scenarioName": "Soaking Tub + 2 Showers",
+    "fixtures": [
+      "1× Soaking Tub Filler (4.0 GPM)",
+      "2× Standard Showers (4.0 GPM)"
+    ],
+    "gpm": 8,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Master suite soaking tub fill plus two kids bathroom showers at once.",
+    "btuCond": 216667,
+    "btuNonCond": 253659,
+    "kwReq": 60.91,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Soaking Tub + 2 Showers (Warm 68°F — 8.0 GPM)",
+    "title": "Soaking Tub + 2 Showers Tankless Water Heater Size — Warm 68°F (8.0 GPM, 217k BTU / 60.91 kW)",
+    "h1": "Soaking Tub + 2 Showers Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for Soaking Tub + 2 Showers (8.0 GPM) with 68°F incoming water (ΔT 52°F): requires 216,667 BTU condensing gas or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs soaking tub + 2 showers in warm 68°f groundwater?",
+    "snippetAnswer": "Running Soaking Tub + 2 Showers demands 8.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 216,667 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle soaking tub + 2 showers at 68°F inlet water?",
+        "a": "No — at ΔT 52°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 7.35 GPM, which is 0.65 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run soaking tub + 2 showers in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 3.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "rain-shower-body-sprays-cold-climate-tankless-sizing",
+    "scenarioKey": "rain-shower-body-sprays",
+    "scenarioName": "Rain Showerhead + Body Sprays",
+    "fixtures": [
+      "1× 2.5 GPM Rain Showerhead",
+      "3× Body Sprays (1.5 GPM each = 4.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Custom spa walk-in shower valve drawing 7.0 GPM from a single stall.",
+    "btuCond": 284375,
+    "btuNonCond": 332927,
+    "kwReq": 79.94,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Rain Showerhead + Body Sprays (Cold 42°F — 7.0 GPM)",
+    "title": "Rain Showerhead + Body Sprays Tankless Water Heater Size — Cold 42°F (7.0 GPM, 284k BTU / 79.94 kW)",
+    "h1": "Rain Showerhead + Body Sprays Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for Rain Showerhead + Body Sprays (7.0 GPM) with 42°F incoming water (ΔT 78°F): requires 284,375 BTU condensing gas or 79.94 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs rain showerhead + body sprays in cold 42°f groundwater?",
+    "snippetAnswer": "Running Rain Showerhead + Body Sprays demands 7.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 284,375 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 79.94 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle rain showerhead + body sprays at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 2.1 GPM short of 7.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run rain showerhead + body sprays in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 3.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "rain-shower-body-sprays-moderate-climate-tankless-sizing",
+    "scenarioKey": "rain-shower-body-sprays",
+    "scenarioName": "Rain Showerhead + Body Sprays",
+    "fixtures": [
+      "1× 2.5 GPM Rain Showerhead",
+      "3× Body Sprays (1.5 GPM each = 4.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Custom spa walk-in shower valve drawing 7.0 GPM from a single stall.",
+    "btuCond": 236980,
+    "btuNonCond": 277440,
+    "kwReq": 66.62,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Rain Showerhead + Body Sprays (Moderate 55°F — 7.0 GPM)",
+    "title": "Rain Showerhead + Body Sprays Tankless Water Heater Size — Moderate 55°F (7.0 GPM, 237k BTU / 66.62 kW)",
+    "h1": "Rain Showerhead + Body Sprays Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for Rain Showerhead + Body Sprays (7.0 GPM) with 55°F incoming water (ΔT 65°F): requires 236,980 BTU condensing gas or 66.62 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs rain showerhead + body sprays in moderate 55°f groundwater?",
+    "snippetAnswer": "Running Rain Showerhead + Body Sprays demands 7.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 236,980 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 66.62 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle rain showerhead + body sprays at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 1.12 GPM short of 7.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run rain showerhead + body sprays in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 3.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "rain-shower-body-sprays-warm-climate-tankless-sizing",
+    "scenarioKey": "rain-shower-body-sprays",
+    "scenarioName": "Rain Showerhead + Body Sprays",
+    "fixtures": [
+      "1× 2.5 GPM Rain Showerhead",
+      "3× Body Sprays (1.5 GPM each = 4.5 GPM)"
+    ],
+    "gpm": 7,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Custom spa walk-in shower valve drawing 7.0 GPM from a single stall.",
+    "btuCond": 189584,
+    "btuNonCond": 221952,
+    "kwReq": 53.29,
+    "gasRec": {
+      "label": "199,000 BTU Condensing Gas",
+      "btu": 199000,
+      "pipe": "3/4\" (≤30 ft) or 1\" Black Iron"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "Rain Showerhead + Body Sprays (Warm 68°F — 7.0 GPM)",
+    "title": "Rain Showerhead + Body Sprays Tankless Water Heater Size — Warm 68°F (7.0 GPM, 190k BTU / 53.29 kW)",
+    "h1": "Rain Showerhead + Body Sprays Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for Rain Showerhead + Body Sprays (7.0 GPM) with 68°F incoming water (ΔT 52°F): requires 189,584 BTU condensing gas or 53.29 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs rain showerhead + body sprays in warm 68°f groundwater?",
+    "snippetAnswer": "Running Rain Showerhead + Body Sprays demands 7.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 189,584 BTU/hr condensing gas (199,000 BTU Condensing Gas) or 53.29 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle rain showerhead + body sprays at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 0.35 GPM of reserve headroom above your 7.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run rain showerhead + body sprays in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 7.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 2.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "kitchen-dishwasher-laundry-cold-climate-tankless-sizing",
+    "scenarioKey": "kitchen-dishwasher-laundry",
+    "scenarioName": "Kitchen Sink + Dishwasher + Washing Machine",
+    "fixtures": [
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Chore-day simultaneous appliance peak with zero showers running.",
+    "btuCond": 203125,
+    "btuNonCond": 237805,
+    "kwReq": 57.1,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "Kitchen Sink + Dishwasher + Washing Machine (Cold 42°F — 5.0 GPM)",
+    "title": "Kitchen Sink + Dishwasher + Washing Machine Tankless Water Heater Size — Cold 42°F (5.0 GPM, 203k BTU / 57.1 kW)",
+    "h1": "Kitchen Sink + Dishwasher + Washing Machine Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for Kitchen Sink + Dishwasher + Washing Machine (5.0 GPM) with 42°F incoming water (ΔT 78°F): requires 203,125 BTU condensing gas or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs kitchen sink + dishwasher + washing machine in cold 42°f groundwater?",
+    "snippetAnswer": "Running Kitchen Sink + Dishwasher + Washing Machine demands 5.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 203,125 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 57.1 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle kitchen sink + dishwasher + washing machine at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 0.1 GPM short of 5.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run kitchen sink + dishwasher + washing machine in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 1.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "kitchen-dishwasher-laundry-moderate-climate-tankless-sizing",
+    "scenarioKey": "kitchen-dishwasher-laundry",
+    "scenarioName": "Kitchen Sink + Dishwasher + Washing Machine",
+    "fixtures": [
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Chore-day simultaneous appliance peak with zero showers running.",
+    "btuCond": 169271,
+    "btuNonCond": 198171,
+    "kwReq": 47.58,
+    "gasRec": {
+      "label": "180,000 BTU Condensing Gas",
+      "btu": 180000,
+      "pipe": "3/4\" Black Iron (≤40 ft) or 1\" Trunk"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "Kitchen Sink + Dishwasher + Washing Machine (Moderate 55°F — 5.0 GPM)",
+    "title": "Kitchen Sink + Dishwasher + Washing Machine Tankless Water Heater Size — Moderate 55°F (5.0 GPM, 169k BTU / 47.58 kW)",
+    "h1": "Kitchen Sink + Dishwasher + Washing Machine Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for Kitchen Sink + Dishwasher + Washing Machine (5.0 GPM) with 55°F incoming water (ΔT 65°F): requires 169,271 BTU condensing gas or 47.58 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs kitchen sink + dishwasher + washing machine in moderate 55°f groundwater?",
+    "snippetAnswer": "Running Kitchen Sink + Dishwasher + Washing Machine demands 5.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 169,271 BTU/hr condensing gas (180,000 BTU Condensing Gas) or 47.58 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle kitchen sink + dishwasher + washing machine at 55°F inlet water?",
+        "a": "Yes. At ΔT 65°F (55°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 5.88 GPM, leaving 0.88 GPM of reserve headroom above your 5.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run kitchen sink + dishwasher + washing machine in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 1.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "kitchen-dishwasher-laundry-warm-climate-tankless-sizing",
+    "scenarioKey": "kitchen-dishwasher-laundry",
+    "scenarioName": "Kitchen Sink + Dishwasher + Washing Machine",
+    "fixtures": [
+      "1× Kitchen Sink (1.5 GPM)",
+      "1× Dishwasher (1.5 GPM)",
+      "1× Washing Machine (2.0 GPM)"
+    ],
+    "gpm": 5,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Chore-day simultaneous appliance peak with zero showers running.",
+    "btuCond": 135417,
+    "btuNonCond": 158537,
+    "kwReq": 38.07,
+    "gasRec": {
+      "label": "150,000 BTU Condensing Gas",
+      "btu": 150000,
+      "pipe": "3/4\" Black Iron or 3/4\" CSST"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": true,
+    "singleElecPasses": false,
+    "shortLabel": "Kitchen Sink + Dishwasher + Washing Machine (Warm 68°F — 5.0 GPM)",
+    "title": "Kitchen Sink + Dishwasher + Washing Machine Tankless Water Heater Size — Warm 68°F (5.0 GPM, 135k BTU / 38.07 kW)",
+    "h1": "Kitchen Sink + Dishwasher + Washing Machine Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for Kitchen Sink + Dishwasher + Washing Machine (5.0 GPM) with 68°F incoming water (ΔT 52°F): requires 135,417 BTU condensing gas or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs kitchen sink + dishwasher + washing machine in warm 68°f groundwater?",
+    "snippetAnswer": "Running Kitchen Sink + Dishwasher + Washing Machine demands 5.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 135,417 BTU/hr condensing gas (150,000 BTU Condensing Gas) or 38.07 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle kitchen sink + dishwasher + washing machine at 68°F inlet water?",
+        "a": "Yes. At ΔT 52°F (68°F to 120°F), a 199,000 BTU condensing unit (0.96 UEF) delivers 7.35 GPM, leaving 2.35 GPM of reserve headroom above your 5.0 GPM load."
+      },
+      {
+        "q": "Can an electric tankless water heater run kitchen sink + dishwasher + washing machine in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 5.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 0.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  },
+  {
+    "slug": "4-showers-peak-cold-climate-tankless-sizing",
+    "scenarioKey": "4-showers-peak",
+    "scenarioName": "4 Showers Simultaneously (Large Family)",
+    "fixtures": [
+      "4× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 8,
+    "zoneKey": "cold-climate",
+    "zoneLabel": "Cold Groundwater (42°F)",
+    "shortZone": "Cold 42°F",
+    "inletF": 42,
+    "targetF": 120,
+    "deltaT": 78,
+    "region": "Northern US, Upper Midwest, New England & Mountain States (MN, MI, NY, ME, CO, MT)",
+    "context": "Four-bathroom home, short-term rental cabin, or guest-house morning rush.",
+    "btuCond": 325000,
+    "btuNonCond": 380488,
+    "kwReq": 91.36,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 4.9,
+    "elecMax36": 3.15,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "4 Showers Simultaneously (Large Family) (Cold 42°F — 8.0 GPM)",
+    "title": "4 Showers Simultaneously (Large Family) Tankless Water Heater Size — Cold 42°F (8.0 GPM, 325k BTU / 91.36 kW)",
+    "h1": "4 Showers Simultaneously (Large Family) Tankless Sizing in Cold Groundwater (42°F)",
+    "metaDescription": "Exact tankless sizing for 4 Showers Simultaneously (Large Family) (8.0 GPM) with 42°F incoming water (ΔT 78°F): requires 325,000 BTU condensing gas or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 4 showers simultaneously (large family) in cold 42°f groundwater?",
+    "snippetAnswer": "Running 4 Showers Simultaneously (Large Family) demands 8.0 GPM total flow. With 42°F incoming groundwater heated to 120°F (ΔT 78°F), you need 325,000 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 91.36 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 4 showers simultaneously (large family) at 42°F inlet water?",
+        "a": "No — at ΔT 78°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 4.9 GPM, which is 3.1 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 4 showers simultaneously (large family) in cold 42°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 78°F. Even a massive 36 kW unit (3.15 GPM max) drawing 150A (4× 40A breakers) falls short by 4.85 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 20,313 BTU/hr or 5.71 kW per active shower at ΔT 78°F."
+      }
+    ]
+  },
+  {
+    "slug": "4-showers-peak-moderate-climate-tankless-sizing",
+    "scenarioKey": "4-showers-peak",
+    "scenarioName": "4 Showers Simultaneously (Large Family)",
+    "fixtures": [
+      "4× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 8,
+    "zoneKey": "moderate-climate",
+    "zoneLabel": "Moderate Groundwater (55°F)",
+    "shortZone": "Moderate 55°F",
+    "inletF": 55,
+    "targetF": 120,
+    "deltaT": 65,
+    "region": "Mid-Atlantic, Pacific Northwest, Ohio Valley & Upper South (VA, PA, WA, OR, TN, NC)",
+    "context": "Four-bathroom home, short-term rental cabin, or guest-house morning rush.",
+    "btuCond": 270834,
+    "btuNonCond": 317074,
+    "kwReq": 76.13,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 5.88,
+    "elecMax36": 3.78,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "4 Showers Simultaneously (Large Family) (Moderate 55°F — 8.0 GPM)",
+    "title": "4 Showers Simultaneously (Large Family) Tankless Water Heater Size — Moderate 55°F (8.0 GPM, 271k BTU / 76.13 kW)",
+    "h1": "4 Showers Simultaneously (Large Family) Tankless Sizing in Moderate Groundwater (55°F)",
+    "metaDescription": "Exact tankless sizing for 4 Showers Simultaneously (Large Family) (8.0 GPM) with 55°F incoming water (ΔT 65°F): requires 270,834 BTU condensing gas or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 4 showers simultaneously (large family) in moderate 55°f groundwater?",
+    "snippetAnswer": "Running 4 Showers Simultaneously (Large Family) demands 8.0 GPM total flow. With 55°F incoming groundwater heated to 120°F (ΔT 65°F), you need 270,834 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 76.13 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 4 showers simultaneously (large family) at 55°F inlet water?",
+        "a": "No — at ΔT 65°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 5.88 GPM, which is 2.12 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 4 showers simultaneously (large family) in moderate 55°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 65°F. Even a massive 36 kW unit (3.78 GPM max) drawing 150A (4× 40A breakers) falls short by 4.22 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 16,927 BTU/hr or 4.76 kW per active shower at ΔT 65°F."
+      }
+    ]
+  },
+  {
+    "slug": "4-showers-peak-warm-climate-tankless-sizing",
+    "scenarioKey": "4-showers-peak",
+    "scenarioName": "4 Showers Simultaneously (Large Family)",
+    "fixtures": [
+      "4× Standard Showers (2.0 GPM each)"
+    ],
+    "gpm": 8,
+    "zoneKey": "warm-climate",
+    "zoneLabel": "Warm Groundwater (68°F)",
+    "shortZone": "Warm 68°F",
+    "inletF": 68,
+    "targetF": 120,
+    "deltaT": 52,
+    "region": "Sunbelt, Gulf Coast, Florida, Southern Texas & Desert Southwest (FL, TX, AZ, LA, HI)",
+    "context": "Four-bathroom home, short-term rental cabin, or guest-house morning rush.",
+    "btuCond": 216667,
+    "btuNonCond": 253659,
+    "kwReq": 60.91,
+    "gasRec": {
+      "label": "Dual Cascaded 199k BTU (398k BTU Total)",
+      "btu": 398000,
+      "pipe": "1-1/4\" Main Gas Trunk + Dedicated Manifold"
+    },
+    "elecRec": {
+      "kwClass": 45,
+      "breakers": "Exceeds 36kW Single-Unit Max (>160A)",
+      "wire": "Commercial 3-Phase / Dual 27kW",
+      "minPanel": "400A+ (Gas Strongly Recommended)",
+      "verdict": "Impractical for residential electric — switch to 199k BTU Gas or 80-Gal HPWH"
+    },
+    "gasMax199": 7.35,
+    "elecMax36": 4.73,
+    "singleGasPasses": false,
+    "singleElecPasses": false,
+    "shortLabel": "4 Showers Simultaneously (Large Family) (Warm 68°F — 8.0 GPM)",
+    "title": "4 Showers Simultaneously (Large Family) Tankless Water Heater Size — Warm 68°F (8.0 GPM, 217k BTU / 60.91 kW)",
+    "h1": "4 Showers Simultaneously (Large Family) Tankless Sizing in Warm Groundwater (68°F)",
+    "metaDescription": "Exact tankless sizing for 4 Showers Simultaneously (Large Family) (8.0 GPM) with 68°F incoming water (ΔT 52°F): requires 216,667 BTU condensing gas or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A)).",
+    "snippetQuestion": "What size tankless water heater runs 4 showers simultaneously (large family) in warm 68°f groundwater?",
+    "snippetAnswer": "Running 4 Showers Simultaneously (Large Family) demands 8.0 GPM total flow. With 68°F incoming groundwater heated to 120°F (ΔT 52°F), you need 216,667 BTU/hr condensing gas (Dual Cascaded 199k BTU (398k BTU Total)) or 60.91 kW electric (Exceeds 36kW Single-Unit Max (>160A), min 400A+ (Gas Strongly Recommended) panel).",
+    "faqs": [
+      {
+        "q": "Can a single 199,000 BTU gas tankless handle 4 showers simultaneously (large family) at 68°F inlet water?",
+        "a": "No — at ΔT 52°F, even a top-tier 199,000 BTU condensing gas tankless tops out at 7.35 GPM, which is 0.65 GPM short of 8.0 GPM. Either throttle showerheads to 1.5–1.75 GPM or cascade two 199k BTU units."
+      },
+      {
+        "q": "Can an electric tankless water heater run 4 showers simultaneously (large family) in warm 68°f climates?",
+        "a": "No single residential electric tankless can sustain 8.0 GPM at ΔT 52°F. Even a massive 36 kW unit (4.73 GPM max) drawing 150A (4× 40A breakers) falls short by 3.27 GPM. Choose gas or an 80-gallon hybrid heat-pump tank."
+      },
+      {
+        "q": "How does switching to 1.5 GPM WaterSense showerheads change this sizing?",
+        "a": "Dropping each 2.0 GPM showerhead to a 1.5 GPM WaterSense laminar head cuts thermal demand by 25% per shower—saving roughly 13,542 BTU/hr or 3.81 kW per active shower at ΔT 52°F."
+      }
+    ]
+  }
+]
